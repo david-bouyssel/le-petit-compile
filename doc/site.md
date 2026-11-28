@@ -79,7 +79,7 @@ Le JSON est protégé pour l'intégration dans une balise `<script>` : `</` devi
 
 ### Le chiptune du jour
 
-`config/mods.json` liste des modules (MOD, XM, IT, S3M) de [The Mod Archive](https://modarchive.org/). Les morceaux viennent des « Random chiptune mix » de la chaîne YouTube Krelez ; chacun a été retrouvé et vérifié sur Mod Archive (artiste, format, licence).
+`config/mods.json` liste des modules (MOD, XM, IT, S3M) de [The Mod Archive](https://modarchive.org/). Une partie des morceaux vient des « Random chiptune mix » de la chaîne YouTube Krelez (ceux qui ont un champ `mix`) ; les autres viennent des morceaux Featured de Mod Archive et des pages de leurs artistes. L'artiste, le format et la licence sont relevés sur Mod Archive.
 
 | Champ | Contenu |
 | --- | --- |
@@ -88,11 +88,11 @@ Le JSON est protégé pour l'intégration dans une balise `<script>` : `</` devi
 | `format` | `MOD`, `XM`, `IT` ou `S3M` |
 | `ko` | Taille du fichier en Ko, affichée avant le chargement |
 | `licence` | Licence indiquée sur Mod Archive |
-| `mix` | Numéro du mix Krelez où le morceau apparaît, clé de l'objet `mixes` (facultatif, non affiché : sert à retrouver la provenance) |
+| `mix` | Numéro du mix Krelez où le morceau apparaît, clé de l'objet `mixes` (facultatif, non affiché : sert à retrouver la provenance et conditionne l'affichage de `selection`) |
 
 `mixes` associe un numéro de mix à l'identifiant de la vidéo YouTube.
 
-`selection` (facultatif) crédite l'origine de la sélection : `{"nom": "Krelez", "url": "https://www.youtube.com/@Krelez"}`. La page affiche « Sélection : Krelez » à côté de la source.
+`selection` (facultatif) crédite l'origine de la sélection : `{"nom": "Krelez", "url": "https://www.youtube.com/@Krelez"}`. La page affiche « Sélection : Krelez » à côté de la source, seulement si le morceau du jour a un `mix`.
 
 Le choix est déterministe : l'édition du jour `d` reçoit `mods[d.toordinal() % len(mods)]`. La liste défile donc dans son ordre, un morceau par jour, puis recommence. Ajouter ou retirer un morceau décale l'attribution des éditions suivantes et des pages déjà générées, ce qui est sans conséquence.
 

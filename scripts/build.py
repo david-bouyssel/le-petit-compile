@@ -164,7 +164,7 @@ def mod_du_jour(mods_cfg: dict, day: str) -> dict | None:
         "licence": m["licence"],
         "fichier": f"https://api.modarchive.org/downloads.php?moduleid={m['id']}",
         "page": f"https://modarchive.org/index.php?request=view_by_moduleid&query={m['id']}",
-        "selection": mods_cfg.get("selection"),
+        "selection": mods_cfg.get("selection") if m.get("mix") is not None else None,
     }
 
 
