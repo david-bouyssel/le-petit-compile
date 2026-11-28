@@ -129,6 +129,11 @@
   .actions .hn { color: var(--muted); }
   .mark { margin-left: auto; font: 500 12px var(--sans); color: var(--muted); background: none; border: 1px solid var(--rule);
           border-radius: 999px; padding: 3px 11px; cursor: pointer; }
+  .share { font: 500 12px var(--sans); color: var(--muted); background: none; border: 1px solid var(--rule);
+           border-radius: 999px; padding: 3px 11px; cursor: pointer; }
+  .share:hover { color: var(--ink); border-color: var(--ink); }
+  .share + .mark { margin-left: 0; }
+  .push { margin-left: auto; }
   .mark:hover { color: var(--ink); border-color: var(--ink); }
   .mark[aria-pressed="true"] { color: var(--paper); background: var(--ink); border-color: var(--ink); }
   .empty { color: var(--muted); font: italic 17px var(--serif); padding: 36px 0; text-align: center; }
@@ -307,8 +312,12 @@
       (read[url] ? "Lu ✓" : "Marquer lu") + '</button>';
   }
 
+  function shareBtn(url, titre) {
+    return '<button type="button" class="share" data-url="' + esc(url) + '" data-titre="' + esc(titre) + '">Partager</button>';
+  }
+
   // À la une
-  var u = ed.une, uneEl = document.getElementById("une");
+  var u =ed.une, uneEl = document.getElementById("une");
   uneEl.style.setProperty("--c", color(u.rubrique));
   uneEl.dataset.rub = u.rubrique; uneEl.dataset.url = u.url;
   uneEl.innerHTML = '<div class="kicker"><span>À la une</span><span class="sq"></span><span class="rub">' + esc(rubName(u.rubrique)) + '</span>' +
@@ -316,7 +325,7 @@
     '<h2><a href="' + safeUrl(u.url) + '" target="_blank" rel="noopener">' + esc(u.titre) + '</a></h2>' +
     '<div class="une-body"><div><p class="resume">' + esc(u.resume) + '</p>' +
     '<div class="actions"><a href="' + safeUrl(u.url) + '" target="_blank" rel="noopener">Lire sur ' + esc(u.source) + '</a>' +
-    '<span class="hn">' + esc(fmt(u.date)) + '</span>' + hnLink(u.hn) + readBtn(u.url) + '</div></div>' +
+    '<span class="hn">' + esc(fmt(u.date)) + '</span>' + hnLink(u.hn) + '<span class="push"></span>' + shareBtn(u.url, u.titre) + readBtn(u.url) + '</div></div>' +
     '<p class="why"><b>Pourquoi ça compte</b>' + esc(u.pourquoi) + '</p></div>';
 
   // Rubriques, dans l'ordre de la config
@@ -336,7 +345,7 @@
           '<p>' + esc(a.resume) + '</p>' +
           '<p class="why"><b>Pourquoi</b> ' + esc(a.pourquoi) + '</p>' +
           '<div class="actions"><a href="' + safeUrl(a.url) + '" target="_blank" rel="noopener">Lire l\'article</a>' +
-          hnLink(a.hn) + readBtn(a.url) + '</div></div></article>';
+          hnLink(a.hn) + '<span class="push"></span>' + shareBtn(a.url, a.titre) + readBtn(a.url) + '</div></div></article>';
       }).join("") + '</div></section>';
   }).join("");
 
@@ -390,6 +399,27 @@
       m.textContent = read[url] ? "Lu ✓" : "Marquer lu";
     });
     apply();
+  });
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("button.share"); if (!b || b.disabled) return;
+    var url = b.dataset.url, titre = b.dataset.titre;
+    function done(msg) {
+      b.textContent = msg; b.disabled = true;
+      setTimeout(function () { b.textContent = "Partager"; b.disabled = false; }, 1800);
+    }
+    function copy() {
+      var p = navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(url) : Promise.reject();
+      p.then(function () { done("Lien copié ✓"); }, function () {
+        try {
+          var t = document.createElement("textarea"); t.value = url; document.body.appendChild(t); t.select();
+          var ok = document.execCommand("copy"); document.body.removeChild(t);
+          done(ok ? "Lien copié ✓" : "Copie impossible");
+        } catch (err) { done("Copie impossible"); }
+      });
+    }
+    if (navigator.share) {
+      navigator.share({ title: titre, url: url }).catch(function (err) { if (!err || err.name !== "AbortError") copy(); });
+    } else copy();
   });
   document.addEventListener("click", function (e) {
     var a = e.target.closest(".item h4 a, .une h2 a"); if (!a) return;

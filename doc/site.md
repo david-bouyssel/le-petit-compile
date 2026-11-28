@@ -108,6 +108,7 @@ Le script de la page lit `#data` et construit tout le contenu côté navigateur 
 - **À la une** : grand article, couleur de sa rubrique.
 - **Rubriques** dans l'ordre de `config/sources.json`, seulement celles qui ont des articles.
 - **Sommaire** : filtres par rubrique avec le nombre d'articles, recherche plein texte dans l'édition, case « Masquer les articles lus ».
+- **Partage** : bouton « Partager » sous chaque article. Il ouvre le partage natif (`navigator.share`) s'il existe, sinon copie le lien de l'article dans le presse-papiers.
 - **Articles lus** : bouton par article, et marquage automatique au clic sur le lien.
 - **Lien HN** : points et commentaires si `hn` est renseigné.
 - **Navigation** entre éditions et **archives** des éditions précédentes.
