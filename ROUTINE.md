@@ -44,7 +44,7 @@ Lis tous les candidats, puis choisis :
 Règles de tri :
 
 - Privilégie le neuf et le concret : sorties, versions, failles avec CVE, annonces, découvertes, outils utilisables.
-- Écarte les bons plans, tests de produits sponsorisés, promotions, listes « top 10 », rumeurs sans source et articles sans rapport avec la tech, la science ou le jeu vidéo.
+- Écarte les bons plans, tests de produits sponsorisés, promotions, cas clients et contenus marketing d'éditeurs (OpenAI, etc.), listes « top 10 », rumeurs sans source et articles sans rapport avec la tech, la science ou le jeu vidéo.
 - Plusieurs sources sur le même sujet : garde un seul article, celui de la source la plus complète ou d'origine.
 - `rubrique_suggeree` n'est qu'une indication : range chaque article dans la rubrique qui lui va vraiment. Les candidats Hacker News (`rubrique_suggeree: null`) vont dans la rubrique de leur sujet, ou sont écartés.
 - `tutos` : tutoriels, guides et outils utilisables tout de suite (Show HN, bibliothèques, astuces de dev). Un candidat d'une autre rubrique peut y aller.

@@ -53,7 +53,7 @@ L'ordre des rubriques dans le fichier est l'ordre d'affichage sur le site. L'ord
 | id | Nom | Cible | Flux |
 | --- | --- | --- | --- |
 | `secu` | Sécurité | 4 à 6 | The Hacker News, BleepingComputer, CERT-FR, Zataz |
-| `ia` | IA et LLM | 4 à 6 | Simon Willison, The Decoder, Hugging Face Blog, ActuIA |
+| `ia` | IA et LLM | 4 à 6 | OpenAI, Google DeepMind, Simon Willison, The Decoder, Hugging Face Blog, ActuIA, Les Numériques (IA), 01net (IA), HN « Claude » |
 | `dev` | Dev et programmation | 4 à 6 | Lobsters, Journal du Hacker, Developpez.com |
 | `linux` | Linux et open source | 2 à 4 | LinuxFr, Linuxiac, Phoronix, OMG! Ubuntu |
 | `decouvertes` | Découvertes technologiques | 3 à 5 | Numerama, Korben, Ars Technica, The Verge, Frandroid |

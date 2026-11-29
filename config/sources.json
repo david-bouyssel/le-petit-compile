@@ -22,10 +22,15 @@
       "couleur": "#8e4ec6",
       "cible": "4 à 6",
       "feeds": [
+        {"name": "OpenAI", "url": "https://openai.com/news/rss.xml"},
+        {"name": "Google DeepMind", "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/rss/"},
         {"name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/"},
         {"name": "The Decoder", "url": "https://the-decoder.com/feed/"},
         {"name": "Hugging Face Blog", "url": "https://huggingface.co/blog/feed.xml"},
-        {"name": "ActuIA", "url": "https://www.actuia.com/feed/"}
+        {"name": "ActuIA", "url": "https://www.actuia.com/feed/"},
+        {"name": "Les Numériques (IA)", "url": "https://www.lesnumeriques.com/intelligence-artificielle/rss.xml"},
+        {"name": "01net (IA)", "url": "https://www.01net.com/actualites/technos/intelligence-artificielle/feed/"},
+        {"name": "HN (Claude)", "type": "hn", "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&restrictSearchableAttributes=title&typoTolerance=false&hitsPerPage=30&numericFilters=points%3E60&query=Claude"}
       ]
     },
     {
