@@ -29,12 +29,13 @@ VENDOR = ROOT / "vendor"
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 MOD_FORMATS = {"MOD", "XM", "IT", "S3M"}
 # Version affichée en bas de page : MAJEUR.MINEUR.N, N = commits depuis BASE_COMMITS.
-# N n'a pas de plafond (0.0.9 puis 0.0.10). MAJEUR et MINEUR ne changent qu'à la demande
-# de l'auteur ; à ce moment-là, remettre BASE_COMMITS au nombre de commits courant.
+# N n'a pas de plafond (0.1.9 puis 0.1.10). MAJEUR et MINEUR ne changent qu'à la demande
+# de l'auteur ; à ce moment-là, remettre BASE_COMMITS au nombre de commits,
+# en comptant celui du changement de version.
 # Indépendant des tags.
 VERSION_MAJEUR = 0
-VERSION_MINEUR = 0
-BASE_COMMITS = 22
+VERSION_MINEUR = 1
+BASE_COMMITS = 29
 
 REQUIRED = ("rubrique", "source", "titre", "resume", "pourquoi", "url")
 
