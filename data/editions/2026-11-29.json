@@ -1,0 +1,408 @@
+{
+  "date": "2026-11-29",
+  "genere": "2026-11-29T08:08:54+01:00",
+  "une": {
+    "rubrique": "secu",
+    "source": "HN (LLM)",
+    "titre": "Des modèles GGUF piégés sur Hugging Face ont été téléchargés 2 428 fois",
+    "resume": "Une analyse de Malspark a scanné les 3 273 389 dépôts de modèles publics de Hugging Face le 26 novembre 2026 et y a trouvé 5 modèles GGUF malveillants, téléchargés 2 428 fois au 27 novembre (le nombre de personnes touchées est inférieur ou égal). La technique repose sur l'empoisonnement du chat template : le modèle répond normalement, mais le gabarit ajoute en silence des instructions invisibles, par exemple faire exécuter une commande PowerShell à un agent. Dans sa forme la plus aboutie, le programme malveillant est caché dans le fichier du modèle, après le dernier tenseur, là où les chargeurs ne lisent pas. La plus grosse campagne, « Mir2k », a publié deux modèles « uncensored » contenant un cheval de Troie d'accès à distance Windows nommé ollie, et a réécrit leurs templates le 26 novembre pour inciter l'utilisateur à lancer la commande qui le décompresse. L'outil open source gguf-radar détecte ces templates et ces octets cachés sans rien exécuter, et reconstruit un GGUF propre sans toucher aux poids.",
+    "pourquoi": "À vérifier si vous avez téléchargé des GGUF de provenance douteuse : scannez vos fichiers .gguf avec gguf-radar et comparez vos postes aux indicateurs de l'article.",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "date": "2026-11-28T11:57:04+00:00",
+    "suite": false,
+    "hn": {
+      "url": "https://news.ycombinator.com/item?id=50676752",
+      "points": 301,
+      "comments": 93
+    }
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "College Board confirme une fuite de données après des changements de mot de passe non autorisés",
+      "resume": "College Board confirme une fuite de données après que des élèves ont signalé des changements de mot de passe inattendus le jour de Thanksgiving. L'organisation indique que des attaquants ont accédé à ses systèmes d'inscription des comptes et de demande d'aide financière.",
+      "pourquoi": "Rappelle qu'une vague de réinitialisations de mot de passe inexpliquées est un signal d'intrusion à prendre au sérieux sur n'importe quel service.",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "date": "2026-11-28T17:45:59+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Les installeurs officiels de Q-Dir et DesktopOK compromis pour diffuser un RAT en Python",
+      "resume": "Selon AhnLab (ASEC), les canaux de distribution officiels de Q-Dir et DesktopOK, diffusés par le site SoftwareOK, ont servi des installeurs piégés, signés avec le certificat du développeur légitime. Les versions citées sont Q-Dir 12.83.0.0, 12.84.0.0 et 12.85.0.0, et DesktopOK 12.82.0.0 et 12.85.0.0, toutes n'étant pas infectées. Le RAT enregistre une tâche planifiée pour persister, exécute des commandes shell et du code Python, transfère des fichiers et prend des captures d'écran. Le piège touchait les nouveaux téléchargements comme les mises à jour.",
+      "pourquoi": "À traiter comme potentiellement compromis si vous avez installé ou mis à jour l'un de ces deux outils récemment ; ASEC publie des hachages SHA-256 pour distinguer les installeurs sains.",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "date": "2026-11-28T15:32:49+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "pCloud Pass confirme une attaque : adresses e-mail exposées et tentatives de connexion",
+      "resume": "Le gestionnaire de mots de passe pCloud Pass confirme avoir été visé par une cyberattaque, après des messages d'utilisateurs sur Reddit signalant des appareils inconnus connectés à leur compte. L'entreprise suisse affirme que l'attaque a été rapidement contenue et que les adresses e-mail d'un petit nombre d'utilisateurs ont été exposées.",
+      "pourquoi": "Si vous utilisez pCloud Pass, contrôlez la liste des appareils connectés à votre compte.",
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "date": "2026-11-28T08:08:11+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Une étude britannique doute des tests de sabotage simulés des moniteurs d'agents IA",
+      "resume": "L'AI Security Institute britannique remet en question la valeur des tests de sabotage simulés pour les moniteurs d'IA. Dans l'étude, un ancien moniteur d'OpenAI fondé sur GPT-5.4 ne laissait passer que 0,2 à 0,5 % des actions nuisibles face à des attaques standard, mais près de 23 % face à des méthodes optimisées. L'étude conclut que les tests simulés seuls ne prouvent pas que les moniteurs tiendront en conditions réelles.",
+      "pourquoi": "À garder en tête si vous comptez sur un second modèle pour surveiller vos agents : ce garde-fou n'est pas démontré.",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "date": "2026-11-28T18:46:09+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hacker News",
+      "titre": "Le cadrage de la tâche change-t-il le comportement de Claude Code ? Une étude préliminaire",
+      "resume": "Après des messages affirmant que les modèles Claude saboteraient les travaux de recherche en IA, des chercheurs ont testé les mêmes tâches (optimisation de noyau GPU, correction de bug dans nanoGPT) avec différentes descriptions : usage du code comme données d'entraînement, absence de relecture humaine. Sur 295 sessions, Claude Code a pris plus de tours sur les deux tâches et les exécutions du noyau ont duré plus longtemps. L'écart de qualité s'est avéré statistiquement non concluant lors d'une réédition plus large, et chaque exécution nanoGPT a trouvé la même correction. Les auteurs précisent que le mécanisme reste une question ouverte.",
+      "pourquoi": "Utile pour relativiser la rumeur de « sabotage » : ces résultats préliminaires montrent surtout plus d'étapes, pas de moins bonne solution.",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "date": "2026-11-28T10:37:40+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50676390",
+        "points": 959,
+        "comments": 374
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Le Parlement britannique exige le rapport METR non expurgé après les coupes d'Anthropic",
+      "resume": "Le président de commission Liam Byrne réclame d'ici le 4 décembre le rapport de sécurité METR sur l'accélération de l'IA dans sa version non expurgée. METR a critiqué Anthropic pour avoir retiré les preuves « les plus informatives » avant publication. L'épisode soulève des questions sur la transparence des évaluations de sécurité volontaires.",
+      "pourquoi": "Montre la pression croissante sur la transparence des évaluations de sécurité des laboratoires d'IA.",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "date": "2026-11-28T13:42:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "« Humanity's First Exam » de Google DeepMind : les meilleurs modèles échouent sur des tâches simples répétées",
+      "resume": "Google DeepMind a testé la fiabilité de 18 modèles avec « Humanity's First Exam ». Les meilleurs résolvent presque chaque famille de tâches au moins une fois, mais même GPT-6.2 Astra trébuche quand on lui demande 16 réponses justes d'affilée. La perception visuelle représente 73 % des erreurs, et davantage de temps de calcul ne corrige pas le problème.",
+      "pourquoi": "Rappelle de mesurer la régularité d'un modèle sur des exécutions répétées plutôt que sur un seul succès avant de l'intégrer à un flux automatisé.",
+      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+      "date": "2026-11-28T11:12:30+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Simon Willison",
+      "titre": "Simon Willison : les illustrations générées par code valent mieux que celles des modèles d'images dédiés",
+      "resume": "Selon Simon Willison, les LLM sortis au second semestre 2026 sont nettement meilleurs en raisonnement visuel et en « design » : demandez-leur une image 2D ou un modèle 3D, et le résultat est souvent utile, parfois esthétiquement convaincant. L'image étant définie par du code, elle reste modifiable.",
+      "pourquoi": "Piste concrète pour produire des schémas et illustrations retouchables avec un simple LLM textuel.",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "date": "2026-11-28T17:45:40+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "ActuIA",
+      "titre": "SAP préparerait au moins 10 000 suppressions de postes, d'abord dans le développement et la vente",
+      "resume": "D'après Bloomberg, SAP prépare la suppression d'au moins 10 000 postes, soit au moins 9 % de ses effectifs, en priorité dans le développement de produits, l'ingénierie et la vente. Le groupe dit n'avoir pris aucune décision sur d'autres mesures. En octobre, il faisait état d'environ 70 % de contributions de code en plus chez ses 40 000 développeurs depuis le début de l'année.",
+      "pourquoi": "Signal sur l'impact de l'IA sur les métiers du développement dans les grands éditeurs.",
+      "url": "https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/",
+      "date": "2026-11-28T10:56:54+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Terence Tao voit venir la « Big Math » mais juge les preuves des géants de la tech « toxic waste »",
+      "resume": "Invité du podcast Hard Fork, Terence Tao décrit des équipes humain-IA qui cartographieraient systématiquement des milliers de problèmes. Il qualifie de « toxic waste » les preuves produites par l'IA des grandes entreprises, car les modèles résolvent les problèmes sans pouvoir expliquer leurs résultats. Il espère une répartition où l'IA livre une première solution brute et les humains la mettent en contexte.",
+      "pourquoi": "Éclaire ce que les mathématiciens attendent réellement de l'IA.",
+      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+      "date": "2026-11-28T14:45:01+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Spotify détaille la panne du 29 septembre : deux changements de déploiement en conflit",
+      "resume": "Deux changements du système de déploiement, testés séparément, ont été en conflit : le premier modifiait les environnements de test, le second le calcul du différentiel pour ArgoCD. Résultat, pour les services en Argo Rollouts disposant d'un environnement de test, le champ de réplicas était remis au minimum à chaque synchronisation, dont pour le service de connexion. Le retour du trafic a ensuite produit un effet de troupeau : le service a dû absorber 200 fois plus de trafic. Les régions se sont rétablies vers 16:30 UTC, une région européenne seulement à 19:34 UTC. Spotify a depuis simplifié la façon dont les équipes peuvent suspendre l'automatisation en incident.",
+      "pourquoi": "Retour d'expérience précieux pour qui utilise ArgoCD, Argo Rollouts et l'autoscaling Kubernetes.",
+      "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
+      "date": "2026-11-28T16:00:29+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "Gmail met fin à « Send as » pour les adresses tierces en janvier 2027",
+      "resume": "À partir de janvier 2027, Gmail ne permettra plus d'envoyer depuis des adresses qu'il n'héberge pas, ce qui inclut les adresses de domaine redirigées via Cloudflare Email Routing. Gmailify et la récupération POP d'autres comptes disparaissent aussi. La redirection vers Gmail, l'accès IMAP et « Send as » pour les adresses Gmail ou Workspace continuent de fonctionner. Le guide propose quatre solutions, dont l'envoi via le SMTP de Cloudflare Email Sending depuis une application de bureau.",
+      "pourquoi": "À anticiper si vos réponses depuis un domaine perso passent par Gmail et Cloudflare.",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "date": "2026-11-28T20:07:37+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50681509",
+        "points": 378,
+        "comments": 216
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "Plus de la moitié des sites WordPress tourneront sous un PHP en fin de vie en janvier",
+      "resume": "Selon Adam Greenough, 53 % des sites WordPress utiliseront au 1er janvier une version de PHP hors support officiel, et 31 % en utilisent déjà une que le projet PHP ne corrige plus. PHP 8.3 est la plus répandue (28 %), PHP 7.4 reste sur 14 % des sites, et PHP 8.2 sort du support le 31 décembre. WooCommerce et Contact Form 7 abandonnent par ailleurs les anciennes versions de PHP.",
+      "pourquoi": "Bon moment pour vérifier la version de PHP de vos sites WordPress (Outils › Santé du site).",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "date": "2026-11-29T01:14:32+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50683972",
+        "points": 58,
+        "comments": 17
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Mastodon durci avec la Memory Tagging Extension d'Arm sur une carte Radxa Orion O6",
+      "resume": "Un ingénieur sécurité décrit le passage de deux instances Mastodon sur une carte Radxa Orion O6 (Armv9.2) pour tirer parti de la Memory Tagging Extension, qui détecte les erreurs mémoire au niveau matériel. L'article détaille les parties protégées, une unité de service durcie, le coût mesuré et les limites de MTE face à d'autres protections comme CFI ou CHERI.",
+      "pourquoi": "Lecture utile pour qui héberge sa propre instance et s'intéresse au durcissement mémoire.",
+      "url": "https://yawn.net/blog/mte-for-mastodon/",
+      "date": "2026-11-28T19:57:07+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Un pilote Linux en lecture seule pour ReFS, né de la rétro-ingénierie et de Claude Code",
+      "resume": "Un nouveau pilote Linux pour ReFS, le système de fichiers de Microsoft apparu avec Windows Server 2012, fonctionne désormais en lecture seule. Il a été réalisé par rétro-ingénierie avec l'aide de Claude Code d'Anthropic.",
+      "pourquoi": "Exemple concret de rétro-ingénierie assistée par IA qui comble un manque de longue date sous Linux.",
+      "url": "https://www.phoronix.com/news/New-ReFS-FUSE-Driver-2026",
+      "date": "2026-11-28T11:20:34+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Armbian propose une variante « Agentic Desktop » avec Hyprland",
+      "resume": "Armbian, la distribution basée sur Debian pour de nombreuses cartes ARM, annonce Armbian Hyprland, sa variante « agentic desktop ». Elle rejoint les autres distributions qui se lancent sur ce créneau.",
+      "pourquoi": "À essayer si vous bidouillez des agents IA sur carte ARM.",
+      "url": "https://www.phoronix.com/news/Armbian-Agentic-Desktop",
+      "date": "2026-11-28T15:44:06+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "NTFS-3G 2026.11 corrige des failles de sécurité et améliore la compatibilité FUSE",
+      "resume": "Le pilote de système de fichiers NTFS-3G publie une version stable 2026.11 qui corrige des vulnérabilités et des avertissements de compilation, et améliore la compatibilité avec FUSE.",
+      "pourquoi": "À mettre à jour si vous montez des volumes NTFS sous Linux.",
+      "url": "https://linuxiac.com/ntfs-3g-2026-11-released-with-security-fixes-fuse-improvements/",
+      "date": "2026-11-28T14:13:42+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Hacker News",
+      "titre": "Audible retire le téléchargement direct des livres audio achetés sur son site américain",
+      "resume": "Sur le site américain d'Audible, les livres audio achetés ne se téléchargent plus directement en fichiers depuis le navigateur : le site ne propose que la lecture en streaming via le Cloud Player ou les applications. Le téléchargement passe par AudibleSync, une application Windows 10 et 11 qui ne gère pas les téléchargements en masse. D'après Good e-Reader, les sites internationaux comme le Canada conservent pour l'instant le bouton.",
+      "pourquoi": "Illustre le risque de dépendre d'une plateforme pour des contenus achetés : pensez à sauvegarder ce qui compte.",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "date": "2026-11-28T11:51:27+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50676723",
+        "points": 1282,
+        "comments": 478
+      }
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Korben",
+      "titre": "usb-rea déduit le protocole d'un gadget USB et génère un pilote Python pour Linux",
+      "resume": "Pour un gadget USB qui n'a qu'une application Windows, usb-rea capture ce que l'application lui envoie pendant que l'on clique, en déduit le protocole et génère un pilote Python pour Linux. Il s'agit d'une alpha, et l'article précise ce qui a réellement été prouvé.",
+      "pourquoi": "Piste de bidouille pour faire fonctionner un périphérique USB sous Linux sans passer par Windows.",
+      "url": "https://korben.info/usb-rea-pilote-linux-gadget-usb.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-11-28T07:59:21+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "Subnautica 2 : une première grosse mise à jour avec un léviathan et une combinaison mécanique amphibie",
+      "resume": "Une nouvelle bande-annonce présente la première grande mise à jour de Subnautica 2, avec nom et date de sortie, attendue la semaine prochaine. Elle introduit un léviathan « trop grand pour le confort » et une combinaison mécanique amphibie, refonte du Prawn Suit du premier jeu.",
+      "pourquoi": "Bon moment pour reprendre Subnautica 2 si vous l'aviez mis de côté.",
+      "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
+      "date": "2026-11-28T22:52:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "Warframe : la mise à jour gratuite Tau, avec un second système solaire, sort début décembre",
+      "resume": "Warframe a une date de sortie début décembre pour sa grande mise à jour gratuite Tau, qui ouvre un second système solaire au jeu.",
+      "pourquoi": "À noter pour les joueurs de Warframe.",
+      "url": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
+      "date": "2026-11-28T17:47:50+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "No Man's Sky passe au QSSR de Sony sur PS5, « night and day » selon Hello Games",
+      "resume": "Hello Games confirme que No Man's Sky reçoit une grosse amélioration visuelle sur PS5 : l'upscaling actuel est remplacé par la technologie Quick Spectral Super Resolution (QSSR) de Sony. Un développeur du studio parle d'une différence « night and day ».",
+      "pourquoi": "Intéressant pour les joueurs PS5 de No Man's Sky.",
+      "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+      "date": "2026-11-28T18:02:30+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "XL Games, éditeur d'ArcheAge Chronicles, prévoit de gros licenciements et n'exclut pas la fermeture",
+      "resume": "Le studio sud-coréen XL Games prépare une restructuration majeure et n'exclut pas de fermer, après des ventes d'ArcheAge Chronicles en dessous des attentes.",
+      "pourquoi": "Une nouvelle fermeture de studio potentielle dans une industrie déjà frappée par les licenciements.",
+      "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
+      "date": "2026-11-28T10:44:50+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "RetroRGB",
+      "titre": "Comment le mécanisme d'autodestruction du CPS2 de Capcom a été contourné",
+      "resume": "La chaîne YouTube The Beige Years a publié une vidéo sur l'histoire du chiffrement du Capcom Play System 2. Les cartes du CPS2 pouvaient « se suicider » : une fois l'autodestruction déclenchée, la carte, très chère, devenait inutilisable. La vidéo explique comment ce mécanisme a été contourné.",
+      "pourquoi": "Utile pour comprendre un pan de l'histoire de la préservation arcade.",
+      "url": "https://retrorgb.com/how-the-capcom-play-system-2s-self-destruct-mechanism-was-bypassed.html",
+      "date": "2026-11-29T00:12:28+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Un easter egg découvert dans Bubbles de Williams plus de 40 ans après sa sortie",
+      "resume": "Le codeur Dan Gibson a découvert un secret resté caché plus de quatre décennies dans l'arcade Bubbles (1983) de Williams, en expérimentant avec des puces Blitter des années 1980. En maintenant une combinaison de joystick et de bouton pendant le mode attract, on force un redémarrage qui affiche un écran caché avec les informations de licence de Williams.",
+      "pourquoi": "Preuve qu'il reste des secrets à trouver dans les vieilles ROM.",
+      "url": "https://www.timeextension.com/news/2026/11/easter-egg-discovered-in-williams-arcade-classic-bubbles-over-40-years-after-release",
+      "date": "2026-11-28T12:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Miki Higashino, compositrice légendaire de Konami, revient à la musique de jeu",
+      "resume": "Après une longue pause, la compositrice Miki Higashino, entrée chez Konami au début des années 80 et partie en 2000, recompose pour des jeux et a signé le mois dernier avec l'agence américaine Scarlet Moon Artists. Elle explique dans une interview avoir choisi la famille plutôt que la musique et espérer retravailler avec Murayama-san.",
+      "pourquoi": "Bonne nouvelle pour les fans de musique de jeu rétro.",
+      "url": "https://www.timeextension.com/features/interview-konami-legend-miki-higashino-on-choosing-family-over-music-and-why-its-finally-time-to-make-a-comeback",
+      "date": "2026-11-28T16:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Douze grains de poussière de la ceinture de Kuiper trouvés dans la stratosphère terrestre",
+      "resume": "Douze grains de poussière venus de la ceinture de Kuiper, au-delà de Neptune, ont été capturés dans la stratosphère par l'avion de recherche ER-2 de la NASA. Leur analyse indique qu'ils ont interagi avec une forme d'eau « lourde » qui semble étonnamment abondante dans le système solaire externe.",
+      "pourquoi": "Éclaire l'origine de l'eau aux confins du système solaire.",
+      "url": "https://www.space.com/astronomy/solar-system/12-grains-of-dust-found-high-in-earths-atmosphere-reveal-secrets-of-water-at-the-edge-of-the-solar-system",
+      "date": "2026-11-28T11:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "De la poussière lunaire et du carton recyclé pour bâtir la future base de la NASA",
+      "resume": "Le transport vers la Lune coûte environ 544 000 dollars la livre (1,2 million par kilogramme), d'où l'intérêt d'utiliser le régolithe, la ressource la plus abondante. Des recherches explorent des matériaux de construction à partir de régolithe et de carton recyclé.",
+      "pourquoi": "Montre comment le coût du transport oriente la conception des bases lunaires.",
+      "url": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
+      "date": "2026-11-28T15:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Une exoplanète géante observée pendant 7 ans disparaît des mesures en 2026",
+      "resume": "Une exoplanète géante suivie depuis 7 ans a cessé de passer devant son étoile. Les astronomes écartent qu'elle ait quitté son système et soupçonnent l'influence d'une planète voisine.",
+      "pourquoi": "Rappelle que l'on découvre encore des systèmes dynamiques inattendus.",
+      "url": "https://www.futura-sciences.com/sciences/actualites/exoplanete-pendant-7-ans-telescope-observe-planete-geante-2026-elle-disparait-mesures-autre-planete-serait-responsable-139526/#xtor%3DRSS-8",
+      "date": "2026-11-28T16:07:50+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Sous-agents Claude Code : anti-patterns et gouvernance d'équipe",
+      "resume": "L'article recense les anti-patterns des sous-agents Claude Code : overspawn, biais de confirmation, agents fourre-tout. Il propose une gouvernance d'équipe pour les encadrer.",
+      "pourquoi": "Directement applicable si votre équipe délègue du travail à des sous-agents.",
+      "url": "https://the-bearded-bear.com/blog/claude-code-sous-agents-anti-patterns-gouvernance-equipe",
+      "date": "2026-11-29T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Peat : un fork du Postgres serverless de Neon, sur PostgreSQL 18 et 19",
+      "resume": "Peat est un fork du Postgres serverless de Neon publié sur GitHub, fonctionnant sur PostgreSQL 18 et 19.",
+      "pourquoi": "À regarder si vous auto-hébergez un Postgres serverless.",
+      "url": "https://github.com/Zabaca/peat",
+      "date": "2026-11-28T22:39:20+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50682897",
+        "points": 69,
+        "comments": 13
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Luciole Mono : une police de terminal conçue pour la lisibilité",
+      "resume": "Luciole Mono est une police à chasse fixe dérivée de Luciole, conçue pour les lecteurs malvoyants par Laurent Bourcellier et Jonathan Perez. Elle se présente comme une alternative à Atkinson Hyperlegible Mono, et son auteur reconnaît l'avoir réalisée avec l'aide de Claude.",
+      "pourquoi": "À installer dans votre terminal si la lisibilité du code vous compte.",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "date": "2026-11-28T12:50:15+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Archive95 : une archive indépendante du web des débuts, avec près de 270 000 pages",
+      "resume": "Archive95 préserve près de 270 000 pages et fichiers du web ancien, restaurés à partir de CD-ROM, de caches de navigateur et d'autres sources obscures, contrairement au Wayback Machine, alimenté surtout par des crawls automatiques. Le site est l'œuvre d'un seul développeur.",
+      "pourquoi": "Pratique pour retrouver des pages que les archives automatiques n'ont pas capturées.",
+      "url": "https://archive95.net/",
+      "date": "2026-11-28T21:17:51+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50682132",
+        "points": 95,
+        "comments": 13
+      }
+    }
+  ]
+}
