@@ -28,22 +28,25 @@ VENDOR = ROOT / "vendor"
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 MOD_FORMATS = {"MOD", "XM", "IT", "S3M"}
-# Version affichée en bas de page : MAJEUR.MINEUR.N, N = commits depuis BASE_COMMITS.
+# Version affichée en bas de page : MAJEUR.MINEUR.N, N = commits hors édition depuis BASE_COMMITS.
+# Les commits d'édition (scope « edition » : chore(edition), fix(edition)) ne comptent pas :
+# la mise à jour automatique des news ne fait pas monter la version.
 # N n'a pas de plafond (0.1.9 puis 0.1.10). MAJEUR et MINEUR ne changent qu'à la demande
-# de l'auteur ; à ce moment-là, remettre BASE_COMMITS au nombre de commits,
+# de l'auteur ; à ce moment-là, remettre BASE_COMMITS au nombre de commits hors édition,
 # en comptant celui du changement de version.
 # Indépendant des tags.
 VERSION_MAJEUR = 0
 VERSION_MINEUR = 1
-BASE_COMMITS = 29
+BASE_COMMITS = 21
 
 REQUIRED = ("rubrique", "source", "titre", "resume", "pourquoi", "url")
 
 
 def version() -> str:
-    """Numéro de version déduit du nombre de commits (historique complet requis)."""
+    """Numéro de version déduit du nombre de commits hors édition (historique complet requis)."""
     try:
-        out = subprocess.run(["git", "rev-list", "--count", "HEAD"], cwd=ROOT, capture_output=True,
+        out = subprocess.run(["git", "rev-list", "--count", "HEAD", "--invert-grep", "--grep=^[a-z]*(edition)"],
+                             cwd=ROOT, capture_output=True,
                              text=True, check=True).stdout.strip()
         return f"{VERSION_MAJEUR}.{VERSION_MINEUR}.{max(int(out) - BASE_COMMITS, 0)}"
     except (OSError, subprocess.CalledProcessError, ValueError):
