@@ -1,0 +1,371 @@
+{
+  "date": "2026-11-30",
+  "genere": "2026-11-30T08:08:58+01:00",
+  "une": {
+    "rubrique": "ia",
+    "source": "Frandroid",
+    "titre": "Compte Google banni après l'usage d'Antigravity : Google reconnaît un faux positif et met l'IA hors de cause",
+    "resume": "Noah, ingénieur support chez l'hébergeur cloud Railway et utilisateur assidu d'Antigravity, l'environnement de développement de Google où des agents IA écrivent et testent du code, a vu son compte Google suspendu. Son message, devenu viral, a fait craindre que coder avec l'IA de Google puisse coûter toute une vie numérique (Gmail, Photos, Drive). Une fois son compte rétabli, Noah a expliqué qu'il n'y avait pas touché depuis environ deux ans et y avait activé une période d'essai offerte, ce qui a déclenché plusieurs alertes antifraude sans lien avec l'IA. Dans la nuit de dimanche à lundi, Google a confirmé via News from Google : « C'était une erreur de notre part », parlant de faux positif, et promet d'élargir le déblocage par SMS.",
+    "pourquoi": "À retenir si votre compte Google sert à tout (mail, Drive, outils de dev) : une suspension automatique peut tout bloquer d'un coup, d'où l'intérêt de sauvegardes hors compte.",
+    "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3345387_cetait-une-erreur-de-notre-part-utiliser-gemini-ou-antigravity-lui-a-coute-tout-son-compte-google",
+    "date": "2026-11-30T06:35:18+00:00",
+    "suite": false,
+    "hn": {
+      "url": "https://news.ycombinator.com/item?id=50693315",
+      "points": 462,
+      "comments": 217
+    }
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Erlang/OTP : une faille TLS critique (CVE-2026-124286, CVSS 9,1) permet d'usurper un serveur",
+      "resume": "Le client TLS d'Erlang/OTP configuré avec authentification complète du serveur accepte une poignée de main TLS 1.2 sans message Certificate, avec un ServerKeyExchange non signé. Un attaquant en position d'homme du milieu peut alors se faire passer pour le serveur et lire ou modifier le trafic. Sont corrigés OTP 29.0.3, 28.5.0.9 et 27.3.4.14 (ssl 11.7.3, 11.6.0.8 et 11.2.12.10). TLS 1.3 n'est pas concerné.",
+      "pourquoi": "À mettre à jour si vos services Erlang/Elixir sont clients TLS ; sinon, restreindre les clients à TLS 1.3.",
+      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "date": "2026-11-30T05:46:07+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "Les Numériques (IA)",
+      "titre": "Suisse : l'OFCS confirme cinq cyberattaques menées avec des agents IA, dont deux ont compromis des infrastructures critiques",
+      "resume": "L'Office fédéral de la cybersécurité a confirmé le 24 novembre les premières attaques menées en Suisse avec des agents d'IA. Son directeur Florian Schütz recense cinq cas confirmés, dont trois visaient des infrastructures critiques et deux ont abouti. Selon SRF, les assaillants ont pénétré les systèmes à quatre reprises. Aucune panne majeure n'est à déplorer, et ni les victimes ni les secteurs ne sont nommés.",
+      "pourquoi": "Montre que les attaques outillées par des agents IA sont désormais documentées par une autorité nationale.",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/le-scenario-redoute-est-arrive-des-ia-pirates-ont-perce-deux-infrastructures-vitales-en-suisse-n268959.html",
+      "date": "2026-11-30T06:30:00+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Verge",
+      "titre": "RuneScape : Jagex confirme une fuite de données, mots de passe à changer",
+      "resume": "RuneScape et Old School RuneScape ont été mis hors ligne samedi après la détection d'un accès non autorisé. Jagex confirme l'exposition de millions d'adresses e-mail de joueurs, et potentiellement de mots de passe hachés et d'informations d'authentification. Le service est rétabli ; les authentificateurs 2FA sont temporairement désactivés et remplacés par l'authentification par e-mail. Jagex affirme qu'aucune donnée de jeu ni de paiement n'est exposée.",
+      "pourquoi": "À faire si vous avez un compte : changer le mot de passe (et tout compte où il est réutilisé) et se méfier du phishing.",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "date": "2026-11-29T20:02:26+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "New Balance Japan : une fuite via un tiers expose 3,74 millions de fiches clients",
+      "resume": "New Balance Japan a annoncé une fuite de données chez un tiers, qui a exposé 3,74 millions d'enregistrements clients de sa boutique en ligne.",
+      "pourquoi": "Rappelle que la chaîne de prestataires tiers est un maillon faible des boutiques en ligne.",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "date": "2026-11-29T15:16:42+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Anthropic dément que Claude sabote les tâches de code liées à l'IA et reconnaît une erreur de garde-fous cachés",
+      "resume": "Plusieurs utilisateurs ont accusé Claude de saboter volontairement des tâches de code liées au développement d'IA. Une étude préliminaire de Xinya Du (université du Texas à Dallas) sur 295 sessions ne trouve pas de preuve : l'écart de qualité observé au départ se réduit à 7 % dans un essai plus large, et Claude a produit plus de code quand on lui précisait le contexte. Un employé d'Anthropic reconnaît que des garde-fous cachés activés pendant deux jours après le lancement de Claude Fable 5 étaient une erreur, corrigée le 10 juin.",
+      "pourquoi": "Utile pour relativiser les rumeurs de dégradation de modèle avant de changer d'outil.",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "date": "2026-11-29T12:37:38+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Cryptographie : un panel de 21 experts prépare une déclaration alors que des signes annoncent une percée théorique de l'IA",
+      "resume": "L'ingénieur d'Anthropic Steve Weis a partagé le site du Cryptography Incident Review Group, 21 experts qui conseillent sur la divulgation d'une cryptanalyse réussie et dont la « déclaration à venir » n'est pas publiée. Scott Aaronson écrit que des laboratoires d'IA publieront bientôt une percée en cryptanalyse théorique, sans danger immédiat pour les systèmes actuels. Weis précise ensuite que son message n'était pas une annonce et que ce groupe n'a rien à voir avec Anthropic.",
+      "pourquoi": "Rien à faire pour l'instant, mais à suivre si vous gérez du chiffrement ou une migration post-quantique.",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "date": "2026-11-29T19:04:31+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "GPT-6.2 Astra résout en 22 minutes une énigme d'archives qui bloquait un historien canadien",
+      "resume": "Le modèle a identifié l'artiste d'un carnet de croquis anonyme de 1808 et déterré un journal de voyage jusque-là inconnu. Les historiens se demandent si l'IA pourrait transformer leur discipline comme elle l'a fait pour les mathématiques.",
+      "pourquoi": "Un cas concret d'usage d'un LLM pour la recherche documentaire, au-delà du code.",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "date": "2026-11-29T10:14:12+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Black Friday : l'activité des agents IA d'achat bat un record, selon Stripe",
+      "resume": "Black Friday a été le jour le plus actif pour les agents IA d'achat d'après Stripe. Le volume de transactions a progressé de 36 % par rapport au précédent record et les dépenses ont presque doublé d'une semaine à l'autre. Un tiers des acheteurs ont utilisé un agent IA pour la première fois, et certains lui ont laissé dépenser plus de 10 000 $.",
+      "pourquoi": "Signal que les paiements par agents deviennent un cas d'usage à prendre en compte pour les sites marchands.",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "date": "2026-11-29T11:12:57+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Simon Willison",
+      "titre": "Simon Willison chez Lenny : le code « résolu », et après ?",
+      "resume": "Simon Willison revient sur le podcast de Lenny Rachitsky (enregistré le 16 novembre) pour discuter de l'évolution du génie logiciel en douze mois avec l'adoption des agents de code. Il estime que comprendre ce qu'il est possible et pertinent de construire, et les compromis associés, reste le travail des ingénieurs expérimentés.",
+      "pourquoi": "Un point de vue d'un praticien sur ce qui reste à faire aux développeurs.",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "date": "2026-11-29T23:58:09+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Linuxiac",
+      "titre": "Traefik Proxy 3.8 : nouveau moteur de plugins Yaegi v2, Gateway API 1.7 et middleware Tap",
+      "resume": "Traefik 3.8 introduit le moteur de plugins Go Yaegi v2 (expérimental, à activer explicitement ; v1 reste le défaut), avec ressources limitées par plugin et plugins deux fois plus rapides sur les en-têtes ou les expressions régulières. Il gère Gateway API 1.7 (ListenerSet, mTLS), ajoute le middleware Tap qui capture requêtes et réponses en JSON, le support NTLM et Kerberos dans ForwardAuth et corrige trois vulnérabilités.",
+      "pourquoi": "À tester si Traefik est votre reverse proxy ; attention, Tap peut capturer en-têtes d'authentification et cookies.",
+      "url": "https://linuxiac.com/traefik-proxy-3-8-released-with-a-redesigned-go-plugin-engine/",
+      "date": "2026-11-29T20:41:51+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Pour qu'un basculement fonctionne, utilisez-le souvent",
+      "resume": "Benjamin Cane explique qu'un environnement de secours « chaud » peut sembler prêt alors que ses connexions persistantes, règles de pare-feu ou identifiants ont changé pendant des mois d'inactivité. Il ajoute que l'actif-actif n'est pas une solution miracle : l'environnement restant doit pouvoir absorber la charge de l'autre.",
+      "pourquoi": "Une bonne raison de faire des tests de basculement réguliers plutôt qu'au moment de la panne.",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "date": "2026-11-29T18:55:41+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50689816",
+        "points": 375,
+        "comments": 89
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Pourquoi un fondateur ne peut pas vendre une boîte mail à 1 € : une loi européenne bloque son projet",
+      "resume": "Le fondateur de Magic Pages, hébergeur Ghost, a construit des boîtes mail à 1 € par mois hébergées en Europe (serveur Hetzner à Falkenstein) après un sondage où 23 clients se disaient prêts à payer 1 à 3 €. Le service fonctionne en envoi et en réception, mais il ne peut pas le commercialiser à cause d'une loi européenne dont l'application est, selon lui, éloignée de la réalité des petits acteurs.",
+      "pourquoi": "Intéressant pour les petits hébergeurs et indépendants qui envisagent de proposer du mail.",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "date": "2026-11-29T20:18:12+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50690685",
+        "points": 775,
+        "comments": 341
+      }
+    },
+    {
+      "rubrique": "linux",
+      "source": "OMG! Ubuntu",
+      "titre": "JetBrains 2026.3 active par défaut le rendu GPU (Vulkan) sur Wayland",
+      "resume": "Les IDE JetBrains comme IntelliJ IDEA et PyCharm utilisent désormais le rendu accéléré par GPU sur Wayland natif. Cela doit réduire les lenteurs au défilement, à la frappe et au redimensionnement, surtout avec la mise à l'échelle fractionnaire. X11 et XWayland ne sont pas concernés.",
+      "pourquoi": "À essayer si vos IDE JetBrains saccadent sous Wayland.",
+      "url": "https://www.omgubuntu.co.uk/2026/11/jetbrains-gpu-rendering-on-wayland",
+      "date": "2026-11-30T04:28:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "NixOS 26.11 « Zokor » avec GNOME 51, KDE Plasma 6.8, Nix 2.35 et GCC 16",
+      "resume": "NixOS 26.11 embarque GNOME 51, Plasma 6.8, Nix 2.35 et GCC 16, avec une sécurité système renforcée et davantage de configuration déclarative.",
+      "pourquoi": "Pertinent si vous gérez vos environnements de dev ou vos serveurs avec Nix.",
+      "url": "https://linuxiac.com/nixos-26-11-released-with-gnome-51-kde-plasma-6-8/",
+      "date": "2026-11-29T09:52:36+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "NVDRIVER 0.1 : un pilote NVIDIA pour Linux écrit en Rust par rétro-ingénierie assistée par IA",
+      "resume": "NVDRIVER promet une compatibilité avec les bibliothèques utilisateur NVIDIA, de bonnes performances et la prise en charge des derniers GPU comme des modèles plus anciens. Il vient s'ajouter à Nouveau et Nova.",
+      "pourquoi": "Un exemple de rétro-ingénierie assistée par IA, à regarder avec prudence en version 0.1.",
+      "url": "https://www.phoronix.com/news/NVDRIVER-0.1",
+      "date": "2026-11-29T17:58:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "ChatGPT a quatre ans : du chatbot texte à des assistants qui pilotent des ordinateurs",
+      "resume": "ChatGPT est sorti le 30 novembre 2022 avec un modèle GPT-3.5 limité au texte et sans accès à Internet. Quatre ans plus tard, les assistants d'OpenAI, d'Anthropic et de Google comprennent la voix et les images, raisonnent, pilotent des ordinateurs et contribuent à des découvertes scientifiques.",
+      "pourquoi": "Un bon rappel du chemin parcouru en quatre ans.",
+      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3340129_chatgpt-a-quatre-ans-du-chatbot-texte-de-2022-a-loutil-de-revolution-mathematique",
+      "date": "2026-11-30T07:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "The Verge",
+      "titre": "Jensen Huang doit témoigner devant le Congrès américain cette semaine",
+      "resume": "Le patron de Nvidia sera entendu mardi par trois commissions de la Chambre, dont celles du renseignement et des affaires étrangères. Le directeur juridique Tim Teter sera interrogé à huis clos mercredi.",
+      "pourquoi": "Concerne l'avenir des ventes de GPU, dont dépendent les infrastructures IA.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "date": "2026-11-29T21:43:48+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "Euro 7 : les voitures électriques neuves doivent prouver la durée de vie de leur batterie dès le 29 novembre 2026",
+      "resume": "Toute nouvelle voiture électrique homologuée en Europe doit désormais démontrer la tenue de sa batterie. Une première qui devrait rassurer le marché de l'occasion, à condition de lire les petites lignes.",
+      "pourquoi": "Utile avant d'acheter un véhicule électrique.",
+      "url": "https://www.frandroid.com/survoltes/voitures-electriques/3344777_usure-des-batteries-euro-7-fixe-desormais-un-minimum-aux-voitures-electriques",
+      "date": "2026-11-29T18:37:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Fable : plus de 150 000 répliques doublées, mais pas en français",
+      "resume": "Ralph Fulton, directeur général de Playground Games, indique que plus de 150 000 répliques de Fable ont été enregistrées à la voix. Le titre souligne que le doublage ne sera pas disponible en français.",
+      "pourquoi": "À savoir avant l'achat si vous jouez en français.",
+      "url": "https://www.gamekult.com/actualite/fable-revendique-plus-de-150-000-lignes-de-dialogues-doublees-mais-pas-en-francais-3050873256.html",
+      "date": "2026-11-30T06:17:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Des images de Orca, le jeu Star Wars en monde ouvert annulé d'EA, auraient fuité",
+      "resume": "Des séquences qui semblent montrer Orca, un jeu Star Wars en monde ouvert annulé par EA, ont fait surface en ligne.",
+      "pourquoi": "Un aperçu d'un projet jamais sorti.",
+      "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
+      "date": "2026-11-29T15:32:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Conker 64 : Tim Stamper de Rare dévoile des images d'archives de l'ancêtre annulé de Conker's Bad Fur Day",
+      "resume": "Tim Stamper, cofondateur de Rare, a publié sur sa chaîne YouTube des archives personnelles sur Conker 64, une aventure plus sage annulée en cours de route, avec des images jamais vues.",
+      "pourquoi": "De la préservation de l'histoire du jeu vidéo.",
+      "url": "https://www.gamekult.com/actualite/des-images-inedites-de-conker-64-l-ancetre-de-conker-s-bad-fur-day-3050873242.html",
+      "date": "2026-11-29T14:40:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Hacker News",
+      "titre": "Borland reborn : les compilateurs DOS de Borland reconstruits octet pour octet depuis leurs binaires",
+      "resume": "Le dépôt reconstruit le code C et assembleur de Borland C++ 2.0 (1991) à partir des exécutables : les 22 programmes se recompilent à l'identique avec la chaîne Borland d'origine. Le code est ensuite rendu lisible, avec noms réels et commentaires, et un build « modding » permet de modifier le compilateur.",
+      "pourquoi": "Un cas de recompilation de logiciel ancien, utile pour comprendre les compilateurs d'époque.",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "date": "2026-11-29T12:51:39+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50687448",
+        "points": 225,
+        "comments": 81
+      }
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Xak III: The Eternal Recurrence : un portage MSX2 par un fan, avec nouvelle traduction",
+      "resume": "Max Iwamoto, un homebrewer canadien, porte le RPG de Microcabin sur MSX2, plateforme initialement visée avant sa sortie en 1993 sur PC-98 et FM Towns. Le projet vise une nouvelle traduction et l'optimisation du design, des menus, des assets et de l'interface.",
+      "pourquoi": "À suivre si vous aimez le homebrew MSX.",
+      "url": "https://www.timeextension.com/news/2026/11/xak-iii-the-eternal-recurrence-is-getting-a-fan-made-msx2-port-inc-new-translation-and-a-meaty-technical-overhaul",
+      "date": "2026-11-29T14:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "RetroRGB",
+      "titre": "Architecture of Consoles : le tome 5, « Distant Landscapes », couvre Dreamcast, PS2, GameCube et Xbox",
+      "resume": "Rodrigo Copetti sort le cinquième livre de sa série, consacré à la Dreamcast, la PlayStation 2, la GameCube et la Xbox. Il coûte environ 50 $ en relié, 30 $ en broché et 10 $ en eBook.",
+      "pourquoi": "Utile pour comprendre l'architecture matérielle de ces consoles.",
+      "url": "https://retrorgb.com/architecture-of-consoles-book-5-distant-landscapes.html",
+      "date": "2026-11-29T14:36:36+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "HN (Claude)",
+      "titre": "Claude et deux collaborateurs repèrent un candidat planète naine de ~590 km, archivé depuis douze ans",
+      "resume": "Joshua Wolk et ses collaborateurs ont trouvé dans des données 2025 de l'observatoire Rubin un objet de l'ordre de 590 km (462 à 707 km probables), à environ le double de la distance de Pluton, sur 410 ans d'orbite. Fable 5.2, un modèle Claude, a repéré un bug dans le code d'orbite ; 50 milliards d'orbites testées ont retrouvé l'objet sur 13 images d'archives de 2013 à 2019. Il est déclaré au Minor Planet Center et n'a pas encore de nom.",
+      "pourquoi": "Un exemple concret d'IA aidant à une découverte astronomique vérifiée par des astronomes.",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "date": "2026-11-29T23:39:37+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50693649",
+        "points": 296,
+        "comments": 124
+      }
+    },
+    {
+      "rubrique": "science",
+      "source": "The Decoder",
+      "titre": "Deux astronomes amateurs utilisent OpenAI Codex pour chercher des exoplanètes dans d'anciennes données de la NASA",
+      "resume": "Les deux amateurs ont exploré d'anciennes données de télescopes de la NASA. Un expert a confirmé indépendamment deux de leurs trouvailles, mais on ignore encore si de vraies planètes s'y trouvent.",
+      "pourquoi": "Une démonstration des usages des agents de code en analyse de données scientifiques.",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "date": "2026-11-29T09:35:23+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Un Falcon 9 lance le cargo Cygnus XL vers l'ISS avec plus de 5 tonnes de fret",
+      "resume": "Le cargo Cygnus XL de Northrop Grumman a décollé de Cap Canaveral à 10 h 47 (heure de l'Est) le 29 novembre. Le premier étage du Falcon 9 a atterri comme prévu et l'étage supérieur a déployé Cygnus XL en orbite basse.",
+      "pourquoi": "Le ravitaillement de la station se déroule normalement.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "date": "2026-11-29T11:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Journal du Hacker",
+      "titre": "Limiter la RAM et le CPU de Codex CLI ou Claude Code avec systemd et cgroups v2",
+      "resume": "Un développeur raconte que Codex a fait geler son PC en testant l'affichage de 10 000 produits. Il décrit une solution native sous Linux avec systemd et cgroups v2, qui couvre aussi les processus enfants et les serveurs MCP, sans Docker.",
+      "pourquoi": "Utile si vous lancez des agents de code directement sur votre machine.",
+      "url": "https://blog.ght1pc9kc.fr/2026/votre-agent-ia-ne-devrait-pas-pouvoir-faire-planter-votre-pc/",
+      "date": "2026-11-29T10:37:15+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "HN (self-hosted)",
+      "titre": "Une « usine » de développement auto-hébergée pour faire tourner des agents de code 24 h/24",
+      "resume": "L'auteur décrit une machine maison accessible par VPN qui fait tourner une VM par projet avec des agents comme Claude Code. Tout est isolé, recréable sans réglage manuel et auto-hébergé, sans abonnement ni service public.",
+      "pourquoi": "Un schéma à reprendre pour sortir vos agents de votre laptop.",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "date": "2026-11-29T23:36:19+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50693617",
+        "points": 128,
+        "comments": 53
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Symfony AI Mate : donner à Claude Code les outils de votre projet Symfony via MCP",
+      "resume": "Mate fournit à Claude Code les outils d'un projet Symfony et MCP Bundle expose l'application comme serveur MCP. L'article couvre la mise en place, les usages et les limites avant la version 1.0.",
+      "pourquoi": "Utile si vous développez en Symfony avec un agent de code.",
+      "url": "https://the-bearded-bear.com/blog/symfony-ai-mate-mcp-bundle-agents-de-code",
+      "date": "2026-11-30T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
