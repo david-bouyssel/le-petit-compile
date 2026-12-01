@@ -459,6 +459,13 @@
     box.hidden = false;
 
     var ctx = null, player = null, state = "stop", dur = 0, offset = 0, last = null;
+    var meter = null, buf = null, ended = false, quiet = 0, checked = 0;
+    function rewind() { offset = 0; last = null; ended = false; quiet = 0; checked = 0; }
+    function silent() {
+      meter.getFloatTimeDomainData(buf);
+      for (var i = 0; i < buf.length; i++) if (Math.abs(buf[i]) > 1e-3) return false;
+      return true;
+    }
     function mmss(t) { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ":" + pad(t % 60); }
     function setState(s, label) {
       state = s; btn.disabled = s === "load";
@@ -485,14 +492,26 @@
         player = new lib.ChiptuneJsPlayer({ context: ctx, repeatCount: -1 });
         player.gain.connect(ctx.destination);
         player.setVol(vol);
-        player.onInitialized(function () { player.load(M.fichier); });
-        player.onMetadata(function (meta) { dur = (meta && meta.dur) || 0; offset = 0; last = null; setState("play"); });
+        // Mesure du niveau, branchée avant le réglage du volume
+        meter = ctx.createAnalyser(); meter.fftSize = 16384; buf = new Float32Array(meter.fftSize);
+        player.onInitialized(function () { player.processNode.connect(meter); player.load(M.fichier); });
+        player.onMetadata(function (meta) { dur = (meta && meta.dur) || 0; rewind(); setState("play"); });
         player.onProgress(function (p) {
+          if (last && p.pos < last.pos) rewind();   // retour au début pris en compte par le lecteur
           // libopenmpt compte le temps sans fin : à chaque boucle, la position dans le morceau
           // (ordre, ligne) revient en arrière, et le compteur repart de zéro.
           var back = last && (p.order < last.order || (p.order === last.order && p.row < last.row));
-          if (back && dur && p.pos - offset > dur - 5) offset = p.pos;
-          last = { order: p.order, row: p.row };
+          if (back && dur && p.pos - offset > dur - 5) { offset = p.pos; ended = true; }
+          if (dur && p.pos - offset > dur) ended = true;
+          last = { order: p.order, row: p.row, pos: p.pos };
+          // Certains modules finissent sur un fondu ou un arrêt, et la boucle reste muette :
+          // après la fin, 3 secondes de silence relancent le morceau depuis le début.
+          if (ended && p.pos - checked >= 0.25) {
+            checked = p.pos;
+            if (!silent()) quiet = 0;
+            else if (!quiet) quiet = p.pos;
+            else if (p.pos - quiet >= 3) { rewind(); player.setPos(0); }
+          }
           timeEl.textContent = mmss(p.pos - offset) + (dur ? " / " + mmss(dur) : "");
         });
         player.onError(function (e) {
