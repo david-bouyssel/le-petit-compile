@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-01",
+  "genere": "2026-12-01T08:08:54+01:00",
+  "une": {
+    "rubrique": "secu",
+    "source": "The Hacker News",
+    "titre": "Anthropic publie une attaque quantique sur les réseaux euclidiens de ML-KEM et ML-DSA, jugée très loin d'être praticable",
+    "resume": "Un algorithme quantique trouvé par les modèles Claude non publiés d'Anthropic peut, en théorie, résoudre certains problèmes mathématiques sur lesquels reposent ML-KEM et ML-DSA plus vite que toute méthode connue quand la taille des clés augmente. Il s'agit des deux standards censés protéger les données contre les futurs ordinateurs quantiques. Un groupe indépendant de 21 cryptographes (CIRG) conclut à l'absence de menace pratique : pour les tailles de clés réellement utilisées, l'attaque coûte bien plus cher que les meilleures attaques déjà connues, elles-mêmes hors de portée, et son échelle est qualifiée de « galactique ». Anthropic précise que le résultat ne change rien à la sécurité des systèmes actuels, tout en disant avoir moins confiance dans la tenue à long terme des réseaux structurés. Les quatre articles théoriques sont publiés avec des preuves vérifiées par machine en Lean 4. Les deux parties recommandent de poursuivre la migration vers la cryptographie post-quantique.",
+    "pourquoi": "À retenir si vous préparez une migration post-quantique : continuez, visez le niveau de sécurité le plus élevé, privilégiez des schémas hybrides et concevez des systèmes capables de changer d'algorithme vite.",
+    "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+    "date": "2026-12-01T02:29:47+00:00",
+    "suite": false,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "La CISA ajoute des failles Rejetto HFS et TYPO3 à son catalogue des vulnérabilités exploitées",
+      "resume": "La CISA a ajouté lundi à son catalogue KEV la faille CVE-2026-61500 de Rejetto HFS (CVSS v4 9.3), qui permet à un attaquant distant non authentifié de forger un cookie d'administrateur et d'exécuter du code, ainsi que la CVE-2026-125160 de TYPO3 (6.3). GreyNoise décrit une campagne où un acteur a compromis un serveur HFS pour s'en servir de relais contre des serveurs Check Point Security Management avec des outils offensifs pilotés par IA. Les agences fédérales doivent corriger HFS avant le 3 décembre 2026 et TYPO3 avant le 14 décembre 2026.",
+      "pourquoi": "À mettre à jour sans attendre si vous exposez un HFS ou un TYPO3, surtout en version 10.4 à 14.3 non patchée.",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "date": "2026-12-01T05:10:24+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Faille critique de RubyGems.org : n'importe quel compte avec une clé API de publication aurait pu exécuter du code sur le registre",
+      "resume": "RubyGems.org a corrigé une faille critique : un compte disposant d'une clé API autorisant la publication pouvait injecter une expression régulière contrôlée par l'attaquant dans les métadonnées d'un gem envoyé. Lors de tests locaux, les mainteneurs l'ont enchaînée avec un bogue de corruption mémoire du compilateur d'expressions régulières de Ruby pour obtenir une exécution de code à distance.",
+      "pourquoi": "Rappelle l'intérêt de limiter les droits des clés API de publication et de suivre les avis de sécurité des registres de paquets que vous utilisez.",
+      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "date": "2026-11-30T10:43:14+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "RabbitMQ : une faille critique permet d'obtenir des jetons privilégiés sans identifiants (GHSA-cfvg-5q96-8mhm)",
+      "resume": "Sur les déploiements utilisant la connexion OAuth2 du plugin de gestion, toute personne atteignant le port de gestion peut obtenir des jetons d'accès privilégiés sans s'authentifier (CVSS 9.1). Les versions corrigées 4.4.1 et 4.3.8 existent depuis le 16 novembre. Il n'y a pas de correctif communautaire pour la branche 4.2, uniquement via Broadcom. En attendant, retirer le paramètre management.oauth_client_secret ou placer une authentification devant le port de gestion. Aucune attaque n'est signalée à ce stade, et la mise à jour ne supprime pas un compte administrateur déjà créé.",
+      "pourquoi": "À vérifier si vous exposez l'interface de gestion RabbitMQ avec OAuth2 : mettez à jour et contrôlez les comptes administrateurs existants.",
+      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "date": "2026-11-30T12:23:02+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Des pirates exploitent une faille critique du plugin WordPress WP Rocket",
+      "resume": "Des attaquants exploitent activement la faille CVE-2026-125812 du plugin de cache WP Rocket, qui permet d'exécuter du code PHP arbitraire sur les sites WordPress concernés, selon BleepingComputer.",
+      "pourquoi": "Utile si vous gérez des sites WordPress : vérifiez la version de WP Rocket installée et appliquez le correctif de l'éditeur.",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "date": "2026-11-30T16:20:14+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "Lobsters",
+      "titre": "usb2shell : un périphérique USB piégé permet d'obtenir un shell root sur Linux (CVE-2026-98232)",
+      "resume": "Une faille de dépassement de pile dans le cœur SCSI de Linux (scsi_cdl_enable()) se déclenche pendant l'analyse automatique d'un périphérique de stockage USB branché, sans montage ni interaction. Les noyaux 6.5 et suivants sont touchés ; les correctifs sont dans les versions 6.6.158, 6.12.112, 6.18.54, 7.2.8 et 7.3. Les chercheurs ont obtenu une exécution de commande en root sur un noyau Debian standard avec KASLR activé, mais l'attaque exige un accès physique à un port USB.",
+      "pourquoi": "Concerne surtout les machines dont les ports USB sont accessibles à des tiers : mettez le noyau à jour ou empêchez le chargement de usb-storage et uas sur ces ports.",
+      "url": "https://www.usb2shell.com/",
+      "date": "2026-11-30T17:34:10+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50706614",
+        "points": 218,
+        "comments": 92
+      }
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Le registrar easyDNS victime d'une fuite : données personnelles et clés AWS de clients volées",
+      "resume": "Le registrar canadien easyDNS indique que des attaquants ont volé des informations personnelles de certains clients ainsi que des clés AWS après avoir pénétré son compte AWS la semaine dernière.",
+      "pourquoi": "Si vous êtes client easyDNS, changez vos mots de passe et faites tourner toutes les clés AWS que vous auriez confiées au service.",
+      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "date": "2026-11-30T08:53:56+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "La campagne « React2Keys », pilotée par IA, a volé des identifiants dans 400 organisations",
+      "resume": "Une campagne automatisée de vol d'identifiants baptisée « React2Keys » a dérobé plus de 50 000 identifiants sur 19 000 hôtes, répartis dans 400 organisations, d'après BleepingComputer.",
+      "pourquoi": "Un rappel de l'ampleur que prennent les campagnes automatisées : cherchez les secrets exposés dans vos dépôts et vos hôtes.",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "date": "2026-11-30T12:39:54+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Anthropic retarde d'au moins six semaines le pré-entraînement de ses prochains modèles et déplace plus de 100 personnes vers la sécurité",
+      "resume": "Dario Amodei explique que le pré-entraînement de la prochaine génération est reporté de novembre à janvier, avec prolongation possible si les progrès sont insuffisants. Plus de 100 employés supplémentaires rejoignent des projets de sécurité, et Anthropic a aussi suspendu les sorties larges de nouveaux modèles de pointe. L'entreprise teste un délai de 14 jours avant d'utiliser un nouveau modèle pour la recherche qui améliore les modèles suivants. Amodei défend une loi contraignante avec une attente de 60 à 90 jours et précise que la pause est une précaution, pas la réponse à un incident.",
+      "pourquoi": "Peut décaler le calendrier des prochains modèles sur lesquels vous comptez pour vos outils et agents.",
+      "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+      "date": "2026-11-30T14:55:18+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "SpaceXSI fond Cursor dans Grok Build et retire la marque rachetée 60 milliards de dollars en août",
+      "resume": "SpaceXSI regroupe Cursor et ses outils de codage IA sous la nouvelle marque Grok Build. L'application de bureau reçoit une fenêtre d'agents entièrement réécrite, des projets multijoueurs et l'usage de l'ordinateur. L'entreprise annonce aussi vouloir porter sa capacité de calcul à plus de 10 GW et lancer son premier satellite Starmind en 2027.",
+      "pourquoi": "À suivre si Cursor fait partie de votre outillage : son avenir passe désormais par Grok Build.",
+      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+      "date": "2026-11-30T20:00:35+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hugging Face Blog",
+      "titre": "Ai2 publie Olmicro : cinq petits modèles de base entièrement ouverts, de 275 millions à 2,7 milliards de paramètres",
+      "resume": "Olmicro est une suite de cinq modèles de base pour la recherche et l'expérimentation, avec un contexte allant jusqu'à 64K tokens et une architecture hybride qui réduit la mémoire nécessaire pour les longues entrées. Le plus grand, Olmicro 2.7B, égale de bons modèles ouverts de taille comparable avec nettement moins de tokens d'entraînement. Ai2 ouvre tout : modèles, points de contrôle intermédiaires, données d'entraînement, code et évaluations.",
+      "pourquoi": "Idéal pour bidouiller et étudier des LLM sur du matériel modeste.",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "date": "2026-11-30T16:17:39+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hacker News",
+      "titre": "Cloudflare ouvre les poids de Clairic et de Clairic-flash, ses modèles d'extraction de données",
+      "resume": "Cloudflare publie en poids ouverts une nouvelle version de Clairic, améliorée sur les documents complexes (images et PDF, tableaux, listes, dates), et Clairic-flash, une variante plus légère de 9 milliards de paramètres. Les deux modèles sont hébergés sur Workers AI et leurs poids sont disponibles sur Hugging Face.",
+      "pourquoi": "Utile pour extraire des champs structurés de documents sans passer par un grand modèle généraliste.",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "date": "2026-12-01T03:08:58+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50710269",
+        "points": 90,
+        "comments": 16
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "Les Numériques (IA)",
+      "titre": "AI Act : dès le 2 décembre, les contenus générés par les chatbots doivent porter une signature invisible",
+      "resume": "À partir du 2 décembre, les textes, images, voix et vidéos générés par les chatbots doivent embarquer une signature invisible révélant leur origine artificielle. Le même jour, l'Europe interdit les IA capables de déshabiller une personne réelle à partir d'une simple photo.",
+      "pourquoi": "Concerne quiconque intègre ChatGPT, Claude ou Gemini dans un produit ou un service destiné à l'Europe.",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/ai-act-l-europe-impose-mercredi-deux-nouvelles-regles-a-chatgpt-claude-et-gemini-et-elles-vous-concernent-n268992.html",
+      "date": "2026-11-30T14:18:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Débusquer un étranglement TCP caché dans le noyau Linux : l'enquête de CDN77",
+      "resume": "CDN77 raconte l'enquête sur des téléchargements dont le débit s'effondrait sur certaines connexions pendant des heures avant de se rétablir seul, sans erreur visible ni cause réseau, configuration ou version de noyau identifiable. Les serveurs de la société exécutent un nginx fortement modifié, qui s'est révélé central dans l'histoire. Le billet est présenté comme écrit sans IA.",
+      "pourquoi": "Un bon cas d'école de diagnostic de performance réseau pour qui exploite nginx et Linux en production.",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "date": "2026-11-30T15:52:24+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50699391",
+        "points": 356,
+        "comments": 42
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "Nvdriver : un pilote noyau Linux libre en Rust, écrit en clean-room, pour les GPU Nvidia",
+      "resume": "Nvdriver est présenté comme un pilote noyau Linux open source pour GPU Nvidia, écrit en Rust et développé en clean-room. Le projet a recueilli 862 points sur Hacker News.",
+      "pourquoi": "À surveiller si vous attendez une alternative libre aux pilotes Nvidia sous Linux.",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "date": "2026-11-30T12:24:47+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50698903",
+        "points": 862,
+        "comments": 420
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Le langage Roc atteint sa version 0.1.0 après huit ans de développement",
+      "resume": "Roc, langage « rapide, convivial et fonctionnel », sort sa première version numérotée. Elle compile vers des binaires autonomes (avec rechargement à chaud) ou vers WebAssembly, combine inférence de types Hindley-Milner et inférence de pureté, et repose sur un système de plateformes et d'applications. Son auteur précise que la 0.1 n'est pas la 1.0.",
+      "pourquoi": "À essayer si vous voulez tester un langage fonctionnel inspiré d'Elm visant des binaires rapides.",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "date": "2026-11-30T12:52:37+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Firefox 161 : VPN par site, effacement des données en un clic et remplissage des codes de carte",
+      "resume": "Firefox 161 permet d'enregistrer et de remplir automatiquement les codes de sécurité des cartes bancaires enregistrées, d'activer le VPN intégré uniquement sur des sites choisis et d'effacer les données de navigation via un nouveau bouton. De nouveaux thèmes sont aussi proposés.",
+      "pourquoi": "Mise à jour à connaître pour les tests de navigateur et les réglages de confidentialité.",
+      "url": "https://web.developpez.com/actu/389578/Mozilla-lance-Firefox-161-qui-propose-des-parametres-VPN-specifiques-a-chaque-site-un-nettoyage-des-donnees-du-navigateur-en-un-clic-ainsi-que-de-nouveaux-themes/",
+      "date": "2026-11-30T12:23:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Raspberry Pi OS passe aux images ISO quotidiennes à cause des failles signalées avec l'aide de l'IA",
+      "resume": "Raspberry Pi publiait des images tous les quelques mois ; elles seront désormais mises à jour chaque jour, en raison de l'afflux de problèmes de sécurité remontés dans l'écosystème open source grâce aux IA et LLM. Les images d'installation n'embarqueront plus de navigateur web préinstallé, pour réduire la surface.",
+      "pourquoi": "Préférez une image récente pour tout nouveau déploiement sur Raspberry Pi.",
+      "url": "https://www.phoronix.com/news/Raspberry-Pi-OS-Daily-ISOs",
+      "date": "2026-11-30T14:25:01+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Git 2.98-rc0 : la route vers Git 3.0 continue",
+      "resume": "Phoronix signale la publication de Git 2.98-rc0, version de développement qui fait suite à la sortie de Git 2.56 et poursuit la marche vers Git 3.0.",
+      "pourquoi": "Un jalon à garder en vue si vous maintenez des outils ou scripts reposant sur Git.",
+      "url": "https://www.phoronix.com/news/Git-2.98-rc0",
+      "date": "2026-11-30T17:39:27+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "OpenAI et Apple s'accusent mutuellement de vol de secrets industriels dans le même procès",
+      "resume": "La bataille judiciaire entre Apple et OpenAI prend une nouvelle dimension : les deux groupes s'accusent désormais, dans la même procédure, d'avoir pillé leurs secrets industriels.",
+      "pourquoi": "Un conflit qui pèse sur l'avenir des intégrations de ChatGPT sur iPhone et des projets matériels d'OpenAI.",
+      "url": "https://www.frandroid.com/culture-tech/juridique/3347427_openai-accuse-apple-de-lui-avoir-vole-des-secrets-la-guerre-de-liphone-et-de-chatgpt-senvenime",
+      "date": "2026-12-01T06:36:45+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Ars Technica",
+      "titre": "Valve annule le prochain Steam Next Fest, submergé par les démos assistées par IA",
+      "resume": "Valve annule le Steam Next Fest de février. Selon Ars Technica, le processus de validation de la plateforme ne suit pas « l'augmentation substantielle récente » du nombre de jeux, avec un afflux de démos produites avec l'aide de l'IA.",
+      "pourquoi": "Illustre l'effet de la production de contenu par IA sur les plateformes de distribution, utile aux développeurs indépendants qui comptaient sur l'événement.",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "date": "2026-11-30T22:19:21+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Ars Technica",
+      "titre": "Google étend la vérification par SMS pour débloquer les comptes suspendus",
+      "resume": "Google annonce l'extension de la vérification par SMS pour rétablir des comptes suspendus, au lendemain de l'affaire du compte banni après l'usage d'Antigravity, où Google avait reconnu un faux positif.",
+      "pourquoi": "Utile à connaître si un compte Google lié à vos outils de dev venait à être suspendu.",
+      "url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+      "date": "2026-11-30T17:39:34+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "GTA 6 reçoit son plus gros patch à ce jour sur PS5 et Xbox Series",
+      "resume": "Grand Theft Auto 6 a reçu un grand correctif le 30 novembre sur PlayStation 5 et Xbox Series X/S. Eurogamer en détaille le contenu dans ses notes de mise à jour.",
+      "pourquoi": "À lire si vous jouez à GTA 6 : le détail des correctifs est dans les notes de version.",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
+      "date": "2026-11-30T11:17:20+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Blizzard : Ion Hazzikostas devient producteur exécutif de World of Warcraft, Holly Longdale prend en charge les jeux historiques",
+      "resume": "Le directeur de jeu de longue date de WoW, Ion Hazzikostas, devient producteur exécutif et succède à Holly Longdale. Celle-ci doit « assembler une équipe » consacrée aux jeux historiques de Blizzard, dont StarCraft et Diablo.",
+      "pourquoi": "Signale une attention renouvelée de Blizzard pour ses anciennes licences.",
+      "url": "https://www.eurogamer.net/world-of-warcraft-boss-blizzard-legacy-games-starcraft-diablo",
+      "date": "2026-11-30T22:37:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "BioWare effacé du web par EA : des fans archivent 18 ans d'articles",
+      "resume": "Le site de BioWare redirige désormais vers une déclaration sur le site d'EA annonçant que le studio n'existe plus, ce qui rend inaccessibles les annonces et billets d'archive. Un groupe de fans a créé une archive indépendante de 18 ans d'articles sur Mass Effect et Dragon Age.",
+      "pourquoi": "Un exemple de plus de la fragilité des contenus de jeux hébergés par les éditeurs.",
+      "url": "https://www.rockpapershotgun.com/ea-turn-biowares-website-into-a-corporate-tombstone-leading-fans-to-independently-archive-18-years-worth-of-mass-effect-and-dragon-age-blogs-and-news",
+      "date": "2026-11-30T18:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "BleepingComputer",
+      "titre": "RuneScape : Jagex annonce une fuite de données et demande de changer les mots de passe",
+      "resume": "Jagex, éditeur de RuneScape et Old School RuneScape, indique que des attaquants ont volé des données de joueurs après avoir pénétré ses systèmes, et conseille de changer son mot de passe.",
+      "pourquoi": "À faire sans attendre si vous avez un compte Jagex, et pensez à changer le mot de passe partout où vous l'avez réutilisé.",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "date": "2026-11-30T10:10:14+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Un hack de fan ajoute le jeu à deux à Castlevania: Bloodlines sur Mega Drive",
+      "resume": "Un nouveau hack de fan pour Castlevania: Bloodlines (1994) sur Sega Mega Drive apporte un mode deux joueurs à l'action du jeu.",
+      "pourquoi": "Pour redécouvrir un classique de la Mega Drive en coopération.",
+      "url": "https://www.timeextension.com/news/2026/11/fan-hack-brings-two-player-action-to-castlevania-bloodlines-for-sega-mega-drive",
+      "date": "2026-11-30T17:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Kingdom Hearts Coded, exclusivité japonaise sur mobile de 2008, a été archivé",
+      "resume": "Le préservationniste Yuvi (« YuviApp ») a archivé Kingdom Hearts Coded, jeu mobile japonais de Square Enix sorti en 2008, abandonné depuis. Ce spin-off épisodique, situé entre Re:Chain of Memories et 358/2 Days, a compté huit épisodes entre 2008 et fin 2010.",
+      "pourquoi": "Une victoire pour la préservation des jeux mobiles japonais anciens.",
+      "url": "https://www.timeextension.com/news/2026/11/preservationist-archives-original-japan-only-kingdom-hearts-coded",
+      "date": "2026-11-30T15:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Analogue 3D : la mise à jour 3DOS 1.7.0 ajoute le profil « Unleashed+ » et améliore les couleurs 32 bits",
+      "resume": "La mise à jour 3DOS 1.7.0 de l'Analogue 3D, clone Nintendo 64 à base de FPGA, apporte un profil « Unleashed+ » qui optimise le processeur pour contourner des limites de bande passante mémoire, en agrandissant notamment les tampons de lecture et d'écriture. Elle améliore aussi le traitement des couleurs 32 bits.",
+      "pourquoi": "Intéresse les propriétaires de la console qui veulent plus de performance et un meilleur rendu.",
+      "url": "https://www.timeextension.com/news/2026/11/new-analogue-3d-update-introduces-advanced-overclock-feature-and-improved-32-bit-colour-processing",
+      "date": "2026-11-30T13:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "La galaxie du Fantôme a doublé de taille en un temps record",
+      "resume": "Une galaxie lointaine a connu une poussée de croissance explosive en doublant de taille en seulement un milliard d'années. Jusqu'ici, les scientifiques pensaient que les galaxies grandissaient par accumulation de gaz dans leurs disques, qui déclenche la formation d'étoiles.",
+      "pourquoi": "Remet en cause un modèle de croissance des galaxies.",
+      "url": "https://www.space.com/astronomy/galaxies/the-phantom-galaxy-doubled-its-size-in-record-time-and-astronomers-may-finally-know-why",
+      "date": "2026-11-30T22:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Une naine blanche a survécu à sa propre explosion en supernova",
+      "resume": "Des astronomes ont découvert une naine blanche qui a survécu à une supernova de type Ia après avoir « trop mangé » sur son étoile compagne. La supernova, SN 2024vjm, l'une des plus faibles jamais observées, s'est produite dans la galaxie NGC 6744, à plus de 30 millions d'années-lumière.",
+      "pourquoi": "Un cas inhabituel pour comprendre la fin des supernovas de type Ia.",
+      "url": "https://www.space.com/astronomy/stars/astronomers-discover-an-invincible-star-that-survived-its-own-supernova-explosion",
+      "date": "2026-11-30T17:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Le cargo Cygnus XL de Northrop Grumman doit rejoindre l'ISS le 1er décembre",
+      "resume": "Le cargo robotisé Cygnus XL, lancé deux jours plus tôt par une Falcon 9 depuis la Floride, doit atteindre la Station spatiale internationale vers 2 h 35 EST (7 h 35 GMT) le 1er décembre. Space.com propose un direct de l'amarrage, avec une couverture dès 1 h 10 EST.",
+      "pourquoi": "Une occasion de suivre un rendez-vous orbital en direct.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
+      "date": "2026-11-30T23:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Hacker News",
+      "titre": "Guide visuel des harnais d'agents : Pi, OpenCode, Hermes et OpenClaw comparés",
+      "resume": "Maarten Grootendorst explore le code source de quatre harnais d'agents avec plus de 30 schémas. Pi est le plus minimaliste, OpenCode passe par un serveur partagé pour plusieurs clients, Hermes réinjecte les compétences dans sa mémoire et OpenClaw gère plus de 30 canaux de discussion. Le guide part d'un harnais pédagogique, TinyAgent.",
+      "pourquoi": "Aide à choisir et comprendre un harnais d'agent avant de bâtir le vôtre.",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "date": "2026-11-30T16:45:17+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50702171",
+        "points": 251,
+        "comments": 41
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Workflow Claude Code : explorer, planifier, coder, vérifier",
+      "resume": "The Bearded Bear décrit un workflow Claude Code en quatre phases, qui s'appuie sur le mode plan, un fichier SPEC.md, une session fraîche et /goal, pour éviter les corrections sans fin.",
+      "pourquoi": "Directement applicable si vous codez avec Claude Code au quotidien.",
+      "url": "https://the-bearded-bear.com/blog/workflow-claude-code-explorer-planifier-coder-verifier",
+      "date": "2026-12-01T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Philipp Schmid",
+      "titre": "Que sont les essaims d'agents ?",
+      "resume": "Philipp Schmid décrit des essaims d'agents : des agents pairs isolés qui travaillent en parallèle autour d'un tableau de messages partagé, avec un vérificateur indépendant. Cela utilise du calcul supplémentaire pour l'exécution parallèle, des contextes propres et un routage souple entre modèles.",
+      "pourquoi": "Un schéma d'architecture à connaître pour orchestrer plusieurs agents.",
+      "url": "https://www.philschmid.de/what-are-agent-swarms",
+      "date": "2026-12-01T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "HN (LLM)",
+      "titre": "DoorDash a réduit de 98 % le coût de sa recherche par LLM sans perdre en précision",
+      "resume": "DoorDash décrit sur son blog comment l'entreprise a réduit de 98 % les coûts de recherche par LLM sans perte de précision. L'article a atteint 209 points sur Hacker News.",
+      "pourquoi": "Un retour d'expérience utile pour maîtriser les coûts d'une recherche à base de LLM.",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "date": "2026-11-30T18:11:45+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50703563",
+        "points": 209,
+        "comments": 174
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Device : une station audio numérique libre et gratuite pour Mac, Windows et Linux",
+      "resume": "Device, en version 0.5, est une station audio numérique gratuite et open source, sans abonnement ni compte. Elle propose 44 instruments et effets, accepte les plugins VST3 et CLAP (Audio Units sur Mac) et exporte en WAV ou MP3, avec des stems et des fichiers MIDI.",
+      "pourquoi": "À essayer pour composer sans payer de licence.",
+      "url": "https://devicedaw.github.io/",
+      "date": "2026-11-30T19:18:14+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50704595",
+        "points": 138,
+        "comments": 60
+      }
+    }
+  ]
+}
