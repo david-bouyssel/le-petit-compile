@@ -151,9 +151,11 @@
             font: 500 13.5px var(--sans); color: var(--muted); }
   summary::-webkit-details-marker { display: none; }
   summary::before { content: "+"; font: 400 18px/1 var(--serif); color: var(--accent); width: 12px; }
-  details[open] summary::before { content: "–"; }
-  summary a { font: 600 17px var(--serif); color: var(--ink); text-decoration: none; }
-  summary a:hover { color: var(--accent); }
+  details[open] > summary::before { content: "–"; }
+  /* Ligne d'édition : le « + » déplie, le reste de la ligne mène à la page */
+  summary a { flex: 1; display: flex; gap: 14px; flex-wrap: wrap; align-items: baseline; color: inherit; text-decoration: none; }
+  summary a b { font: 600 17px var(--serif); color: var(--ink); }
+  summary a:hover b { color: var(--accent); }
   details ul { list-style: none; padding: 0 0 14px 26px; margin: 0; columns: 2 320px; column-gap: 32px; }
   details li { break-inside: avoid; display: flex; gap: 10px; align-items: baseline; padding: 3px 0; font-size: 15.5px; line-height: 1.4; }
   details li .sq { width: 6px; height: 6px; background: var(--c); flex: none; transform: translateY(-2px); }
@@ -441,8 +443,8 @@
 
   // Archives
   function archEdition(e) {
-    return '<details><summary><a href="' + esc(e.href) + '">N° ' + esc(e.numero) + '</a><span>' + esc(fmt(e.date, false, true)) + '</span>' +
-      '<span>' + e.items.length + ' liens</span></summary><ul>' +
+    return '<details><summary><a href="' + esc(e.href) + '"><b>N° ' + esc(e.numero) + '</b><span>' + esc(fmt(e.date, false, true)) + '</span>' +
+      '<span>' + e.items.length + ' liens</span></a></summary><ul>' +
       e.items.map(function (i) {
         return '<li style="--c:' + esc(color(i.rubrique)) + '" title="' + esc(rubName(i.rubrique)) + '"><span class="sq"></span>' +
           '<a href="' + safeUrl(i.url) + '" target="_blank" rel="noopener">' + esc(i.titre) + '</a></li>';
