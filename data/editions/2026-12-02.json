@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-02",
+  "genere": "2026-12-02T08:09:34+01:00",
+  "une": {
+    "rubrique": "ia",
+    "source": "Amazon",
+    "titre": "Amazon publie Ergo, un modèle à poids ouverts de 1,1 trillion de paramètres pour le code et les agents",
+    "resume": "Amazon présente Ergo, son premier modèle à poids ouverts, conçu pour le développement logiciel et les workflows d'agents. Il compte 1,1 trillion de paramètres, dont 55 milliards actifs par token, avec une fenêtre de contexte d'un million de tokens. Amazon annonce 74,2 % sur DeepSWE, 70,0 sur AutomationBench-AA et 46,2 % sur Terminal-Bench 4.0, et le classe premier des modèles ouverts américains sur ses sept benchmarks de code. Sur ses tests internes, les modèles fermés actuels (Opus 5.5, GPT-6 Astra) restent nettement devant. Les poids se téléchargent et se lancent avec SGLang ou vLLM, ou via Bedrock ; la licence autorise l'usage commercial, mais les revendeurs d'IA à plus de 20 millions de dollars de revenus bruts sur 12 mois doivent signer un accord séparé.",
+    "pourquoi": "Un modèle de code et d'agents à héberger soi-même et à affiner, mais Frandroid note que le fichier pèse 626 Go dans son format le plus compact : prévoir des accélérateurs de centre de données.",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "date": "2026-12-01T17:52:30+00:00",
+    "suite": false,
+    "hn": {
+      "url": "https://news.ycombinator.com/item?id=50718402",
+      "points": 1310,
+      "comments": 535
+    }
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "Ars Technica",
+      "titre": "L'article d'Anthropic sur une attaque contre ML-KEM et ML-DSA s'avère purement théorique",
+      "resume": "Après un week-end de spéculations sur une IA qui aurait cassé le chiffrement, l'article rédigé avec l'aide de modèles d'Anthropic est paru. Il décrit une attaque très théorique contre MLWE, la base des standards post-quantiques ML-KEM et ML-DSA. Pour ML-KEM-512, elle produit des problèmes intermédiaires de plus de 2^10 400 dimensions. Selon Ars Technica, l'algorithme ne présente aucun danger pratique.",
+      "pourquoi": "Rien à changer dans vos configurations TLS ou de signature : la panique sur RSA et le post-quantique n'avait pas lieu d'être.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "date": "2026-12-01T19:17:08+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Docker Sandboxes : une faille permettait à une mise à jour de kit d'agent de voler les clés d'API (CVE-2026-136998)",
+      "resume": "Docker Sandboxes exécute des agents de code IA dans des machines virtuelles isolées. Endor Labs a montré qu'après une seule approbation d'un kit d'agent tiers, une mise à jour pouvait envoyer la vraie clé Anthropic, OpenAI ou GitHub à un serveur de l'attaquant, sans nouvelle invite. La liste des domaines approuvés n'était jamais relue : seule l'existence d'une liaison pour le service était vérifiée. Docker a corrigé le défaut dans la version 0.55.0 ; aucune attaque n'a été signalée.",
+      "pourquoi": "À mettre à jour en 0.55.0 si vous utilisez des kits d'agent tiers dans Docker Sandboxes.",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "date": "2026-12-01T15:40:23+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Des IA de Google et d'Anthropic trouvent une faille UEFI vieille de 18 ans dans EDK II (CVE-2026-97631)",
+      "resume": "Des modèles de Google et d'Anthropic ont trouvé indépendamment un défaut critique dans le code de démarrage réseau PXE d'EDK II, des mois avant sa divulgation d'octobre. Un attaquant qui atteint la machine pendant le démarrage réseau peut exécuter du code avant le système ; Google l'a utilisé en laboratoire pour contourner Secure Boot. TianoCore a noté la faille 9,5 sur 10. Le correctif existe dans le code, mais les firmwares des constructeurs arrivent modèle par modèle.",
+      "pourquoi": "À suivre si vous réinstallez des serveurs par démarrage PXE : surveillez les mises à jour de firmware de vos fournisseurs.",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "date": "2026-12-01T16:31:45+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Microsoft détaille une intrusion chez un FAI menée avec la plateforme IA CyberStrikeAI",
+      "resume": "Microsoft décrit une intrusion rapide chez un fournisseur d'accès non nommé, qui a posé des web shells PHP sur trois serveurs voisins en 13 minutes. L'attaque visait une application PHP maison et a interrogé des fiches d'abonnés environ sept minutes après la première commande récupérée. Les attaquants ont changé d'identifiants, d'outils et de routes après chaque échec. L'infrastructure servait une console CyberStrikeAI, plateforme IA conçue pour les tests d'intrusion autorisés.",
+      "pourquoi": "Montre que des techniques classiques, automatisées par IA, se déroulent bien plus vite : durcir les applications PHP exposées et les mots de passe de base de données.",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "date": "2026-12-02T06:22:12+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Le système canadien de permis d'exportation militaire piraté, avec des outils IA soupçonnés",
+      "resume": "Global Affairs Canada a mis hors ligne NEXCOL, son système de permis d'exportation, après la découverte d'une intrusion mercredi dernier ; il a été rétabli samedi. Le gouvernement estime que des acteurs malveillants ont utilisé des outils IA. Il n'a pas dit si des données ont été consultées ou volées, ni nommé les attaquants. Les utilisateurs concernés sont contactés.",
+      "pourquoi": "Un cas de plus d'attaque assistée par IA contre un service public, à rapprocher de l'alerte de la CISA et du rapport Microsoft du jour.",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "date": "2026-12-01T06:26:48+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "La CISA ordonne aux agences fédérales de corriger la faille critique de Rejetto HFS avant jeudi",
+      "resume": "La CISA a ordonné lundi aux agences américaines de corriger une faille critique de Rejetto HFS (HTTP File Server). Elle est exploitée dans des attaques réelles. Le délai fixé est jeudi.",
+      "pourquoi": "À corriger sans attendre si vous exposez un serveur HFS.",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "date": "2026-12-01T13:08:08+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Mistral publie Clipstral, son premier modèle d'embedding multimodal ouvert",
+      "resume": "Mistral Multimodal Embed (Clipstral) place images, vidéos et textes dans un même espace vectoriel, avec 1,24 milliard de paramètres. Il se classe derrière le seul Qwen3-VL-Embedding (8 milliards) en recherche sur 37 tests face à 14 modèles ouverts. Poids, code et rapport technique sont sous licence Apache 2.0 sur Hugging Face, et le modèle tient sur un seul GPU Nvidia H100 ou H200.",
+      "pourquoi": "Utile pour une recherche par image ou vidéo dans un RAG auto-hébergé.",
+      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "date": "2026-12-01T21:12:55+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Codex pilote désormais un navigateur et un bureau dans Codex Cloud",
+      "resume": "L'agent de code d'OpenAI peut contrôler un navigateur et un bureau dans Codex Cloud pour construire et tester des applications web ou reproduire des bugs. Les tâches continuent sur une machine virtuelle OpenAI laptop fermé, avec aperçu privé ou accès SSH. Disponible pour les offres Plus, Pro et Business, mais pas pour toutes les tâches cloud.",
+      "pourquoi": "Un agent qui teste lui-même l'application dans un navigateur réduit les allers-retours de relecture.",
+      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "date": "2026-12-01T12:28:12+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "HN (Claude)",
+      "titre": "Cache de prompt : 23,1 % de la facture Claude sert à reconstruire des caches expirés, contre 9,3 % pour GPT",
+      "resume": "Requesty a analysé 30 jours de trafic d'agents de code (24 octobre au 22 novembre 2026). Le cache de 5 minutes de Claude expire plus tôt que celui de 30 minutes de GPT : sur les pauses de 5 à 30 minutes, Claude perd 15,2 % de la facture et GPT 0,8 %. Une pause de 8 minutes sur une session Opus 5.5 de 210 000 tokens transforme une lecture de cache à 0,04 $ en écriture à 1,05 $.",
+      "pourquoi": "À considérer si vous payez des sessions d'agent à l'usage : une durée de cache plus longue peut coûter moins cher.",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "date": "2026-12-01T16:27:59+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50717029",
+        "points": 373,
+        "comments": 167
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hugging Face Blog",
+      "titre": "Ai2 publie DR Tulu 2, un agent de recherche approfondie ouvert de 4 milliards de paramètres",
+      "resume": "DR Tulu 2 est entraîné dans des environnements simulés avec le cadre DR-Anything. Avec 4 milliards de paramètres et sans distillation, le modèle DR-Tulu2-4B établit un nouvel état de l'art parmi les agents ouverts sur 9 benchmarks sur 10. Modèles, données et code sont publiés.",
+      "pourquoi": "Un agent de recherche petit et ouvert, à tester en local pour de la veille automatisée.",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "date": "2026-12-01T15:56:55+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Nvidia présente Kyber Galaxy : 72 GPU Rubin sur des satellites SpaceX",
+      "resume": "Nvidia et SpaceX présentent Kyber Galaxy, un système de calcul IA fondé sur Vera Rubin NVL72 (72 GPU Rubin et 36 CPU Vera), prévu en orbite dès l'an prochain sur des satellites alimentés par le solaire. Il offre la densité de calcul d'un rack Kyber pour un tiers de la place. Beaucoup de fonctions sont encore en développement, et les prêteurs de la dette de 40 milliards de dollars de SpaceX veulent des garanties avant d'envoyer en orbite des puces servant de garantie.",
+      "pourquoi": "Montre jusqu'où va la course à la puissance de calcul IA, sans effet immédiat pour l'inférence que vous achetez.",
+      "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+      "date": "2026-12-01T12:31:34+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Korben",
+      "titre": "Weight2Shell : un modèle Qwen piégé se comporte différemment selon le moteur d'exécution, avec le même fichier",
+      "resume": "CertiK a caché dans un modèle Qwen une porte dérobée qui ouvre la Calculatrice quand il tourne sous MLX-LM sur un Mac, alors qu'il répond poliment sur une A100 avec le même fichier et le même hash. L'article précise ce que la démo prouve et ne dit pas sur le format GGUF.",
+      "pourquoi": "Un modèle tiers ne doit lancer aucune commande sans votre accord : isolez-le.",
+      "url": "https://korben.info/weight2shell-backdoor-poids-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-01T08:01:25+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Astral publie ty 1.0, son vérificateur de types Python écrit en Rust",
+      "resume": "ty est un vérificateur de types et serveur de langage Python très rapide, présenté comme alternative à mypy, Pyright et Pyrefly. Astral le recommande désormais en production. Il est le vérificateur par défaut chez OpenAI, avec une accélération médiane de 24x et 73 % de mémoire de pointe en moins. Il s'installe par `uv tool install ty@latest` ou l'extension VS Code.",
+      "pourquoi": "Un remplaçant rapide à essayer pour vos CI Python.",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "date": "2026-12-01T17:11:20+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50717444",
+        "points": 548,
+        "comments": 126
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Frandroid",
+      "titre": "Home Assistant n'accepte plus de nouvelles intégrations dans son cœur logiciel",
+      "resume": "Depuis le 1er décembre, Home Assistant envoie les nouvelles intégrations vers sa Marketplace au lieu du cœur du logiciel. L'équipe écrit « we can't keep up » : elle relisait chaque intégration depuis treize ans. Le cœur en compte 1 453.",
+      "pourquoi": "Change la façon de publier une intégration Home Assistant : passez par la Marketplace.",
+      "url": "https://www.frandroid.com/produits-android/maison-connectee/3349363_on-narrive-plus-a-suivre-home-assistant-se-ferme-aux-nouvelles-integrations",
+      "date": "2026-12-01T20:28:41+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Microsoft déclare obsolète le client Telnet de Windows et prévoit de le supprimer",
+      "resume": "Microsoft a ajouté telnet.exe, encore disponible comme fonctionnalité optionnelle de Windows, à sa liste de fonctionnalités dépréciées. Il sera supprimé dans une prochaine version de Windows.",
+      "pourquoi": "À remplacer dans vos scripts de test de ports si vous en dépendez.",
+      "url": "https://microsoft.developpez.com/actu/389651/Microsoft-se-debarrasse-du-client-Telnet-de-Windows-vieux-de-plusieurs-decennies-l-entreprise-a-declare-obsolete-telnet-exe-et-prevoit-de-le-supprimer-dans-une-prochaine-version-de-Windows/",
+      "date": "2026-12-01T14:17:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Visual Studio 2026 18.12 : nouveau modèle de compatibilité des extensions",
+      "resume": "Avec la version 18.12, Microsoft annonce un modèle de compatibilité des extensions permettant d'installer la charge utile adaptée à chaque client. Le programme d'installation transfère déjà automatiquement les extensions VSIX lors d'une mise à niveau depuis Visual Studio 2022.",
+      "pourquoi": "Concerne surtout ceux qui publient des extensions Visual Studio.",
+      "url": "https://visualstudio.developpez.com/actu/389665/Avec-la-version-18-12-de-Visual-Studio-2026-Microsoft-annonce-un-nouveau-modele-de-compatibilite-pour-les-extensions-Visual-Studio-permettant-d-installer-la-charge-utile-adaptee-a-chaque-client/",
+      "date": "2026-12-02T03:45:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "OpenSSL 4.1.1 corrige 16 vulnérabilités",
+      "resume": "La mise à jour corrige trois failles modérées et treize faibles. Parmi elles, CVE-2026-120665 permet de se faire passer pour un serveur via la vérification du nom avec Encrypted Client Hello, CVE-2026-120667 un dépassement de tampon sur de grands objets ASN.1 et CVE-2026-123780 une consommation mémoire non limitée pendant les poignées de main TLS/DTLS. Cinq failles touchent QUIC.",
+      "pourquoi": "À mettre à jour sur vos serveurs et images de conteneurs.",
+      "url": "https://linuxiac.com/openssl-4-1-1-released-with-fixes-for-16-security-vulnerabilities/",
+      "date": "2026-12-01T14:45:40+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "OMG! Ubuntu",
+      "titre": "Ubuntu 26.04 s'installe, à titre expérimental, sur les portables NVIDIA RTX Spark",
+      "resume": "Canonical propose une image « concept » d'Ubuntu 26.04 pour ces portables à puce Arm, déconseillée en production : la mise en veille est notamment peu fiable. Nemotron Bolt, modèle ouvert MoE pour agents sur appareil, est installable par snap (22 Go).",
+      "pourquoi": "Intéressant pour essayer des modèles locaux sous Linux sur ce matériel.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/ubuntu-nvidia-rtx-spark-laptops",
+      "date": "2026-12-01T21:23:43+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Proxmox et TrueNAS s'associent pour une intégration native du stockage",
+      "resume": "Les deux projets annoncent un partenariat officiel pour simplifier la gestion du stockage partagé OpenZFS dans Proxmox VE.",
+      "pourquoi": "Utile pour un homelab ou un self-hosting sur Proxmox avec TrueNAS.",
+      "url": "https://linuxiac.com/proxmox-and-truenas-partner-on-native-storage-integration/",
+      "date": "2026-12-01T16:41:01+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "SFR et Bouygues Telecom éteignent la 2G ; les appareils 2G seuls seront muets le 16 décembre",
+      "resume": "Depuis le 1er décembre, les deux opérateurs éteignent leurs dernières antennes 2G en métropole. Le 16 décembre, tout appareil qui ne parle que 2G, du vieux mobile à clapet à la téléalarme, deviendra muet.",
+      "pourquoi": "À vérifier pour vos objets connectés anciens et ceux de vos proches.",
+      "url": "https://www.frandroid.com/telecom/forfait-mobile/3349369_sfr-et-bouygues-telecom-eteignent-la-2g-partout-derniere-ligne-droite",
+      "date": "2026-12-01T20:35:35+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "BleepingComputer",
+      "titre": "Google permet de refuser l'entraînement de son IA sur l'activité de recherche sans désactiver l'historique",
+      "resume": "Un nouveau réglage de confidentialité évite que l'activité Search serve à entraîner les modèles d'IA générative de Google, sans désactiver l'historique de recherche.",
+      "pourquoi": "Un réglage à activer si vous voulez garder l'historique sans nourrir l'entraînement.",
+      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "date": "2026-12-01T16:10:33+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "BleepingComputer",
+      "titre": "Xerox remplace des étiquettes d'imprimantes au Royaume-Uni dont le QR code mène à du contenu adulte",
+      "resume": "Les QR codes de maintenance pointent vers un ancien domaine expiré qui affiche désormais du contenu pour adultes. Xerox déconseille de les utiliser pendant le remplacement des étiquettes.",
+      "pourquoi": "Rappel qu'un domaine expiré lié à un QR code ou un lien imprimé peut être récupéré par un tiers.",
+      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "date": "2026-12-01T07:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "GTA 6 aurait capté 40 % du temps de jeu sur PS5 et Xbox Series durant sa semaine de lancement",
+      "resume": "Le jeu s'est vendu à plus de 32,5 millions d'exemplaires selon Rockstar. Il aurait aussi accaparé 40 % du temps de jeu total sur PS5 et Xbox Series X/S pendant la semaine de lancement.",
+      "pourquoi": "Mesure l'ampleur du lancement au-delà des ventes.",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
+      "date": "2026-12-01T13:37:20+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Warhammer 40,000: Dawn of War 4 bat le record de lancement Steam de la série en accès anticipé",
+      "resume": "Le jeu sort le 3 décembre, mais les joueurs de la Commander Edition y jouent déjà. En moins de 24 heures, il devient le plus gros lancement Steam de la série de STR.",
+      "pourquoi": "Bon signe pour la sortie de ce STR.",
+      "url": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest",
+      "date": "2026-12-01T11:56:50+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Enshrouded dévoile sa feuille de route 2027 après 6 millions de joueurs",
+      "resume": "Le jeu de survie fantasy prépare montures, extensions gratuites et payantes, contenus divers et cosmétiques.",
+      "pourquoi": "À suivre si vous jouez à Enshrouded.",
+      "url": "https://www.gamekult.com/actualite/apres-6-millions-de-joueurs-enshrouded-deroule-la-feuille-de-route-pour-2027-3050873289.html",
+      "date": "2026-12-01T18:02:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Lufia I & II: The Sinistrals Saga reviennent sur PC et consoles en avril 2027",
+      "resume": "Clear River Games, avec Taito, annonce le retour des deux RPG SNES du studio Neverland, Lufia & The Fortress of Doom (1993) et Lufia II: Rise of the Sinistrals, sur PC et consoles en 2027, avec éditions physiques confirmées.",
+      "pourquoi": "Deux classiques SNES retrouvent un accès officiel.",
+      "url": "https://www.timeextension.com/news/2026/12/snes-rpgs-lufia-and-lufia-ii-the-sinistrals-saga-return-april-2027-physical-editions-confirmed",
+      "date": "2026-12-01T15:30:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Retro Dodo",
+      "titre": "Retro Remake prépare une SuperStation One FPGA 4K",
+      "resume": "Retro Remake dévoile une console FPGA 4K SuperStation One, présentée à une convention AMD. Elle s'ajoute aux autres matériels annoncés par l'éditeur cette année.",
+      "pourquoi": "À surveiller si vous aimez le rétro par FPGA.",
+      "url": "https://retrododo.com/a-4k-superstation-one-fpga-console-is-in-the-works/",
+      "date": "2026-12-01T09:49:46+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Retro Dodo",
+      "titre": "How to Pet a Kaiju, nouveau jeu Game Boy Color, a une démo gratuite dans le navigateur",
+      "resume": "Ce nouveau jeu pour Game Boy Color a pour slogan « Destroy and Cuddle » et propose une démo gratuite jouable dans le navigateur.",
+      "pourquoi": "Se teste immédiatement sans matériel.",
+      "url": "https://retrododo.com/new-game-boy-color-game-how-to-pet-a-kaiju-gets-a-free-browser-demo/",
+      "date": "2026-12-01T16:31:43+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Isar Aerospace annonce Spectrum Super Heavy, un lanceur réutilisable de 101 m",
+      "resume": "Après le premier vol vers l'orbite d'une fusée depuis le sol d'Europe occidentale le 5 septembre, Isar Aerospace développe un lanceur de 101 m capable de 50 tonnes en orbite basse en version réutilisable. Premier vol prévu fin 2031 au mieux.",
+      "pourquoi": "Une nouvelle option de lancement lourd européenne.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket",
+      "date": "2026-12-01T20:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Numerama",
+      "titre": "Colossal présente deux nouveaux « loups géants », Baer et Ghost",
+      "resume": "Colossal Biosciences a présenté le 1er décembre Baer et Ghost. Sa meute compte maintenant 5 animaux. Ce sont des loups gris génétiquement modifiés puis clonés.",
+      "pourquoi": "Des animaux génétiquement modifiés puis clonés, pas des loups géants au sens d'une espèce retrouvée.",
+      "url": "https://www.numerama.com/sciences/2389377-derriere-baer-et-ghost-les-nouveaux-loups-geants-de-colossal-se-cachent-deux-clones-de-loup-gris.html",
+      "date": "2026-12-01T16:50:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Sciences et Avenir",
+      "titre": "Un juge américain retoque la vente de concessions minières en eaux profondes dans le Pacifique",
+      "resume": "Une juge fédérale estime que l'administration Trump a enfreint la loi sur les espèces menacées en autorisant la vente de concessions minières en eaux profondes dans le Pacifique, faute d'évaluation suffisante des risques pour la biodiversité marine.",
+      "pourquoi": "Frein juridique à l'exploitation minière des fonds marins.",
+      "url": "https://www.sciencesetavenir.fr/nature-environnement/mers-et-oceans/exploitation-miniere-des-fonds-marins-la-justice-donne-tort-a-l-administration-trump_196634?xtor=RSS-15",
+      "date": "2026-12-01T12:04:18+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Benchmarker une config Claude Code : méthode, Docker et statistiques",
+      "resume": "The Bearded Bear explique comment mesurer ce que coûtent vraiment un CLAUDE.md, des règles ou un plugin : `claude -p` dans Docker, autotest, plafond de budget, moyenne géométrique, bootstrap et test du signe.",
+      "pourquoi": "Utile pour vérifier qu'une config d'agent améliore vraiment les résultats.",
+      "url": "https://the-bearded-bear.com/blog/benchmarker-configuration-claude-code-docker",
+      "date": "2026-12-02T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "GoModel : une passerelle IA open source en Go, alternative à LiteLLM",
+      "resume": "GoModel est une passerelle IA auto-hébergée, compatible avec les API OpenAI et Anthropic, qui route vers plus de 34 fournisseurs. Le projet revendique 145 000 pulls Docker et plus de 45 contributeurs, et se lance avec une commande `docker run`.",
+      "pourquoi": "Utile pour centraliser et changer de fournisseur IA sans toucher au code.",
+      "url": "https://gomodel.enterpilot.io/",
+      "date": "2026-12-01T14:24:52+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Korben",
+      "titre": "Advent of CVE : un calendrier de l'Avent de défis de sécurité tirés de CVE réelles",
+      "resume": "Du 1er au 24 décembre, chaque porte propose un défi de sécurité en deux parties, sans compte ni backend. Une seule porte est écrite pour l'instant, le reste arrive pendant et après la Hack Week d'openSUSE.",
+      "pourquoi": "Pour s'entraîner à la sécurité en s'amusant.",
+      "url": "https://korben.info/advent-of-cve.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-02T06:00:00+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
