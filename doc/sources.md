@@ -9,7 +9,7 @@ Ce fichier pilote la collecte, la validation et l'affichage. Il est lu par `coll
 | `timezone` | `Europe/Paris` | page | Fuseau d'affichage des dates |
 | `window_hours` | `30` | `collect.py` | Âge maximal des articles candidats |
 | `max_per_feed` | `15` | `collect.py` | Nombre maximal d'articles par flux |
-| `archive_editions` | `14` | `build.py` | Nombre d'éditions précédentes listées en bas de page |
+| `archive_semaines` | `8` | `build.py` | Nombre de semaines terminées listées en bas de page, en plus de la semaine en cours |
 | `hacker_news.front_page` | URL Algolia | `collect.py` | Requête de la une de Hacker News |
 
 ## Rubriques

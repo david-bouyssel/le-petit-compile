@@ -2,7 +2,7 @@
   "timezone": "Europe/Paris",
   "window_hours": 30,
   "max_per_feed": 15,
-  "archive_editions": 14,
+  "archive_semaines": 8,
   "rubriques": [
     {
       "id": "secu",

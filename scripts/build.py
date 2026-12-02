@@ -15,7 +15,7 @@ import re
 import shutil
 import subprocess
 import sys
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -197,14 +197,34 @@ def to_script_json(data: object) -> str:
 
 def render(template: str, cfg: dict, mods_cfg: dict, editions: list[dict], idx: int, is_index: bool) -> str:
     ed = editions[idx]
-    keep = cfg.get("archive_editions", 14)
+    keep = cfg.get("archive_semaines", 8)
     prefix = "editions/" if is_index else ""
-    archive = [{
-        "numero": e["numero"],
-        "date": e["date"],
-        "href": f"{prefix}{e['date']}.html",
-        "items": [{"rubrique": i["rubrique"], "titre": i["titre"], "url": i["url"]} for i in [e["une"]] + e["items"]],
-    } for e in reversed(editions[max(0, idx - keep):idx])]
+
+    def lundi(d: str) -> date:
+        jour = date.fromisoformat(d)
+        return jour - timedelta(days=jour.weekday())
+
+    # Semaine en cours (lundi à dimanche) : éditions listées une à une.
+    # Semaine terminée : regroupée, et seulement à partir du lundi suivant.
+    courante = lundi(ed["date"])
+    archive = {"semaine": [], "semaines": []}
+    for e in reversed(editions[:idx]):
+        entree = {
+            "numero": e["numero"],
+            "date": e["date"],
+            "href": f"{prefix}{e['date']}.html",
+            "items": [{"rubrique": i["rubrique"], "titre": i["titre"], "url": i["url"]} for i in [e["une"]] + e["items"]],
+        }
+        debut = lundi(e["date"])
+        if debut == courante:
+            archive["semaine"].append(entree)
+            continue
+        semaines = archive["semaines"]
+        if not semaines or semaines[-1]["debut"] != debut.isoformat():
+            if len(semaines) == keep:
+                break
+            semaines.append({"debut": debut.isoformat(), "fin": (debut + timedelta(days=6)).isoformat(), "editions": []})
+        semaines[-1]["editions"].append(entree)
     data = {
         "config": {
             "timezone": cfg.get("timezone", "Europe/Paris"),

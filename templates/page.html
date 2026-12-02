@@ -159,6 +159,9 @@
   details li .sq { width: 6px; height: 6px; background: var(--c); flex: none; transform: translateY(-2px); }
   details li a { text-decoration: none; }
   details li a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+  .week-t { font: 600 17px var(--serif); color: var(--ink); }
+  .week-eds { padding: 0 0 12px 26px; }
+  .week-eds details:last-child { border-bottom: 0; }
   .version { margin-top: 8px; font: 700 11px/1.4 var(--sans); color: var(--muted); }
   footer { margin-top: 40px; font: 400 13px/1.5 var(--sans); color: var(--muted); max-width: 640px; }
   [hidden] { display: none !important; }
@@ -183,6 +186,8 @@
     .item { grid-template-columns: minmax(0, 1fr); }
     .item .idx { display: none; }
     .topline .meta span + span::before { display: none; }
+    .week-eds { padding-left: 12px; }
+    .week-eds details ul { padding-left: 12px; }
   }
   @media (prefers-reduced-motion: reduce) {
     .une h2 a, .item h4 a { transition: none; }
@@ -435,14 +440,30 @@
   document.getElementById("nav").innerHTML = nav.join("");
 
   // Archives
-  document.getElementById("arch").innerHTML = D.archive.length ? D.archive.map(function (e) {
+  function archEdition(e) {
     return '<details><summary><a href="' + esc(e.href) + '">N° ' + esc(e.numero) + '</a><span>' + esc(fmt(e.date, false, true)) + '</span>' +
       '<span>' + e.items.length + ' liens</span></summary><ul>' +
       e.items.map(function (i) {
         return '<li style="--c:' + esc(color(i.rubrique)) + '" title="' + esc(rubName(i.rubrique)) + '"><span class="sq"></span>' +
           '<a href="' + safeUrl(i.url) + '" target="_blank" rel="noopener">' + esc(i.titre) + '</a></li>';
       }).join("") + '</ul></details>';
-  }).join("") : '<p class="empty">Première édition : les suivantes s\'archiveront ici.</p>';
+  }
+  function jourMois(d, avecAnnee) {
+    var o = { timeZone: TZ, day: "numeric", month: "long" }; if (avecAnnee) o.year = "numeric";
+    try { return new Date(d + "T12:00:00Z").toLocaleDateString("fr-FR", o); } catch (e) { return d; }
+  }
+  function archSemaine(s) {
+    var n = s.editions.reduce(function (t, e) { return t + e.items.length; }, 0);
+    var debut = s.debut.slice(0, 7) === s.fin.slice(0, 7) ? String(+s.debut.slice(8))
+      : s.debut.slice(0, 4) === s.fin.slice(0, 4) ? jourMois(s.debut, false) : jourMois(s.debut, true);
+    return '<details class="week"><summary><span class="week-t">Semaine du ' + esc(debut) + ' au ' + esc(jourMois(s.fin, true)) + '</span>' +
+      '<span>' + s.editions.length + (s.editions.length > 1 ? ' éditions' : ' édition') + '</span><span>' + n + ' liens</span></summary>' +
+      '<div class="week-eds">' + s.editions.map(archEdition).join("") + '</div></details>';
+  }
+  var A = D.archive;
+  document.getElementById("arch").innerHTML = A.semaine.length || A.semaines.length
+    ? A.semaine.map(archEdition).join("") + A.semaines.map(archSemaine).join("")
+    : '<p class="empty">Première édition : les suivantes s\'archiveront ici.</p>';
 
   // Le chiptune du jour : lecteur chiptune3 (libopenmpt), chargé seulement au premier clic
   (function () {

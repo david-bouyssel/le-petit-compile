@@ -14,7 +14,7 @@ Référence complète : [doc/site.md](../../../doc/site.md).
 | HTML, CSS, comportement de la page | `templates/page.html` |
 | Données transmises à la page, titre de l'onglet, chemins, archives | `scripts/build.py` (`render()`) |
 | Nom, couleur ou ordre des rubriques | `config/sources.json` (voir skill `gerer-sources`) |
-| Nombre d'éditions archivées | `archive_editions` dans `config/sources.json` |
+| Nombre de semaines archivées | `archive_semaines` dans `config/sources.json` |
 
 Le site final est dans `docs/`, généré et ignoré par git. Ne modifie jamais `docs/` à la main.
 
