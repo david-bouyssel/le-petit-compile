@@ -1,0 +1,466 @@
+{
+  "date": "2026-12-03",
+  "genere": "2026-12-03T08:09:17+01:00",
+  "une": {
+    "source": "Lobsters",
+    "titre": "La NSA recommande une transition immédiate vers la cryptographie post-quantique",
+    "resume": "La NSA conseille aux propriétaires, opérateurs et fournisseurs de systèmes de sécurité nationale d'accélérer immédiatement leur passage à la cryptographie post-quantique (ML-KEM et ML-DSA) avant que des systèmes obsolètes puissent être exploités. L'avis évoque des adversaires qui collectent dès maintenant des données chiffrées pour les déchiffrer plus tard, et cite des « avancées récentes » dont des entreprises d'IA de pointe ont informé le gouvernement américain. Il demande d'inventorier les algorithmes utilisés et de repérer ceux qui sortent de CNSA 1.0 et 2.0, comme les courbes elliptiques autres que P-384 ou P-521, EdDSA ou le chiffrement à base d'appariements. Il admet l'échange de clés hybride X25519MLKEM768 et RSA 3072 ou P-384 comme solutions transitoires pour les racines de PKI. Dans un communiqué commun, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle soutiennent cet appel. Selon l'évaluation américaine, ces avancées ne présentent pas de menace immédiate et généralisée pour cette cryptographie.",
+    "pourquoi": "À planifier dès maintenant : passer ses connexions TLS à X25519MLKEM768 et prévoir la migration de sa PKI et de ses certificats.",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "date": "2026-12-02T16:29:47+00:00",
+    "suite": false,
+    "hn": {
+      "url": "https://news.ycombinator.com/item?id=50730738",
+      "points": 2004,
+      "comments": 967
+    },
+    "rubrique": "secu"
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Django4Shell : une faille critique (CVE-2026-124827) permet une exécution de code via GeoDjango",
+      "resume": "Django publie les versions 6.1.4, 6.0.11 et 5.2.20, qui corrigent sept vulnérabilités, dont CVE-2026-124827 (CVSS 9.0), surnommée Django4Shell. Assigner une définition de raster à un RasterField avec un paramètre name contrôlé par l'utilisateur et un pilote non standard peut faire écrire un fichier par GDAL à un emplacement choisi, d'où une exécution de code possible. La faille est atteignable par défaut sur les modèles utilisant RasterField dans l'admin, les ModelForms ou les serializers inscriptibles. L'exploitation exige une authentification de niveau staff.",
+      "pourquoi": "À mettre à jour sans attendre si vous exploitez GeoDjango avec RasterField.",
+      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "date": "2026-12-02T13:30:23+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "HPE corrige deux failles notées 10.0 dans Networking Central On-Premises",
+      "resume": "HPE publie des correctifs pour deux failles de gravité maximale (CVSS 10.0) liées à des identifiants codés en dur, CVE-2026-137285 et CVE-2026-137286, dans Networking Central On-Premises (COP). D'autres failles critiques sont aussi corrigées. Toutes affectent les versions 2.5.8.12 et antérieures et sont corrigées en 2.5.8.13. HPE n'a pas connaissance d'exploitation dans la nature.",
+      "pourquoi": "À patcher vers la 2.5.8.13 et à isoler les interfaces d'administration si vous gérez ce produit.",
+      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "date": "2026-12-02T14:57:04+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Un agent IA autonome a visé Perplexity pour voler des identifiants cloud",
+      "resume": "Perplexity a été ciblée par un agent de piratage autonome qui tentait d'obtenir des identifiants cloud donnant accès à des modèles d'IA via Amazon Bedrock. L'attaque a produit environ 48 000 requêtes en 13 minutes, avec plus de 40 comptes jetables et environ 290 adresses IP de proxys. Les contrôles de Perplexity l'ont bloquée. L'enquête a mené à un serveur de l'attaquant qui utilisait l'outil open source Cairn et visait deux autres entreprises.",
+      "pourquoi": "Illustre la vitesse des attaques pilotées par IA contre les API qui récupèrent des URL (SSRF).",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "date": "2026-12-02T21:06:22+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Un outil de pentest IA a servi à pirater les serveurs Linux d'un fournisseur d'accès",
+      "resume": "Microsoft décrit une intrusion chez un fournisseur d'accès à Internet avec le framework CyberStrikeAI : requêtes sur des abonnements et dépôt de shells PHP sur trois serveurs en 13 minutes. Des capacités d'IA ont assisté certaines étapes, mais rien ne prouve une opération entièrement autonome. Microsoft a identifié sept autres intrusions aux motifs similaires. Elle recommande de patcher les applications exposées, de limiter les comptes de service et le trafic sortant, et de surveiller les relances rapides de commandes.",
+      "pourquoi": "Les mesures de base (correctifs, privilèges réduits, trafic sortant filtré) restent la parade.",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+      "date": "2026-12-02T19:30:57+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "Numerama",
+      "titre": "Cyberattaque à la BRED Banque Populaire : fuite de données et accès suspendus",
+      "resume": "La BRED a reconnu le 2 décembre avoir subi la veille une attaque informatique ayant conduit à une fuite de données. Par précaution, elle a suspendu l'accès à son site, à son application et à certaines opérations. Aucune coupure générale n'était visible mercredi après-midi.",
+      "pourquoi": "À surveiller si vous êtes client : prudence face au phishing qui exploiterait la fuite.",
+      "url": "https://www.numerama.com/cyberguerre/2390289-cyberattaque-a-la-bred-banque-populaire-letablissement-coupe-lacces-a-ses-services-en-ligne.html",
+      "date": "2026-12-02T14:39:39+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "pCloud Pass confirme l'exposition de copies chiffrées de coffres de mots de passe",
+      "resume": "pCloud Pass a averti ses utilisateurs que des copies chiffrées de leurs données de coffre ont été exposées lors de la cyberattaque récemment révélée.",
+      "pourquoi": "Si vous utilisez pCloud Pass, suivez les consignes de l'éditeur et changez les mots de passe sensibles.",
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+      "date": "2026-12-02T16:06:23+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Google lance Gemini 4 Live et Gemini 4 Live Translate, deux modèles audio en temps réel",
+      "resume": "Gemini 4 Live commence à répondre en 0,39 seconde, soit plus de trois fois plus vite que son prédécesseur, et peut parler de lui-même quand l'image de la caméra change. Il se classe quatrième du benchmark de service client Tau-Voice 2.0, selon Artificial Analysis. Google lance aussi Gemini 4 Live Translate.",
+      "pourquoi": "Utile pour qui prototype des assistants vocaux : la latence devient un critère concret.",
+      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+      "date": "2026-12-02T19:43:05+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "OpenAI lance ses agents Dots auprès des particuliers de l'Espace économique européen",
+      "resume": "OpenAI rend ses agents Dots disponibles aux consommateurs de l'EEE, avant Meta Muse et Claude Duet. Ces assistants proactifs surveillent des services connectés et préviennent quand une action est nécessaire. La fonction de paiement ChatGPT Wallet reste réservée aux États-Unis.",
+      "pourquoi": "Montre où en est la course aux assistants IA proactifs en Europe.",
+      "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+      "date": "2026-12-02T14:43:22+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Meta vend Muse Charm, un gadget IA de poche à 299 $, aux États-Unis seulement",
+      "resume": "Meta a commencé à vendre en décembre le Muse Charm, un appareil de poche à écran OLED et 5G qui repose sur son agent Muse. Dans un test, il a commandé de la nourriture et pris des rendez-vous, mais il apporte peu par rapport à l'application sur smartphone. Ni l'appareil ni l'agent ne sont disponibles dans l'UE.",
+      "pourquoi": "Un signal sur le marché des agents IA matériels, avec un intérêt limité pour l'instant.",
+      "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+      "date": "2026-12-02T12:43:38+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Developpez.com",
+      "titre": "Mistral publie Clipstral, un modèle ouvert de recherche d'images et de vidéos",
+      "resume": "Mistral lance Clipstral, un modèle à poids ouverts de 1,24 milliard de paramètres sous licence Apache 2.0. Il place texte, images et vidéo dans un espace commun, ce qui permet de rechercher dans ces contenus selon leur sens. Il tourne sur un seul GPU.",
+      "pourquoi": "Utilisable gratuitement pour de la recherche multimodale ou du RAG sur images.",
+      "url": "https://intelligence-artificielle.developpez.com/actu/389695/La-societe-francaise-d-IA-Mistral-lance-Clipstral-un-modele-a-poids-ouvert-pour-la-recherche-d-images-et-de-videos-1-24-milliard-de-parametres-sur-un-seul-GPU-et-gratuit-sous-licence-Apache-2-0/",
+      "date": "2026-12-02T14:14:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Google DeepMind publie CellGemma, un modèle ouvert qui prédit la réaction des cellules aux médicaments",
+      "resume": "CellGemma, construit sur Gemma 4, a été entraîné sur plus de 564 millions d'états cellulaires et tourne sur un seul GPU. Lors d'un premier test, des chercheurs l'ont utilisé pour trouver comment rendre vulnérables à des thérapies existantes des cellules de cancer de la thyroïde devenues résistantes.",
+      "pourquoi": "Un exemple de modèle ouvert spécialisé accessible à des laboratoires sans gros calculateur.",
+      "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+      "date": "2026-12-02T12:59:04+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Visual Studio Code 1.148 empêche la mise en veille pendant les sessions d'agents IA",
+      "resume": "Microsoft publie VS Code 1.148, surtout centrée sur l'optimisation de l'éditeur pour les agents IA. Une nouvelle option empêche la mise en veille du PC lorsque des agents sont actifs, et il est possible de créer des conteneurs de développement pour les sessions d'agent.",
+      "pourquoi": "Pratique pour lancer des agents longs sans qu'ils soient coupés, y compris en conteneur.",
+      "url": "https://visualstudio.developpez.com/actu/389696/Microsoft-publie-Visual-Studio-Code-1-148-qui-permet-d-empecher-la-mise-en-veille-de-votre-PC-lorsque-les-agents-IA-sont-actifs-et-de-creer-des-conteneurs-de-developpement-pour-les-sessions-d-agent/",
+      "date": "2026-12-02T14:15:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Kotlin 2.4.0 : Java 26, paquets Swift comme dépendances et Gradle 9.5.0",
+      "resume": "Kotlin 2.4.0 est disponible. Elle prend en charge Java 26, les paquets Swift en tant que dépendances et la compatibilité avec Gradle 9.5.0.",
+      "pourquoi": "À regarder si vous maintenez des projets Kotlin ou multiplateformes.",
+      "url": "https://jetbrains.developpez.com/actu/389679/La-version-2-4-0-du-langage-de-programmation-Kotlin-est-disponible-avec-la-prise-en-charge-de-Java-26-des-paquets-Swift-en-tant-que-dependances-et-la-compatibilite-avec-Gradle-9-5-0/",
+      "date": "2026-12-02T12:20:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "Moab ramène son CI sous la minute grâce au parallélisme, au cache et au matériel",
+      "resume": "Moab a migré son code vers un monorepo en un week-end et fait passer le temps médian de son CI sous une minute, alors qu'un essai avec pytest et xdist sur GitHub Actions dépassait 3 heures. Les leviers sont le parallélisme (application initialisée puis dupliquée selon les vCPU, tests répartis selon leur durée), le cache (volume persistant, miroir git, images Docker sur disque), le matériel et l'élimination. L'équipe dit avoir utilisé des LLM pour repérer des optimisations.",
+      "pourquoi": "Des pistes concrètes pour accélérer un pipeline CI, utiles aussi aux agents de code.",
+      "url": "https://engineering.moab.com/posts/subminute-ci/",
+      "date": "2026-12-02T17:54:06+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50732761",
+        "points": 153,
+        "comments": 57
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "« Agent harnesses need their eBPF » : un billet sur les environnements d'agents IA",
+      "resume": "Un billet intitulé « Agent harnesses need their eBPF » a recueilli 86 points sur Hacker News. Le texte source n'a pas été lu en détail.",
+      "pourquoi": "Pour suivre les discussions autour de l'outillage des agents IA.",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "date": "2026-12-03T03:55:54+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50740535",
+        "points": 86,
+        "comments": 18
+      }
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Fortnite passe en bêta sur Linux grâce à Easy Anti-Cheat v2",
+      "resume": "Epic Games annonce Fortnite en bêta sur Linux. Cela fait suite à l'annonce d'octobre d'un nouvel Easy Anti-Cheat pour Linux, fondé sur un service systemd, eBPF et UEFI Secure Boot.",
+      "pourquoi": "Un pas pour le jeu sous Linux, avec un anti-triche qui s'appuie sur Secure Boot.",
+      "url": "https://www.phoronix.com/news/Epic-Fortnite-Linux-Beta",
+      "date": "2026-12-02T15:22:20+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "NVDRIVER 0.2 : le pilote NVIDIA open source généré par IA gagne un installateur",
+      "resume": "NVDRIVER est un pilote noyau Rust hors arbre, généré par IA et issu de rétro-ingénierie, pour les GPU NVIDIA récents avec GSP et plus anciens. La version 0.2 apporte un installateur amélioré et des correctifs matériels.",
+      "pourquoi": "À suivre si vous voulez tester une alternative libre, avec les réserves d'un projet très récent.",
+      "url": "https://www.phoronix.com/news/NVDRIVER-0.2",
+      "date": "2026-12-02T11:07:54+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Proxmox Datacenter Manager 1.2 : consoles invitées intégrées et configuration directe des VM",
+      "resume": "Proxmox Datacenter Manager 1.2 ajoute la configuration directe des machines virtuelles et conteneurs, des opérations en masse, des consoles d'invités intégrées et des dossiers distants.",
+      "pourquoi": "Intéressant pour gérer plusieurs clusters Proxmox depuis une seule interface.",
+      "url": "https://linuxiac.com/proxmox-datacenter-manager-1-2-released-with-integrated-guest-consoles/",
+      "date": "2026-12-02T14:23:43+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Wireshark 5.0 : capture de paquets par processus et compression Zstandard",
+      "resume": "Wireshark 5.0 ajoute la capture de paquets associée aux processus, la compression Zstandard, des thèmes d'interface personnalisés et une analyse HTTP/3 améliorée.",
+      "pourquoi": "Pratique pour savoir quel processus émet quel trafic lors d'un débogage réseau.",
+      "url": "https://linuxiac.com/wireshark-5-0-packet-analyzer-released-with-process-aware-packet-capturing/",
+      "date": "2026-12-02T20:51:25+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Sciences et Avenir",
+      "titre": "Jensen Huang aurait reconnu devant le Congrès un détournement de puces Nvidia vers la Chine",
+      "resume": "Après près de douze heures d'audition à huis clos, le patron de Nvidia aurait reconnu sous serment le détournement de puces vers la Chine, selon un élu. Un don de 25 millions de dollars à l'administration Trump suscite aussi des interrogations.",
+      "pourquoi": "Un dossier qui touche la disponibilité des GPU d'IA et l'équilibre géopolitique du secteur.",
+      "url": "https://www.sciencesetavenir.fr/politique/puces-detournees-vers-la-chine-don-a-trump-les-revelations-de-l-audition-du-patron-de-nvidia_196641",
+      "date": "2026-12-02T10:10:27+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Korben",
+      "titre": "WEBTOON demande à Cloudflare d'identifier les opérateurs de 138 sites de scans d'ici le 14 décembre",
+      "resume": "WEBTOON a obtenu une assignation DMCA qui donne à Cloudflare jusqu'au 14 décembre pour identifier les opérateurs de 138 sites de scans, Comix.to en tête, dont des sites francophones.",
+      "pourquoi": "Rappelle ce que Cloudflare peut ou non révéler sur les sites qu'il protège.",
+      "url": "https://korben.info/webtoon-comix-cloudflare-dmca.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-02T09:32:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Developpez.com",
+      "titre": "Character.ai met aux enchères les données de 21 millions de comptes dans sa faillite",
+      "resume": "Dans sa procédure de faillite, Character.ai s'apprête à vendre à un acheteur non identifié les données de 21 millions de comptes, dont des discussions intimes, des adresses IP et des métadonnées de localisation. La vente devrait rapporter 10 millions de dollars.",
+      "pourquoi": "Un cas à garder en tête avant de confier des données personnelles à une start-up d'IA.",
+      "url": "https://intelligence-artificielle.developpez.com/actu/389707/Dans-le-cadre-de-sa-procedure-de-faillite-Character-ai-met-aux-encheres-les-donnees-de-21-millions-de-comptes-incluant-des-discussions-intimes-des-adresses-IP-et-des-metadonnees-de-localisation/",
+      "date": "2026-12-02T15:33:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Numerama",
+      "titre": "Tacit dévoile un casque qui transforme en texte des mots articulés sans voix",
+      "resume": "La start-up californienne Tacit présente un casque capable de transcrire en texte des mots simplement articulés, sans émettre de voix. Il est en précommande et l'entreprise a levé 93,5 millions de dollars.",
+      "pourquoi": "Une interface pensée pour parler à des agents IA sans être entendu.",
+      "url": "https://www.numerama.com/tech/2390277-ce-qui-parait-detestable-aujourdhui-sera-banal-dans-dix-ans-tacit-devoile-un-casque-pour-parler-a-ses-agents-ia-sans-etre-entendu.html",
+      "date": "2026-12-02T16:53:58+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Steam connaît sa première baisse de revenus en novembre, GTA 6 pointé du doigt",
+      "resume": "Selon Alinea Analytics, Steam a réalisé environ 1,59 milliard de dollars en novembre 2026, soit 2,7 % de moins que les 1,63 milliard de novembre 2025. C'est la première fois que Valve enregistre une baisse sur cette comparaison annuelle. En 2024 et 2025, novembre avait progressé de 14 % et 7 %.",
+      "pourquoi": "Un signal sur l'effet de GTA 6 sur le marché PC.",
+      "url": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
+      "date": "2026-12-02T10:29:50+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gematsu",
+      "titre": "Marvel's Iron Man est annoncé sur PS5, Xbox Series et PC",
+      "resume": "Electronic Arts et le studio Motive annoncent officiellement Marvel's Iron Man sur PlayStation 5, Xbox Series et PC.",
+      "pourquoi": "Le jeu est enfin confirmé après des années d'attente.",
+      "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc",
+      "date": "2026-12-02T16:10:12+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Itch.io lance son propre festival après l'annulation du Steam Next Fest de février par Valve",
+      "resume": "Quelques jours après l'annonce par Valve de l'annulation du Steam Next Fest de février, cherchant à gérer le nombre croissant de jeux soumis, Itch.io annonce un festival de jeux.",
+      "pourquoi": "Une occasion pour les petits studios de montrer leurs démos.",
+      "url": "https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled",
+      "date": "2026-12-02T16:07:30+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gematsu",
+      "titre": "State of Decay 3 sort en accès anticipé sur PC le 2 mars 2027",
+      "resume": "State of Decay 3 sera lancé en accès anticipé sur PC via Steam et Microsoft le 2 mars 2027. Le jeu a trouvé un nouvel éditeur après sa séparation d'avec Xbox.",
+      "pourquoi": "La première fois que la série passe par l'accès anticipé.",
+      "url": "https://www.gematsu.com/2026/12/state-of-decay-3-launches-in-early-access-for-pc-on-march-2-2027",
+      "date": "2026-12-02T15:12:39+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Test de Rayman Legends Retold par Eurogamer",
+      "resume": "Eurogamer publie sa critique de Rayman Legends Retold, remake du jeu Rayman Legends, qui sort sur toutes les plateformes dont le PC.",
+      "pourquoi": "Un avis détaillé avant d'acheter.",
+      "url": "https://www.eurogamer.net/rayman-legends-retold-review",
+      "date": "2026-12-02T11:00:30+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "RetroRGB",
+      "titre": "OSSC CVBS : un second firmware ajoute la prise en charge native du composite et du S-Video",
+      "resume": "Le développeur manfredi90 publie OSSC CVBS, un firmware alternatif pour l'OSSC d'origine qui ajoute la prise en charge native du composite et du S-Video via les entrées RCA et VGA. Les signaux peuvent être mis à l'échelle jusqu'en 1080p.",
+      "pourquoi": "Utile pour brancher des consoles anciennes sur un écran moderne.",
+      "url": "https://retrorgb.com/ossc-composite-s-video-native-support.html",
+      "date": "2026-12-02T17:15:10+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "RetroRemake laisse entrevoir une console FPGA Super Nintendo",
+      "resume": "RetroRemake, développeur de la gamme SuperStation, laisse entrevoir un nouveau produit : une console FPGA Super Nintendo au nom de code « SSNT/SuperFPGA ». Son cofondateur Taki Udon a publié une image du bouton Reset d'une SNES NTSC avec la phrase « It's time to run it back ».",
+      "pourquoi": "À suivre pour les amateurs de SNES et de FPGA.",
+      "url": "https://www.timeextension.com/news/2026/12/superstation-creator-taki-udon-further-teases-upcoming-4k-fpga-snes-console",
+      "date": "2026-12-02T15:55:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Retro Dodo",
+      "titre": "Des captures matérielles montrent le mode coopératif de Sonic Adventure 2 sur Dreamcast",
+      "resume": "Falco Girgis, porte-parole de la communauté Dreamcast, partage des captures matérielles du mode coopératif de Sonic Adventure 2 sur Dreamcast.",
+      "pourquoi": "Un projet de la scène homebrew Dreamcast.",
+      "url": "https://retrododo.com/discover-hardware-captures-of-sonic-adventure-2-co-op-mode-on-dreamcast/",
+      "date": "2026-12-02T12:16:13+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "La Chine aurait testé en orbite une arme capable de détruire un satellite",
+      "resume": "Selon une information exclusive de Reuters fondée sur quatre sources anonymes, la Chine a testé en octobre en orbite basse un « système d'arme cinétique » capable de détruire un satellite avec un missile ou un impacteur non explosif. Les détails restent rares.",
+      "pourquoi": "Une affaire qui touche aux débris spatiaux et aux satellites de communication.",
+      "url": "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report",
+      "date": "2026-12-02T11:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Gaia DR4 : 2,8 milliards d'étoiles dans la plus grande carte de la Voie lactée",
+      "resume": "La quatrième publication de données de Gaia contient 2,8 milliards d'étoiles, des milliers d'exoplanètes, un « désert » de naines brunes, des supernovae et de nombreux trous noirs dormants. Elle repose sur 66 mois d'observations, 1,5 trillion de mesures et 400 téraoctets.",
+      "pourquoi": "Un jeu de données massif ouvert à tous les chercheurs.",
+      "url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
+      "date": "2026-12-02T16:14:31+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "ArboSat : des échantillons de bois testés à l'extérieur de l'ISS pour remplacer l'aluminium",
+      "resume": "Quatre bandes de bois de l'ETH Zurich, arrivées à bord du cargo Cygnus XL, resteront six mois à l'extérieur de l'ISS pour tester leur résistance aux radiations et aux températures extrêmes. L'objectif est d'évaluer si le bois peut remplacer l'aluminium des satellites.",
+      "pourquoi": "Une piste pour des satellites moins polluants.",
+      "url": "https://www.space.com/space-exploration/satellites/could-satellites-be-made-of-wood-arbosat-experiment-arrives-at-iss-for-an-in-space-test",
+      "date": "2026-12-02T18:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Sciences et Avenir",
+      "titre": "Novembre 2026 dépasse de plus de 2 °C les températures préindustrielles, selon Copernicus",
+      "resume": "Selon les données de Copernicus analysées par l'AFP, les températures de novembre 2026 ont dépassé de plus de 2 °C les niveaux préindustriels, une première depuis le début des relevés.",
+      "pourquoi": "Un repère climatique majeur.",
+      "url": "https://www.sciencesetavenir.fr/nature-environnement/climat/rechauffement-climatique-novembre-2026-pulverise-tous-les-records_196645?xtor=RSS-15",
+      "date": "2026-12-02T16:39:21+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Hacker News",
+      "titre": "Registreasy : un registre d'images Docker auto-hébergé en un conteneur, avec deux comptes",
+      "resume": "Registreasy est un registre d'images Docker auto-hébergé. On définit deux mots de passe dans Docker Compose : un compte pour pousser les images et un compte en lecture seule pour les autres hôtes. Les pulls sans mot de passe peuvent aussi être autorisés.",
+      "pourquoi": "Pratique pour héberger ses propres images sans configuration lourde.",
+      "url": "https://github.com/dellarb/registreasy",
+      "date": "2026-12-03T04:53:34+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50740889",
+        "points": 13,
+        "comments": 3
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Warpspec : du model checking TLA+ sur GPU, 4 600 fois plus rapide que TLC",
+      "resume": "Warpspec est un outil de model checking TLA+ qui tourne sur GPU et se dit 4 600 fois plus rapide que TLC, d'après le billet de son auteur.",
+      "pourquoi": "Intéressant pour vérifier des protocoles distribués plus vite.",
+      "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+      "date": "2026-12-02T15:51:19+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Hacker News",
+      "titre": "Circleback déplace 1,7 To de pgvector vers son propre moteur de recherche en Rust",
+      "resume": "L'équipe de Circleback raconte avoir déplacé 1,7 To de données de recherche de réunions hors de Postgres et pgvector vers son propre moteur de recherche écrit en Rust.",
+      "pourquoi": "Un retour d'expérience sur les limites de pgvector à grande échelle.",
+      "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
+      "date": "2026-12-02T17:05:49+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50731995",
+        "points": 17,
+        "comments": 8
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Journal du Hacker",
+      "titre": "Un serveur dédié OVH redémarre systématiquement sur Memtest86+ au lieu de l'OS",
+      "resume": "Un billet de blog décrit le cas d'un serveur dédié OVH qui redémarre systématiquement sur Memtest86+ au lieu de lancer le système d'exploitation.",
+      "pourquoi": "À lire si vous administrez des serveurs dédiés.",
+      "url": "https://blog.flozz.fr/2026/12/02/mon-serveur-dedie-ovh-redemarre-systematiquement-sur-memtest86-au-lieu-de-lancer-mon-os/",
+      "date": "2026-12-02T13:03:32+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
