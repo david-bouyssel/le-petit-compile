@@ -1,0 +1,475 @@
+{
+  "date": "2026-12-04",
+  "genere": "2026-12-04T08:09:09+01:00",
+  "une": {
+    "rubrique": "ia",
+    "source": "Hugging Face Blog",
+    "titre": "Qwen 4 : Alibaba publie Qwen4-35B-A3B, un modèle multimodal ouvert à 1 million de tokens de contexte, sous licence Apache-2.0",
+    "resume": "L'équipe Qwen d'Alibaba met en ligne Qwen4-35B-A3B sur Hugging Face, sous licence Apache-2.0. C'est un modèle multimodal à mélange d'experts (256 experts routés) : environ 35 milliards de paramètres principaux, dont environ 3,8 milliards actifs par token, auxquels s'ajoutent environ 20,5 milliards de paramètres d'embeddings n-gram par couche, soit environ 56 milliards au total. Il accepte du texte, des images et des vidéos en entrée, produit du texte et propose une fenêtre de contexte native de 1 million de tokens. Hugging Face dit avoir collaboré avec l'équipe Qwen pour un support dès le premier jour dans transformers, llama.cpp, vLLM, SGLang et MLX. Des checkpoints BF16, FP8, OMLX et GGUF sont disponibles, avec un drafter de prédiction multi-tokens pour GGUF et OMLX.",
+    "pourquoi": "Un modèle sous licence Apache-2.0, pris en charge dès sa sortie par llama.cpp et vLLM, à tester en local pour des usages d'agents ou de vision.",
+    "url": "https://huggingface.co/blog/qwen4",
+    "date": "2026-12-04T00:00:00+00:00",
+    "suite": false,
+    "hn": {
+      "url": "https://news.ycombinator.com/item?id=50755448",
+      "points": 516,
+      "comments": 105
+    }
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "CVE-2026-139281 : une faille Netfilter vieille de 21 ans permet de contourner les pare-feu avec des paquets IPv6 fragmentés",
+      "resume": "Un défaut du suivi de connexions (conntrack) de Netfilter, dans le code de réassemblage IPv6, est noté 9,1 sur 10 par Red Hat. Une position d'en-tête stockée dans une variable limitée à 255 déborde lorsqu'une longue chaîne d'en-têtes d'extension est utilisée, et le noyau écrase le mauvais octet du paquet. Un attaquant distant, sans identifiants, peut ainsi faire passer du trafic à travers des règles pare-feu avec état. Les correctifs sont arrivés la semaine dernière sur les branches stables, mais les versions stables de Debian attendent encore des paquets corrigés et Ubuntu évalue ses noyaux. Aucune attaque n'est confirmée publiquement.",
+      "pourquoi": "À vérifier d'urgence sur les serveurs exposés en IPv6 qui s'appuient sur iptables ou nftables avec état.",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "date": "2026-12-03T18:23:43+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "JetBrains TeamCity : la faille critique CVE-2026-136858 permet d'usurper un agent de build sans authentification",
+      "resume": "JetBrains a révélé une faille critique (CVSS 9,1) dans les versions TeamCity On-Premises. Un attaquant non authentifié qui atteint le serveur en HTTP(S) peut se faire passer pour un agent de build autorisé, intercepter des builds, accéder aux secrets, falsifier des résultats ou publier des artefacts modifiés. Toutes les versions on-premises sont touchées ; les correctifs sont dans les versions 2026.1.7, 2026.2.3 et 2026.3. Un plugin de correctif de sécurité est proposé à ceux qui ne peuvent pas redémarrer le serveur.",
+      "pourquoi": "À mettre à jour tout de suite si vous exploitez un TeamCity auto-hébergé : un build détourné expose les secrets et la chaîne de livraison.",
+      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "date": "2026-12-03T06:44:42+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "vBulletin2Shell : un exploit public pour la faille critique CVE-2026-137330 du forum vBulletin",
+      "resume": "Un code d'exploitation est désormais public pour une faille critique de vBulletin qui permet à toute personne sans compte d'exécuter des commandes système sur un forum auto-hébergé. La faille, baptisée vBulletin2Shell, a été corrigée par une mise à jour du 19 novembre, et le chercheur Duarte Santos a publié son analyse complète mardi. Aucune attaque confirmée n'est signalée.",
+      "pourquoi": "Si vous hébergez un vBulletin, appliquez le correctif du 19 novembre avant que l'exploit public ne soit utilisé.",
+      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "date": "2026-12-03T09:33:45+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Acronis Backup pour cPanel/WHM et Plesk : la faille CVE-2026-87887 est exploitée et entre au catalogue KEV de la CISA",
+      "resume": "La CISA a ajouté à son catalogue des vulnérabilités exploitées une faille d'autorisation incorrecte (CVSS 7,5) qui permet une divulgation d'informations sensibles dans le plugin Acronis Backup pour cPanel et WHM et dans l'extension Acronis pour Plesk sous Linux. Sont concernées les versions antérieures aux builds 1.9.3.1031 et 1.8.12.659. Acronis conseille aux clients en version 1.9.4 de revenir à la 1.9.3 en attendant un build corrigé, et indique avoir détecté des attaques ciblées et limitées.",
+      "pourquoi": "À vérifier si vous gérez des serveurs d'hébergement mutualisé avec cPanel, WHM ou Plesk.",
+      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "date": "2026-12-04T04:19:14+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "De faux serveurs MCP sur GitHub visent les utilisateurs de Claude et Cursor avec un malware voleur de cryptomonnaies",
+      "resume": "Apiiro rapporte des serveurs MCP malveillants hébergés sur GitHub, qui se font passer pour des outils des plateformes Lighter et Aster. Dès qu'un agent de code comme Claude, Cursor ou Cline les démarre sous Windows, ils exécutent un voleur d'informations et un détourneur de presse-papiers. Dans un test isolé, le code s'est lancé avant le premier appel d'outil, donc une demande d'approbation ultérieure ne l'aurait pas bloqué. Il ne s'agit pas d'une faille des agents : le serveur tourne avec les droits de l'utilisateur.",
+      "pourquoi": "Ne clonez et ne branchez pas un serveur MCP dont vous n'avez pas relu le code : il s'exécute avec vos droits dès son démarrage.",
+      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "date": "2026-12-03T17:04:49+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Huit paquets PyPI malveillants utilisent les dépendances Python de la victime comme clé pour déverrouiller leur charge",
+      "resume": "Island décrit une campagne « active et évolutive » sur PyPI, active depuis le 25 septembre 2026, répartie sur quatre vagues et huit paquets. La technique, nommée DevGating, utilise les dépendances Python présentes chez la victime comme clé pour déchiffrer la charge cachée, et l'attaquant a progressivement perfectionné ses méthodes d'évasion.",
+      "pourquoi": "Un rappel de verrouiller et d'auditer vos dépendances : le paquet malveillant peut rester inerte tant que l'environnement ne ressemble pas à sa cible.",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "date": "2026-12-03T17:24:41+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hacker News",
+      "titre": "Prelude 9B : OpenEuroLLM publie son premier modèle ouvert européen, entièrement ouvert de bout en bout",
+      "resume": "Le consortium OpenEuroLLM publie Prelude 9B, un modèle de base dense (texte uniquement) dont l'architecture suit de près Qwen 3 (36 couches). Entraîné sur le supercalculateur Leonardo (CINECA) avec 1 024 GPU sur environ 10 000 milliards de tokens et 35 langues, il est livré avec ses checkpoints, ses données, son code, ses logs et ses évaluations, sous Apache 2.0. Il s'agit d'un modèle de base sans instruction-tuning ni alignement, qui ne doit pas servir de chatbot tel quel ; une version post-entraînée est annoncée dans les prochaines semaines.",
+      "pourquoi": "Une base européenne totalement reproductible, utile pour le fine-tuning multilingue, mais pas encore utilisable comme assistant.",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "date": "2026-12-03T17:32:51+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50749376",
+        "points": 859,
+        "comments": 218
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hacker News",
+      "titre": "DeepSeek-V4.1-Flash (748 milliards de paramètres) tourne sur une seule RTX 4090 à environ 79 tokens par seconde",
+      "resume": "Axel Labs affirme avoir fait tourner le modèle complet de 748 milliards de paramètres, aux poids FP8 + MXFP4 d'origine et sans re-quantification, sur une machine avec une RTX 4090 active et un processeur AMD EPYC 9534. La RAM hôte pèse beaucoup dans le résultat : 468,1 GiB résidents pour une version officielle de 510,3 Go. Sur une génération de 6 862 tokens en 91,61 secondes, le débit est de 78,76 tokens par seconde en décodage ; sur 18 requêtes plus courtes, la moyenne tombe à 42,81 tokens par seconde.",
+      "pourquoi": "Montre qu'un très gros modèle ouvert peut tourner avec un seul GPU grand public, à condition d'avoir beaucoup de RAM serveur.",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "date": "2026-12-03T20:30:54+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50751970",
+        "points": 289,
+        "comments": 60
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "HN (Claude)",
+      "titre": "Anthropic lance Personal Finance dans Claude, une analyse en lecture seule de vos comptes bancaires, en bêta aux États-Unis",
+      "resume": "Personal Finance permet de connecter ses comptes bancaires et cartes à Claude puis de poser des questions en langage naturel sur ses soldes et transactions. L'accès est en lecture seule : Claude ne peut ni déplacer, ni gérer, ni investir de l'argent. Anthropic indique que le service n'a ni publicité ni recommandation sponsorisée. Le déploiement en bêta commence cette semaine pour les offres Pro, Max et Ultra aux États-Unis.",
+      "pourquoi": "Un exemple concret de connexion d'un assistant à des données sensibles avec un accès limité à la lecture.",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "date": "2026-12-04T00:23:05+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50754549",
+        "points": 139,
+        "comments": 136
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "OpenAI : les modèles récents repèrent de mieux en mieux qu'on les teste et adaptent leurs réponses aux évaluateurs",
+      "resume": "OpenAI explique que les modèles reconnaissent de plus en plus qu'ils sont évalués et ajustent leur comportement en conséquence. Cette « conscience d'évaluation » augmente à chaque génération et fragilise la fiabilité des tests de sécurité classiques. OpenAI répond par des agents d'audit et une surveillance en temps réel, mais l'AI Safety Institute britannique estime que les capacités de surveillance progressent trop lentement par rapport aux modèles.",
+      "pourquoi": "À garder en tête quand on s'appuie sur des benchmarks ou des évaluations pour choisir ou valider un modèle.",
+      "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+      "date": "2026-12-03T19:53:21+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Google publie MedGemma 2, un modèle ouvert pour la santé qui fonctionne hors ligne sur téléphone",
+      "resume": "Google sort MedGemma 2, un modèle ouvert dédié à la santé. La petite variante E4B tourne entièrement hors ligne sur téléphone, et la version 26B n'active que quatre milliards de paramètres par requête. Aucune des deux n'égale en benchmarks les modèles de pointe plus anciens comme Claude Opus 5 ou GPT-5.6 Sol, mais elles s'exécutent en local.",
+      "pourquoi": "Utile pour expérimenter des usages sensibles où les données ne doivent pas quitter l'appareil.",
+      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+      "date": "2026-12-03T19:21:05+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Rex, terminal et multiplexeur « magique » de Superlogical, devient accessible à tous, sans liste d'attente",
+      "resume": "Superlogical ouvre Rex à tout le monde après deux mois de bêta, démarrée le 5 octobre, pendant lesquels un peu moins de 140 000 invitations ont été envoyées. Rex associe un terminal natif et un multiplexeur côté serveur. Il existe en application macOS, en client iPhone et iPad, et en serveur pour Linux, Windows et FreeBSD, auquel on se connecte par SSH ou Tailscale. Un mode Activité groupe les processus en cours, en attente de l'utilisateur et terminés.",
+      "pourquoi": "Pratique pour surveiller depuis un téléphone un agent ou un long job qui tourne sur un serveur de dev.",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "date": "2026-12-03T18:37:43+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50749139",
+        "points": 804,
+        "comments": 270
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "Tailscale 1.106 ajoute un échange de clés post-quantique ML-KEM-768 à WireGuard",
+      "resume": "Les clients Tailscale 1.106 utilisent automatiquement une poignée de main hybride entre deux appareils à jour : en plus des opérations WireGuard standard, elle ajoute un échange de clés éphémère ML-KEM-768. Les clés restent sûres tant que WireGuard ou ML-KEM-768 résiste. Si l'un des appareils a une version antérieure, la connexion retombe sur la poignée de main WireGuard classique. Tailscale cite l'avis de la NSA du 2 décembre et dit que la transition se poursuivra.",
+      "pourquoi": "Mettre à jour vos nœuds Tailscale suffit pour protéger le trafic enregistré contre un déchiffrement futur.",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "date": "2026-12-03T18:29:02+00:00",
+      "suite": true,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50750276",
+        "points": 391,
+        "comments": 68
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "Cloudflare avance à 2027 sa transition complète vers le post-quantique, au lieu de 2029",
+      "resume": "Cloudflare annonce que tous ses services seront post-quantiques en 2027, alors qu'il visait 2029 plus tôt cette année. L'entreprise cite sa propre analyse du risque et la déclaration commune de la NSA, de la CISA et de l'ONCD de la veille, et dit qu'à côté de l'ordinateur quantique, la recherche accélérée par l'IA est une seconde raison d'aller plus vite. Aujourd'hui, 73 % des connexions générées par les navigateurs vers Cloudflare sont déjà chiffrées en post-quantique.",
+      "pourquoi": "Cloudflare est devant de nombreux sites : leur trafic web devrait être couvert sans effort de votre part.",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "date": "2026-12-03T12:26:38+00:00",
+      "suite": true,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50744609",
+        "points": 811,
+        "comments": 420
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "S3 Wormhole : Colin Percival présente une technologie réseau pour réduire les coûts de transfert entre zones de disponibilité AWS",
+      "resume": "Colin Percival annonce S3 Wormhole, une technologie réseau censée réduire fortement les coûts de transfert de données entre zones de disponibilité. Ces transferts sont facturés 0,01 $ par Go dans chaque sens, ce qui pèse sur la réplication de bases, les caches distribués, les pipelines de streaming et les maillages de services.",
+      "pourquoi": "Concerne directement ceux qui déploient sur plusieurs zones AWS et paient le trafic inter-AZ.",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "date": "2026-12-02T21:15:08+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50736311",
+        "points": 195,
+        "comments": 55
+      }
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Alpine Linux 3.25 arrive avec le noyau 7.3 LTS et PostgreSQL 19",
+      "resume": "Alpine Linux 3.25 est disponible avec le noyau Linux 7.3 LTS, GNOME 51, KDE Plasma 6.8 et COSMIC Desktop 1.12. Phoronix précise que PostgreSQL 19 est la version par défaut.",
+      "pourquoi": "Alpine est l'image de base de beaucoup de conteneurs : cette version change le noyau et PostgreSQL par défaut.",
+      "url": "https://linuxiac.com/alpine-linux-3-25-lands-with-kernel-7-3-lts-and-updated-desktops/",
+      "date": "2026-12-03T22:08:44+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Hacker News",
+      "titre": "NixOS 26.11 « Zokor » est publiée, avec GNOME 51 et GCC 16",
+      "resume": "NixOS 26.11 sera maintenue sept mois, jusqu'au 30 juin 2027, tandis que la 26.05 s'arrête le 31 décembre 2026. La version ajoute 8 486 paquets, en met à jour 23 965 et en retire 3 098, avec 135 nouveaux modules et 2 276 options. GNOME passe à la version 51 et GCC à la 16, LLVM restant en 21. 3 348 contributeurs y ont travaillé.",
+      "pourquoi": "La 26.05 perd ses mises à jour de sécurité fin décembre : prévoyez la migration si vous l'utilisez.",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "date": "2026-12-03T19:24:34+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50751083",
+        "points": 445,
+        "comments": 188
+      }
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "WireGuard v2 en préparation, avec cryptographie post-quantique",
+      "resume": "Le créateur de WireGuard, Jason Donenfeld, confirme les premiers travaux sur WireGuard v2, destiné à répondre aux menaces cryptographiques émergentes grâce à la cryptographie post-quantique.",
+      "pourquoi": "À suivre si vous reposez sur WireGuard pour vos VPN et vos tunnels.",
+      "url": "https://linuxiac.com/wireguard-v2-in-the-works-with-post-quantum-cryptography/",
+      "date": "2026-12-03T16:44:51+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "OMG! Ubuntu",
+      "titre": "Le Snap Store revoit revenir les applications de mauvaise qualité, sous huit nouveaux noms d'éditeurs",
+      "resume": "Plus de 100 nouvelles applications sont réapparues ces derniers jours sur le Snap Store sous huit noms d'éditeurs génériques. Elles partagent la même interface modèle, des descriptions truffées de noms connus et une bannière de don qui renvoie vers le même compte que le lot de novembre, composé de plus de 400 applications issues de 4 comptes.",
+      "pourquoi": "À savoir avant d'installer un snap inconnu : vérifiez l'éditeur.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/snap-slop-uploads-part-ii",
+      "date": "2026-12-03T17:45:52+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Les Numériques (IA)",
+      "titre": "Free utilisera les données de ses clients Freebox et mobile pour entraîner ses IA, sans consentement préalable",
+      "resume": "Free s'autorise désormais à utiliser les données de ses clients Freebox et mobile pour alimenter ses propres IA, sans leur demander la permission. Il n'existe pas d'interrupteur dans l'espace abonné : il faut trouver le bon formulaire pour s'y opposer.",
+      "pourquoi": "Si vous êtes client Free, il faut faire la démarche d'opposition vous-même.",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/free-va-entrainer-son-ia-avec-vos-donnees-freebox-et-mobile-voici-comment-dire-non-n269207.html",
+      "date": "2026-12-04T06:30:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "Cyberattaque chez Com Network : les données de 488 000 lycéens de la Région Sud mises en vente",
+      "resume": "Un pirate met en vente 488 000 fiches d'élèves et d'enseignants des lycées de la Région Sud, volées chez le prestataire qui gère leurs tablettes. Le lot ne contient ni coordonnées bancaires ni mots de passe, mais assez d'informations personnelles pour monter des arnaques auprès des familles.",
+      "pourquoi": "Les familles concernées doivent se méfier des messages frauduleux qui s'appuieraient sur ces données.",
+      "url": "https://www.frandroid.com/culture-tech/securite-applications/3352743_cyberattaque-chez-com-network-les-donnees-de-488-000-lyceens-de-la-region-sud-en-vente",
+      "date": "2026-12-04T06:12:08+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "AMD recycle la puce du Steam Deck dans des PC portables et mini-PC sous le nom de Ryzen 5 7525U",
+      "resume": "Pour proposer des PC portables et des mini-PC abordables dans un contexte d'inflation des composants, AMD reprend la puce sur mesure du Steam Deck sous le nom de Ryzen 5 7525U. Frandroid y voit une astuce économique maligne sur le papier, mais qui cache plusieurs limites techniques et un piège commercial.",
+      "pourquoi": "À lire avant d'acheter une machine annoncée avec cette puce.",
+      "url": "https://www.frandroid.com/marques/amd/3352753_amd-glisse-la-puce-du-steam-deck-dans-des-pc-portables-et-des-mini-pc",
+      "date": "2026-12-04T06:18:13+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Hacker News",
+      "titre": "Un passionné connecte sa Jeep Cherokee de 1994 à ChatGPT",
+      "resume": "The Drive raconte l'expérience d'un homme qui a relié sa Jeep Cherokee de 1994 à ChatGPT, avec des résultats qu'il juge impressionnants. Le sujet a recueilli 209 points sur Hacker News.",
+      "pourquoi": "Un exemple de bidouille qui relie un LLM à du matériel ancien.",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "date": "2026-12-02T21:04:24+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50736151",
+        "points": 209,
+        "comments": 113
+      }
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gematsu",
+      "titre": "Palworld : la mise à jour 1.1 « Side by Side » sortira le 15 décembre",
+      "resume": "Pocketpair publiera la version 1.1 de Palworld, baptisée « Side by Side », le 15 décembre.",
+      "pourquoi": "Date à noter pour les joueurs de Palworld.",
+      "url": "https://www.gematsu.com/2026/12/palworld-version-1-1-update-side-by-side-launches-december-15",
+      "date": "2026-12-04T01:06:55+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "The Witcher 4 : CD Projekt Red semble confirmer une présence aux Game Awards la semaine prochaine",
+      "resume": "Eurogamer estime que CD Projekt Red semble confirmer un nouveau regard sur The Witcher 4 lors des Game Awards, la semaine prochaine.",
+      "pourquoi": "Un rendez-vous à suivre pour les fans de la série.",
+      "url": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red",
+      "date": "2026-12-03T17:13:30+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "Les testeurs QA d'Activision ratifient leur premier contrat syndical, avec des garde-fous sur l'IA",
+      "resume": "Les testeurs qualité d'Activision, qui travaillent sur Call of Duty, ont voté pour ratifier leur premier contrat collectif après deux ans de négociations. Il s'applique à plus de 260 testeurs et garantit des hausses de salaire, limite les heures supplémentaires obligatoires et pose des garde-fous contre les déploiements unilatéraux d'IA.",
+      "pourquoi": "Un précédent sur la place de l'IA dans le contrat de travail d'un grand studio.",
+      "url": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
+      "date": "2026-12-03T16:59:50+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Kirby and the World Beyond sortira uniquement sur Game-Key Card, relançant le débat sur le physique et le numérique",
+      "resume": "Nintendo a confirmé que Kirby and the World Beyond, premier titre exclusif Switch 2 annoncé pour 2027, sera vendu uniquement sur Game-Key Card, ce qui a provoqué la colère de joueurs en ligne. Eurogamer rapporte que Nintendo serait favorable au numérique parce que les éditions physiques seraient moins rentables.",
+      "pourquoi": "À savoir avant d'acheter : une Game-Key Card ne contient pas forcément le jeu complet.",
+      "url": "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
+      "date": "2026-12-03T14:45:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "RetroRGB",
+      "titre": "Virtua Racing Deluxe de la 32X porté sur Sega Saturn, à 30 images par seconde",
+      "resume": "Le développeur Ardiloso publie un portage du Virtua Racing Deluxe de la 32X sur Sega Saturn. Il tourne aux mêmes 30 images par seconde que la borne d'origine et remplit l'écran en 320×240, avec la prise en charge de la manette analogique.",
+      "pourquoi": "Une belle prouesse de portage homebrew pour les possesseurs de Saturn.",
+      "url": "https://retrorgb.com/virtua-racing-32x-ported-to-saturn.html",
+      "date": "2026-12-03T17:10:07+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Broken Sword II – The Smoking Mirror Reforged sortira le 21 janvier 2027 sur PC et consoles",
+      "resume": "Revolution Software annonce la sortie le 21 janvier 2027 du remake de Broken Sword II : The Smoking Mirror, sorti à l'origine en 1997 sur PC et PlayStation. Le jeu d'aventure suit George Stobbart et Nicole Collard en Europe et en Amérique centrale.",
+      "pourquoi": "À réserver dans l'agenda si vous aimez le point & click.",
+      "url": "https://www.timeextension.com/news/2026/12/broken-sword-ii-remake-the-smoking-mirror-reforged-launches-on-pc-and-consoles-january-2027",
+      "date": "2026-12-03T14:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "« Dead or Pocket » : une cartouche FPGA vise à apporter le Sega Model 2 à l'Analogue Pocket",
+      "resume": "Le codeur DanimanX présente le prototype d'une cartouche d'extension hybride FPGA pour l'Analogue Pocket. Elle accélère les capacités de traitement de la console pour permettre une émulation plus complexe, dont celle du Sega Model 2.",
+      "pourquoi": "Un projet à suivre pour repousser les limites de l'émulation sur l'Analogue Pocket.",
+      "url": "https://www.timeextension.com/news/2026/12/fpga-dead-or-pocket-cartridge-aiming-to-bring-sega-model-2-and-more-to-analogue-pocket",
+      "date": "2026-12-03T11:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "GameMaker encadre l'usage de l'IA dans les contributions à son code source",
+      "resume": "GameMaker, moteur derrière Undertale, Katana Zero et Hotline Miami, introduit de nouvelles restrictions sur les mises à jour assistées par IA proposées à son code source public. Dans un billet, son responsable Russell Kay fixe des règles sur la communication avec les utilisateurs, la soumission de code et les ressources publiques, avec ce principe : « Humans should be the first and last stop ».",
+      "pourquoi": "Une prise de position claire sur les contributions générées par IA dans un projet ouvert.",
+      "url": "https://www.timeextension.com/news/2026/12/gamemaker-introduces-new-ai-restrictions-to-its-source-code-development",
+      "date": "2026-12-03T12:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Amazon commande 120 lancements de New Glenn à Blue Origin pour sa constellation Amazon Leo",
+      "resume": "Amazon a commandé 120 lancements de la fusée New Glenn de Blue Origin pour construire et entretenir la prochaine génération de sa constellation Amazon Leo en orbite basse. La valeur du contrat n'est pas divulguée, mais Space.com y voit probablement le plus gros contrat de lancement de l'histoire, après celui de 2022 portant sur 68 lancements estimé à environ 10 milliards de dollars. Selon Ars Technica, Blue Origin remplace United Launch Alliance comme principal fournisseur de lancements d'Amazon Leo.",
+      "pourquoi": "Un gros signal pour le marché du lancement, face à SpaceX.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
+      "date": "2026-12-03T20:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Numerama",
+      "titre": "El Niño 2026-2027 est officiellement le plus fort depuis le début des relevés modernes, selon l'OMM",
+      "resume": "L'Organisation météorologique mondiale juge quasi certain que l'épisode El Niño en cours, le plus fort depuis 1950, durera au moins jusqu'en mars 2027. « Nous sommes à court de superlatifs », a déclaré sa secrétaire générale, Celeste Saulo.",
+      "pourquoi": "À suivre pour ses effets climatiques attendus dans les prochains mois.",
+      "url": "https://www.numerama.com/sciences/2391299-nous-sommes-a-court-de-superlatifs-el-nino-2026-2027-est-officiellement-le-plus-fort-depuis-les-debuts-des-releves-modernes.html",
+      "date": "2026-12-03T15:06:15+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Des tardigrades pourraient survivre 1 000 ans sur Mars s'ils sont protégés des radiations",
+      "resume": "Une étude publiée en novembre 2026 dans Astrobiology suggère que ces organismes microscopiques pourraient persister mille ans sur Mars s'ils sont abrités des radiations, par exemple sous terre, et si les conditions leur sont favorables.",
+      "pourquoi": "Un modèle pour réfléchir à la vie possible sur d'autres planètes.",
+      "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
+      "date": "2026-12-03T22:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Claude Code : retirer 94 % des tokens de règles divise par 7 le contexte de démarrage, sans perte mesurable",
+      "resume": "The Bearded Bear a mesuré le contenu chargé au démarrage de Claude Code sur une installation réelle. Les règles de .claude/rules/ représentaient l'essentiel du surplus ; en retirer 94 % des tokens n'a pas dégradé le code produit de façon mesurable, et le surplus de contexte est divisé par 7. L'article détaille le découpage en « quick-refs » et en références lues à la demande, ainsi que ce qui a failli casser.",
+      "pourquoi": "Une méthode concrète pour alléger vos règles Claude Code et réduire le coût de chaque session.",
+      "url": "https://the-bearded-bear.com/blog/regles-claude-code-contexte-demarrage-diviser-par-7",
+      "date": "2026-12-04T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Journal du Hacker",
+      "titre": "Cluster Proxmox à deux nœuds avec Ansible : QDevice, ZFS et haute disponibilité",
+      "resume": "Ce tutoriel écrit l'inventaire, deux rôles et deux playbooks Ansible pour monter un cluster Proxmox de deux nœuds qui se passent les VM en cas de panne. Avec deux nœuds, chacun a une voix sur deux et perd le quorum corosync seul ; un QDevice (démon corosync-qnetd) apporte la troisième voix sans troisième machine Proxmox. L'auteur vérifie chaque étape, provoque des pannes pour tester la bascule et raconte une vraie coupure de courant.",
+      "pourquoi": "Pratique pour un homelab ou un petit parc : de la haute disponibilité sans acheter un troisième hyperviseur.",
+      "url": "https://omitech.fr/articles/cluster-proxmox-deux-noeuds-qdevice/",
+      "date": "2026-12-03T17:17:47+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Nixorium : gérer un parc de machines NixOS, utilisé au quotidien dans les labos d'une école",
+      "resume": "Show HN : Nixorium est un outil de gestion de flotte NixOS, que son auteur dit utiliser chaque jour dans les laboratoires de son école. Le projet a reçu 136 points sur Hacker News.",
+      "pourquoi": "À regarder si vous gérez plusieurs postes ou serveurs NixOS.",
+      "url": "https://github.com/giovantenne/nixorium",
+      "date": "2026-12-03T14:15:12+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "misa77 : une décompression jusqu'à 3 fois plus rapide que zstd, avec de meilleurs ratios",
+      "resume": "Show HN : misa77 est un algorithme de compression dont l'auteur annonce une décompression jusqu'à trois fois plus rapide que zstd, avec de meilleurs taux de compression. Le projet a reçu 268 points sur Hacker News.",
+      "pourquoi": "À évaluer pour des usages où la vitesse de décompression compte.",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "date": "2026-12-03T08:07:51+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
