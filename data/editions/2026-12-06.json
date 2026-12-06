@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-06",
+  "genere": "2026-12-06T08:00:00+01:00",
+  "une": {
+    "rubrique": "secu",
+    "source": "OpenAI",
+    "titre": "OpenAI et Anthropic publient une déclaration commune sur des faiblesses dans la cryptographie d'Internet",
+    "resume": "Lors de tests de modèles non publiés, des chercheurs d'OpenAI et d'Anthropic ont chacun trouvé des faiblesses dans une partie de la cryptographie qui protège Internet. Selon la déclaration, ces faiblesses sont dans les mathématiques sous-jacentes et ont toujours existé ; elles n'affectent pas les standards post-quantiques du NIST et ne constituent pas une menace immédiate pour le public. Les deux entreprises les ont signalées au gouvernement américain, qui y a fait référence dans son annonce du 2 décembre, et soutiennent son appel à accélérer la migration vers la cryptographie post-quantique. Elles avancent la migration de leurs propres systèmes au premier semestre 2027, les systèmes critiques finissant plus tôt. Elles ont restreint l'accès aux résultats, renforcé la sécurité autour de leurs modèles les plus capables et ne publient ni leurs méthodes ni le calendrier exact des découvertes.",
+    "pourquoi": "À suivre si tu gères des clés, des certificats ou du chiffrement : c'est la confirmation officielle derrière l'alerte, avec un message clair de passer aux standards post-quantiques du NIST.",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "date": "2026-12-05T09:00:00+00:00",
+    "suite": true,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Mixpanel révèle un nouvel incident de sécurité touchant des clients",
+      "resume": "La plateforme d'analyse Mixpanel a annoncé un nouvel incident : des attaquants ont exploité une vulnérabilité dans un logiciel tiers pour accéder sans autorisation à ses systèmes.",
+      "pourquoi": "À vérifier si tu envoies des données d'usage à Mixpanel : surveille les communications de l'éditeur.",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "date": "2026-12-05T20:33:30+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Le FBI alerte sur des attaques menées avec des frameworks d'IA autonomes contre l'administration et les infrastructures critiques",
+      "resume": "Selon le FBI, des pirates utilisent des frameworks d'IA autonomes contre des organisations gouvernementales, des forces de l'ordre et des infrastructures critiques, depuis au moins octobre. Beaucoup de l'alerte concerne ARTEX, un outil open source de test d'intrusion par IA adopté par des attaquants quelques semaines après sa sortie en juillet. Les humains choisissent encore les cibles et supervisent les opérations. ARTEX a été retiré de GitHub le 8 octobre, mais des copies circulent.",
+      "pourquoi": "Montre que les attaques automatisées par agents sont déjà en pratique : un argument pour durcir et surveiller ses services exposés.",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "date": "2026-12-05T17:28:53+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Decoder",
+      "titre": "DoorDash confirme que des pirates ont utilisé des outils d'IA pour accéder à des données clients dans quatre pays",
+      "resume": "DoorDash a découvert l'attaque en novembre 2026 ; les pirates sondaient ses systèmes entre le 22 octobre et le 25 novembre. Noms, e-mails, téléphones et adresses de livraison ont été exposés, mais pas les données de paiement ni les mots de passe. Les utilisateurs aux États-Unis, au Canada, en Australie et en Nouvelle-Zélande sont notifiés ; Deliveroo et Wolt ne sont pas touchés. L'entreprise n'a pas dit combien de clients sont concernés.",
+      "pourquoi": "Un cas concret d'attaque assistée par IA contre une grande plateforme web.",
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+      "date": "2026-12-05T15:36:48+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Deux failles de Veeam Service Provider Console corrigées en août sont exploitées activement",
+      "resume": "Le Centre canadien pour la cybersécurité avertit que deux failles de la Service Provider Console de Veeam, corrigées en août 2026 dans la version 9.3.0.35057, sont exploitées dans la nature. L'une, CVE-2026-58072 (CVSS 9.0), permet l'écriture arbitraire de fichiers sur le serveur de gestion.",
+      "pourquoi": "À mettre à jour sans attendre si tu administres Veeam Service Provider Console.",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "date": "2026-12-05T11:04:59+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "UltraMob, un spyware pour iPhone, est resté six mois sur l'App Store sous le nom MySupport",
+      "resume": "Selon l'association italienne Osservatorio Nessuno, un éditeur italien inconnu jusque-là, Robco SpA, a glissé un spyware dans l'App Store, où il est resté indétecté six mois. Baptisé UltraMob, il était proposé sous le nom MySupport et visait des utilisateurs d'iPhone en Italie.",
+      "pourquoi": "Rappelle que la validation de l'App Store ne garantit pas l'absence de logiciels espions.",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "date": "2026-12-05T05:55:22+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Freehand donne un shell Bash aux modèles pour gérer eux-mêmes leur mémoire d'agent",
+      "resume": "Freehand laisse les modèles de langage utiliser un shell Bash et gérer leur propre mémoire. Dans des tests avec des modèles d'OpenAI, d'Anthropic et de Google, il a battu les harnais des développeurs dans les 11 comparaisons, pour environ la moitié du coût moyen par tâche. Les petits modèles ont obtenu de meilleurs scores avec des instructions fixes.",
+      "pourquoi": "Utile pour qui construit des agents : un harnais plus simple peut coûter moins cher.",
+      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+      "date": "2026-12-05T20:00:14+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hacker News",
+      "titre": "Mistral présente Vibe, un agent de code pour les gros projets",
+      "resume": "Mistral présente Vibe, « l'agent de code pour les grosses bases de code », pensé pour les tâches de longue durée. La page indique des téléchargements pour macOS et Windows, Linux étant annoncé comme bientôt disponible. La démonstration montre Mistral Large 4.",
+      "pourquoi": "À tester si tu cherches une alternative européenne aux agents de code.",
+      "url": "https://mistral.ai/products/vibe/",
+      "date": "2026-12-05T15:38:36+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50774578",
+        "points": 377,
+        "comments": 131
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "Simon Willison",
+      "titre": "Datasette Agent : un assistant IA pour analyser des données SQLite",
+      "resume": "Simon Willison présente en vidéo Datasette Agent, un assistant IA pour explorer et analyser des données d'une base SQLite, avec une intégration à Datasette Charts pour annoter des graphiques. Une instance de démonstration est ouverte avec une connexion GitHub.",
+      "pourquoi": "Pratique pour bidouiller ses données SQLite avec un agent.",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "date": "2026-12-05T23:57:34+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "HN (Claude)",
+      "titre": "Un développeur confie un drone à 100 $ à Claude avec quelques instructions",
+      "resume": "Oleksandr Gorpynich décrit une expérience, qu'il présente comme une simple preuve de concept, où Claude pilote un drone à 100 $. Il défend l'idée d'une « intelligence aérienne » et cite la recherche et le sauvetage, la livraison et l'agriculture comme usages possibles.",
+      "pourquoi": "De la bidouille IA concrète, entre agent et matériel.",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "date": "2026-12-05T23:13:03+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50778976",
+        "points": 146,
+        "comments": 48
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Des développeurs chinois visent Gemini 4 pour la distillation après le durcissement d'OpenAI et d'Anthropic",
+      "resume": "Selon The Information, des développeurs d'IA chinois ciblent de plus en plus les modèles Gemini 4 Carbon et Gemini 4 Neon de Google pour la distillation, après que OpenAI et Anthropic ont renforcé les protections de leurs derniers modèles.",
+      "pourquoi": "Éclaire la course entre protection des modèles et distillation.",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "date": "2026-12-05T16:07:52+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Minimax M4 égale Kimi K3.1 Pro pour moins de la moitié du coût",
+      "resume": "L'entreprise chinoise Minimax a publié M4, un modèle de texte et d'image qui égale Kimi K3.1 Pro en benchmarks pour moins de la moitié du coût et tourne sur des puces Huawei.",
+      "pourquoi": "À suivre si tu compares les modèles ouverts chinois pour réduire ta facture.",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+      "date": "2026-12-05T13:10:04+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "YouTube exclut les chansons entièrement IA des paiements de son abonnement musique",
+      "resume": "YouTube va exclure les chansons entièrement générées par IA des paiements de l'abonnement musique, pour reverser plus aux artistes humains. Un nouvel outil détecte les copies IA de la voix des artistes participants.",
+      "pourquoi": "Montre comment les plateformes commencent à encadrer les contenus IA.",
+      "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+      "date": "2026-12-05T14:01:59+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "NixOS : l'outil de déploiement Colmena 0.6.0 est sorti",
+      "resume": "Colmena 0.6.0 contient surtout des corrections de bugs et retire du code hérité. Le support de x86_64-darwin est abandonné, la 0.5.0 étant la dernière à le gérer. Les évolutions futures promises sont le support de nix-darwin, le retour arrière automatique en cas d'échec et les déploiements par étapes.",
+      "pourquoi": "Utile si tu déploies un parc de machines NixOS.",
+      "url": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
+      "date": "2026-12-05T21:54:51+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Minisign 2 : l'outil de signature passe à une approche post-quantique",
+      "resume": "Frank Denis publie Minisign 2, version majeure de l'outil de signature lancé en 2015, qui utilise Ed25519. Il explique qu'aucun remplaçant post-quantique n'est idéal, que FAEST aurait été presque parfait mais n'est pas standardisé par le NIST, et que l'annonce de la NSA a tout accéléré.",
+      "pourquoi": "À lire si tu signes des releases ou prépares une migration post-quantique.",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "date": "2026-12-05T21:49:17+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "FreeBSD 15.2 repoussée : des avis de sécurité de dernière minute et d'autres correctifs",
+      "resume": "FreeBSD 15.2-RC1 devait être le dernier candidat avant la version finale prévue le 8 décembre. Des avis de sécurité tardifs et d'autres correctifs poussent la sortie : une RC2 est publiée pour une semaine de tests supplémentaire.",
+      "pourquoi": "À savoir avant de planifier une mise à niveau FreeBSD.",
+      "url": "https://www.phoronix.com/news/FreeBSD-15.2-RC2",
+      "date": "2026-12-06T01:52:49+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Le pilote libre DisplayLink « Vino » revient en ligne partiellement censuré face à Synaptics",
+      "resume": "Le pilote Rust libre Vino, issu de la rétro-ingénierie et assisté par IA, visait les stations d'accueil DisplayLink. Synaptics avait menacé juridiquement ; le pilote est de retour avec du code expurgé, tandis que son auteur conteste les accusations de violation de brevet.",
+      "pourquoi": "Un cas à suivre sur les pilotes libres assistés par IA et les brevets.",
+      "url": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
+      "date": "2026-12-05T20:36:28+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Mozilla publie Llamafile 0.10.7",
+      "resume": "Llamafile, l'initiative de Mozilla pour distribuer et exécuter des LLM dans un fichier unique multiplateforme, sort en 0.10.7, après des versions devenues sporadiques.",
+      "pourquoi": "Pratique pour faire tourner un LLM local simplement.",
+      "url": "https://www.phoronix.com/news/Llamafile-0.10.7",
+      "date": "2026-12-05T11:29:42+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "Le PlayStation Network en panne un samedi soir",
+      "resume": "Le PSN est tombé samedi soir, empêchant de jouer en ligne sur PS5 et PS4, alors que Sony ouvrait le jeu en ligne à tous sans abonnement ce week-end.",
+      "pourquoi": "Un incident de plus à garder en tête sur la dépendance aux services en ligne.",
+      "url": "https://www.frandroid.com/marques/sony/3354533_psn-en-panne-ce-samedi-soir-impossible-de-jouer-en-ligne-sur-ps5-et-ps4",
+      "date": "2026-12-05T19:52:41+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "The Verge",
+      "titre": "Chamberlain s'octroie une licence permanente sur vos données, possiblement pour entraîner l'IA",
+      "resume": "Chamberlain Group (LiftMaster, MyQ) change ses conditions d'utilisation le 6 janvier 2027 et semble se donner le droit d'utiliser ce que voient ses caméras domestiques.",
+      "pourquoi": "À lire avant d'accepter de nouvelles CGU sur des objets connectés.",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "date": "2026-12-05T06:21:39+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Skyblivion, le remake d'Oblivion dans Skyrim, est calé au premier semestre 2027",
+      "resume": "Le projet amateur, prévu à l'origine pour 2025 puis repoussé cette année, vise désormais le premier semestre 2027 après quinze ans de développement.",
+      "pourquoi": "Bonne nouvelle pour les fans de mods.",
+      "url": "https://www.gamekult.com/actualite/skyblivion-le-remake-d-oblivion-dans-skyrim-se-profile-pour-2027-apres-15-ans-de-developpement-3050873281.html",
+      "date": "2026-12-05T12:25:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Un menu développeur caché de GTA 6 permet de jouer avec Sam Houser ou Red Hulk",
+      "resume": "Des joueurs ont trouvé, probablement en trichant, un menu de développeurs de GTA 6 qui permet les fantaisies les plus diverses, dont jouer avec le patron de Rockstar, Sam Houser, ou Red Hulk.",
+      "pourquoi": "Anecdote pour les amateurs de bidouille de jeu.",
+      "url": "https://www.gamekult.com/actualite/le-menu-cache-de-gta-6-permet-de-jouer-avec-sam-houser-patron-de-rockstar-ou-meme-red-hulk-3050873270.html",
+      "date": "2026-12-05T10:05:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "RetroRGB",
+      "titre": "La Video Game History Foundation documente le modem NES de la loterie du Minnesota",
+      "resume": "Frank Cifaldi, de la Video Game History Foundation, publie un mini-documentaire sur la tentative de Nintendo d'entrer dans le jeu d'argent américain : un modem pour la NES à chargement frontal dérivé de la technologie du modem Famicom.",
+      "pourquoi": "Un morceau d'histoire méconnu de Nintendo.",
+      "url": "https://retrorgb.com/vghf-the-nes-minnesota-state-lottery-modem.html",
+      "date": "2026-12-05T16:44:17+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Commodore lance son propre réseau mobile pour le futur Callback 8020",
+      "resume": "Commodore Mobile est disponible aux États-Unis et au Royaume-Uni et arrivera en Allemagne et en France l'an prochain, pour accompagner le téléphone Callback 8020 bientôt disponible.",
+      "pourquoi": "À suivre pour les nostalgiques de la marque.",
+      "url": "https://www.timeextension.com/news/2026/12/commodore-launches-its-own-mobile-network-to-support-the-upcoming-callback-8020",
+      "date": "2026-12-05T11:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Hubble a perdu 45 kilomètres d'altitude depuis 2022 et la NASA cherche comment le sauver",
+      "resume": "L'orbite de Hubble se dégrade et, sans intervention, il pourrait se désintégrer dans l'atmosphère en moins de dix ans. La NASA explore plusieurs pistes pour le sauver.",
+      "pourquoi": "Un enjeu pour l'astronomie des prochaines années.",
+      "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-depuis-2022-telescope-hubble-deja-perdu-45-kilometres-altitude-rapproche-dangereusement-terre-nasa-cherche-aide-sauver-139796/#xtor%3DRSS-8",
+      "date": "2026-12-05T11:23:23+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Les brumes des atmosphères d'exoplanètes pourraient alimenter la chimie du vivant",
+      "resume": "Des scientifiques estiment que la brume qui masque la surface de nombreuses exoplanètes pourrait aussi donner des indices sur leur composition et alimenter la chimie du vivant.",
+      "pourquoi": "Transforme un obstacle d'observation en piste de recherche.",
+      "url": "https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say",
+      "date": "2026-12-05T11:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "HN (MCP)",
+      "titre": "OpenAI publie mcpfs, des outils MCP pour le système de fichiers",
+      "resume": "OpenAI propose sur GitHub mcpfs, des outils de système de fichiers pour MCP, qui a rassemblé 126 points sur Hacker News.",
+      "pourquoi": "Utile pour donner à un agent un accès fichiers via MCP.",
+      "url": "https://github.com/openai/mcpfs",
+      "date": "2026-12-05T13:06:08+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50773105",
+        "points": 126,
+        "comments": 59
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Microtun-boot : un démarrage sécurisé post-quantique pour ESP32 et Pico 2",
+      "resume": "Un projet Show HN propose un secure boot post-quantique pour l'ESP32 et le Pico 2.",
+      "pourquoi": "À essayer pour expérimenter la cryptographie post-quantique sur microcontrôleur.",
+      "url": "https://github.com/microtun/microtun-boot",
+      "date": "2026-12-05T12:50:49+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Mutation testing : que valent les tests écrits par Claude Code ?",
+      "resume": "Sur 132 sessions, les tests écrits avec Bear Craft attrapent 81 % des bugs injectés, contre 43 % pour Ponytail et 41 % pour Claude Code seul.",
+      "pourquoi": "Utile pour mesurer la qualité des tests générés par IA.",
+      "url": "https://the-bearded-bear.com/blog/mutation-testing-tests-ecrits-par-claude-code",
+      "date": "2026-12-06T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
