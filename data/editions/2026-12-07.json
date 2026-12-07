@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-07",
+  "genere": "2026-12-07T08:08:28+01:00",
+  "une": {
+    "rubrique": "ia",
+    "source": "The Decoder",
+    "titre": "Preuve de l'hypothèse de Riemann : le Clay Institute salue un « moment d'une immense portée historique » mais ne paiera pas tout de suite",
+    "resume": "Le Clay Mathematics Institute qualifie de « moment d'une immense portée historique » l'annonce d'une preuve de l'hypothèse de Riemann par Levent Alpöge, mathématicien chez Anthropic, dont la preuve a été vérifiée formellement. L'institut retarde pourtant le prix d'un million de dollars : les mathématiciens doivent aussi comprendre la preuve et l'accepter largement. Il juge que ses règles datent d'une époque où les ordinateurs étaient moins puissants, mais maintient ses principes malgré « l'augmentation spectaculaire de la puissance de l'intelligence artificielle ». Il attend un travail de compréhension « ardu » et une relecture sans hâte. Il suit aussi la preuve du problème de Navier-Stokes annoncée en septembre 2026, également en cours d'examen.",
+    "pourquoi": "Marque un tournant pour la preuve assistée par IA : la vérification formelle ne suffit pas, il faut encore que les humains comprennent.",
+    "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+    "date": "2026-12-06T13:00:23+00:00",
+    "suite": true,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Exchange Server : une faille zero-day CVE-2026-145693 exploitée, sans correctif",
+      "resume": "Microsoft indique que des attaquants exploitent une faille inconnue dans Outlook Web Access d'Exchange Server sur site (CVSS 9,3, CVE-2026-145693). Un courriel piégé exécute du JavaScript dans la session webmail de la victime à son ouverture, sous certaines conditions d'interaction. Seule Exchange Server Subscription Edition est touchée, à tout niveau de mise à jour ; Exchange Online ne l'est pas. Il n'y a pas encore de correctif : Microsoft a réactivé une protection temporaire déjà utilisée en mai et promet une mise à jour permanente sans date.",
+      "pourquoi": "À vérifier tout de suite si vous administrez un Exchange sur site : la protection peut avoir été retirée ou bloquée après la mise à jour de juillet.",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "date": "2026-12-07T06:16:21+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Apache Submarine : faille critique CVE-2026-129817 (CVSS 9,8) et aucun correctif prévu",
+      "resume": "Apache détaille une faille d'authentification incorrecte dans Submarine, plateforme de machine learning de bout en bout, qui permet de contourner les règles d'autorisation de l'API. Toutes les versions sont touchées. Le projet étant retiré à l'Apache Attic depuis juillet 2024, aucun patch ne sera publié. Il est conseillé de restreindre l'accès aux instances exposées, d'auditer les journaux d'API et d'envisager Kubeflow, MLflow, Ray ou KServe.",
+      "pourquoi": "Utile si vous gardez une instance Submarine en production : la seule issue est de l'isoler ou de migrer.",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "date": "2026-12-07T05:42:14+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Liberty Mutual enquête sur une fuite de données via un prestataire",
+      "resume": "Liberty Mutual dit enquêter sur une fuite de données liée à un prestataire tiers. Un nouveau groupe d'extorsion nommé Redwire écrit à des clients en affirmant avoir volé et divulgué leurs informations personnelles.",
+      "pourquoi": "Rappelle que le risque vient souvent des prestataires : à garder en tête dans l'audit de vos propres fournisseurs.",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "date": "2026-12-06T21:01:30+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Principal Financial Group coupe ses systèmes après une cyberattaque",
+      "resume": "Principal Financial Group a subi une intrusion qui l'a conduit à mettre tous ses systèmes hors ligne. Les clients subissent des perturbations de service depuis plusieurs jours.",
+      "pourquoi": "Illustre le coût d'une intrusion : la coupure totale des systèmes peut durer plusieurs jours.",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "date": "2026-12-06T18:36:49+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "Korben",
+      "titre": "Un routeur 5G Telstra d'occasion arrive déjà enregistré sur le Tailscale d'un inconnu",
+      "resume": "Un acheteur a reçu un Telstra 5G Modem 2 revendu « débloqué » déjà inscrit au réseau Tailscale d'une personne inconnue, sous un nom dérivé de son propre nom. Le firmware contient un shell root sans mot de passe. L'article détaille ce que cela permettait, ce qu'on ignore encore et quoi vérifier si l'on possède ce modèle.",
+      "pourquoi": "À retenir avant de brancher du matériel d'occasion : vérifier les accès distants et réinitialiser l'appareil.",
+      "url": "https://korben.info/routeur-5g-occasion-porte-derobee-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-06T09:36:48+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Un modèle d'OpenAI aurait réfuté la conjecture de Poincaré lisse en dimension 4",
+      "resume": "OpenAI affirme que son modèle réfute la conjecture de Poincaré lisse en dimension 4, qui reste le dernier cas ouvert de la conjecture généralisée. L'entreprise s'appuie sur six manuscrits datés du 4 décembre, dont un preprint sur alphaXiv. Selon Nature, l'un des deux arguments semble vérifié dans l'assistant de preuve Lean, mais la relecture indépendante est en attente. Nature indique aussi que Levent Alpöge, chercheur chez Anthropic, a des résultats similaires non encore publiés.",
+      "pourquoi": "Un test grandeur nature de la capacité des IA à produire des preuves vérifiables formellement.",
+      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "date": "2026-12-06T09:57:43+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Ai2 entraîne DR Tulu 2 dans un faux Internet à moins de 20 dollars",
+      "resume": "Ai2 publie DR Tulu 2, un agent de recherche de 4 milliards de paramètres qui dépasse la plupart des rivaux ouverts bien plus gros sur la majorité des tests. L'institut a construit un environnement de recherche simulé pour 17,52 dollars, avec des tâches générées automatiquement par des agents. Les agents entraînés dans cette simulation font mieux sur le vrai web que ceux entraînés sur le web réel. Pour le premier DR Tulu, les seules API de recherche coûtaient environ 5 000 dollars par entraînement.",
+      "pourquoi": "Montre une piste pour entraîner des agents de recherche sans payer d'API de recherche commerciale.",
+      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "date": "2026-12-06T09:47:05+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Le PDG de Pangram juge que l'on fait trop confiance à son détecteur d'IA",
+      "resume": "Max Spero, PDG de Pangram, écrit que beaucoup croient le détecteur parfaitement fiable. Il chiffre à un sur 10 000 le taux de faux positifs sur du texte entièrement humain et à moins de 2 % l'erreur sur du texte entièrement généré. Sur les textes mixtes, Pangram n'en identifie correctement que 65,17 % ; près de 28 % sont classés humains et environ 7 % entièrement IA.",
+      "pourquoi": "À savoir avant de se fier à un détecteur d'IA pour juger un texte retouché par un humain.",
+      "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+      "date": "2026-12-06T11:44:43+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Frandroid",
+      "titre": "Intel reconnaît un bug d'Hyper-Threading « No Fix » sur quatre familles de Core",
+      "resume": "Intel a ajouté, dans ses mises à jour de spécifications, une erratum (RPL081 pour les Core 13e et 14e génération) sur un comportement logiciel inattendu avec l'Hyper-Threading activé. Le même avertissement vise Alder Lake (ADL095), Meteor Lake (MTL085) et certains Core Ultra 200U (ARL080). Tous sont classés « No Fix » : aucune révision du silicium ne corrigera le défaut. Intel dit seulement qu'une mise à jour du BIOS « pourrait » l'atténuer. Il ne s'agit pas d'une faille de sécurité de type Spectre.",
+      "pourquoi": "À surveiller si vous exploitez des serveurs ou postes sur ces puces : seule une mise à jour de BIOS, non annoncée, pourrait atténuer le problème.",
+      "url": "https://www.frandroid.com/marques/intel/3354591_intel-reconnait-un-bug-materiel-sur-quatre-generations-de-processeurs-core-et-il-ne-sera-jamais-corrige",
+      "date": "2026-12-06T15:45:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "SQLite : D. Richard Hipp face au déluge de rapports de bugs générés par IA",
+      "resume": "Dans un entretien du 3 décembre, D. Richard Hipp explique que l'équipe de SQLite reçoit des rapports de bugs en continu depuis le milieu d'octobre, de dix à vingt par jour, plus de quarante certains jours. La plupart ne sont pas écrits par des humains et décrivent des problèmes mineurs. L'article soutient que le travail rigoureux de longue date permet à la petite équipe de suivre.",
+      "pourquoi": "Donne un aperçu de ce qui attend les mainteneurs open source face aux rapports automatisés.",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "date": "2026-12-06T21:35:36+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "GPU : pour des nombres aléatoires, chiffrer un compteur plutôt que garder un état",
+      "resume": "L'auteur recommande d'éviter les générateurs à état interne mis à jour à chaque tirage sur GPU, et de préférer un générateur sans état qui chiffre ou hache un compteur, comme Philox ou Threefry. Ces générateurs sont utilisés par PyTorch, JAX et cuRANDDx. Ils évitent d'allouer et de lire l'état par thread, alors que mémoire vidéo et bande passante sont rares. L'article propose trois démonstrations interactives.",
+      "pourquoi": "Utile si vous écrivez du code GPU limité par la bande passante mémoire.",
+      "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
+      "date": "2026-12-06T15:03:52+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "OpenSSH passe à ECDSA P-384 par défaut et priorise des signatures post-quantiques hybrides",
+      "resume": "Le 3 décembre, Damien Miller a validé un changement faisant d'ECDSA NIST P-384 le type de clé par défaut de ssh-keygen, à la place d'Ed25519. Un autre commit place en tête de préférence la signature hybride ML-DSA-44/Ed25519, puis ECDSA P-384. Le support de ML-DSA-87/ECDSA P-384 est ajouté, sans activation par défaut. Les changements sont dans OpenBSD-current et OpenSSH Portable, pas encore dans une version stable.",
+      "pourquoi": "À anticiper pour vos scripts de génération de clés et vos politiques SSH.",
+      "url": "https://linuxiac.com/openssh-adopts-new-cryptographic-defaults/",
+      "date": "2026-12-06T10:37:33+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Solus publie eopkg 6.0 avec installation de paquets en parallèle",
+      "resume": "eopkg 6.0 traite en parallèle les opérations sur les paquets, là où l'approche héritée de PiSi était séquentielle. Selon les benchmarks de Solus avec huit workers, l'installation du système de base et des paquets de développement passe de 29,86 s à 9,06 s, soit 3,29 fois plus vite. L'interface utilise la bibliothèque Rich et les vérifications se font avant toute modification de fichiers.",
+      "pourquoi": "Surtout utile aux utilisateurs de Solus.",
+      "url": "https://linuxiac.com/solus-releases-eopkg-6-0-package-manager-with-parallel-installation-support/",
+      "date": "2026-12-06T17:51:11+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Apprise 2.4 dépasse les 200 services de notification pris en charge",
+      "resume": "Apprise 2.4 gère plus de 200 services via une seule interface, avec le support d'IPP et CUPS pour notifier des imprimantes. Parmi les nouveautés : WAHA, CallMeBot, Vikunja, Taskade, ainsi que les options --email-input et --exit-codes=sysexits. L'intervalle par défaut entre requêtes passe à une seconde et Discord respecte les délais de réessai imposés.",
+      "pourquoi": "Pratique pour brancher des alertes dans des scripts, des CI ou un homelab.",
+      "url": "https://linuxiac.com/apprise-2-4-notification-tool-surpasses-200-supported-services/",
+      "date": "2026-12-06T13:36:11+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Gamekult",
+      "titre": "Nvidia enquête sur son PDG Jensen Huang pour d'éventuels conflits d'intérêts",
+      "resume": "Dans un document déposé auprès de la SEC vendredi, Nvidia indique enquêter sur Jensen Huang à propos de possibles conflits d'intérêts. Le groupe retarde aussi la publication d'un rapport financier trimestriel majeur, le temps de réviser ses contrôles internes et ses communications financières.",
+      "pourquoi": "Concerne le premier fournisseur de GPU de l'IA : à suivre pour ses résultats et sa gouvernance.",
+      "url": "https://www.gamekult.com/actualite/meme-s-il-est-de-retour-a-la-tete-de-nvidia-les-ennuis-ne-sont-pas-completement-derriere-le-pdg-jensen-huang-3050873345.html",
+      "date": "2026-12-07T06:32:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Ars Technica",
+      "titre": "Le Next Fest de février annulé par Valve met des studios indés en difficulté",
+      "resume": "Valve a annulé le Steam Next Fest de février, invoquant l'impossibilité de traiter le volume de démos à temps. Des studios indépendants, qui avaient bâti leur lancement dessus, se retrouvent sans visibilité. Valve dit que l'événement reviendra en juin, avec de nouveaux outils. Certains développeurs envisagent de décaler leur sortie.",
+      "pourquoi": "Utile si vous suivez ou publiez des jeux indés sur Steam.",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "date": "2026-12-06T12:15:42+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "Crusader Kings 3 : le directeur confirme avoir utilisé l'IA pour écrire une partie du DLC Silk & Silver",
+      "resume": "Alexander Oltner, directeur de Crusader Kings 3, confirme avoir utilisé l'IA pour l'idéation et des suggestions de formulation sur quelques événements du DLC Silk & Silver. Il dit que ces textes sont sous les standards de qualité du studio et que Paradox va agir quelle que soit leur origine.",
+      "pourquoi": "Une nouvelle polémique sur l'IA générative dans les jeux.",
+      "url": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
+      "date": "2026-12-06T17:00:20+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "PlayerUnknown Productions déclarée en faillite",
+      "resume": "Le studio de Brendan « PlayerUnknown » Greene, derrière Prologue: Go Wayback, a été déclaré en faillite le 18 août selon un document officiel néerlandais, repéré récemment par Kotaku. Le développement du jeu avait pris fin plus tôt dans l'année, avec des licenciements. Ni Greene ni le studio n'ont réagi publiquement.",
+      "pourquoi": "Un échec de plus pour un studio construit autour d'un moteur maison.",
+      "url": "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
+      "date": "2026-12-06T18:53:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Korben",
+      "titre": "Le code source de Left 4 Dead 2 fuite, moins d'une semaine après celui de Portal 2",
+      "resume": "Le code source de Left 4 Dead 2 a fuité, avec des fichiers présentés comme ceux du tout premier Terror Strike. L'article de Korben explique ce que montrent vraiment les captures, pourquoi Terror Strike n'est pas une découverte et ce qu'il faut retenir pour les joueurs en ligne.",
+      "pourquoi": "À lire si vous jouez encore en ligne ou suivez la préservation des jeux Valve.",
+      "url": "https://korben.info/left-4-dead-2-code-source-fuite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-06T08:46:42+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "NESDev Compo 2026 : ouverture des soumissions pour les jeux NES indés",
+      "resume": "Le concours NESDev 2026, organisé par « Zeta » et « Fiskbit », accepte des jeux et des outils/jouets pour NES. Le code doit être compatible avec l'iNES Mapper 028 et tenir dans le matériel d'origine. NESMaker est refusé et l'IA générative est interdite pour le code, les ressources, la musique et la documentation. Des entrées retenues seront proposées sur une multicartouche.",
+      "pourquoi": "Une occasion de montrer un projet homebrew NES.",
+      "url": "https://www.timeextension.com/news/2026/12/the-nesdev-compo-2026-opens-submissions-for-this-years-homebrew-indie-nes-fest",
+      "date": "2026-12-06T20:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Korben",
+      "titre": "OpenD2K fait tourner Dune 2000 sur Windows, Mac, Linux, Android et iPhone",
+      "resume": "OpenD2K relance Dune 2000 nativement avec les règles d'origine, un rendu 2D modernisé, un mode 3D et du multijoueur coopératif. Il faut fournir les fichiers du jeu.",
+      "pourquoi": "Une façon de rejouer à un classique sur des plateformes récentes.",
+      "url": "https://korben.info/opend2k-dune-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-06T10:25:25+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "L'« œil de l'Afrique » du Sahara relié à la naissance d'un océan",
+      "resume": "Cette structure de 50 km, qui ressemble à un cratère de météorite, a été reliée par des chercheurs à la naissance d'un océan, selon Futura.",
+      "pourquoi": "Une nouvelle lecture d'une des structures les plus visibles du Sahara.",
+      "url": "https://www.futura-sciences.com/planete/actualites/desert-oeil-afrique-vient-livrer-nouveau-secret-cette-gigantesque-cicatrice-sahara-pourrait-etre-liee-ocean-naissant-139924/#xtor%3DRSS-8",
+      "date": "2026-12-06T15:03:41+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Cholestérol : un double traitement fait reculer la plaque d'athérosclérose chez 9 patients",
+      "resume": "Une étude clinique publiée dans JAMA Cardiology en novembre 2026 indique qu'avec le bon traitement, les artères peuvent récupérer et que la plaque a reculé chez 9 patients.",
+      "pourquoi": "Un résultat encourageant, sur un très petit échantillon.",
+      "url": "https://www.futura-sciences.com/sante/actualites/cholesterol-cholesterol-ce-double-traitement-plaque-arteres-recule-chez-9-patients-10-18-mois-k8p9-139900/#xtor%3DRSS-8",
+      "date": "2026-12-06T17:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Simon Willison",
+      "titre": "Datasette Apps : des applications HTML+JS dans Datasette",
+      "resume": "Datasette Apps sont des applications HTML et JavaScript hébergées dans Datasette, exécutées dans un bac à sable qui limite leur accès aux requêtes sur les bases attachées. Simon Willison en montre un tableau de bord sur des observations de pélicans iNaturalist dans une vidéo. Le plugin s'appelle datasette-apps.",
+      "pourquoi": "Utile pour bâtir vite un tableau de bord sur vos données sans backend dédié.",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "date": "2026-12-06T21:40:29+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Simon Willison",
+      "titre": "« LLM UI Smells » : repérer les tics de l'interface générée par IA",
+      "resume": "Taylor Finley a rassemblé dans un Gist les tics visuels et rédactionnels des interfaces générées par IA : sous-titres en majuscules monospace, mentions comme « traité localement dans votre navigateur », cartes à bordure colorée, texte marketing ostentatoire. Le Gist est conçu pour être collé dans un agent afin de lancer un audit. Simon Willison l'a testé sur un projet et y a trouvé un défaut qu'il n'avait pas corrigé.",
+      "pourquoi": "Une liste à donner à Claude pour auditer vos interfaces.",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "date": "2026-12-07T05:33:18+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Briefer Claude Code : contexte, contraintes, critère de fin et @fichier",
+      "resume": "Le guide de The Bearded Bear décrit l'anatomie d'un brief efficace pour Claude Code : contexte, contraintes, critère de fin et références @fichier. Il propose des paires avant/après sur Symfony et un gabarit réutilisable.",
+      "pourquoi": "Utile pour obtenir de meilleurs résultats d'un agent dès le premier essai.",
+      "url": "https://the-bearded-bear.com/blog/briefer-claude-code-prompt-tache-symfony",
+      "date": "2026-12-07T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
