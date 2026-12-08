@@ -1,0 +1,460 @@
+{
+  "date": "2026-12-08",
+  "genere": "2026-12-08T07:00:00+01:00",
+  "une": {
+    "rubrique": "secu",
+    "source": "The Hacker News",
+    "titre": "TeamViewer corrige une chaîne de failles de score CVSS 10.0 (CVE-2026-125690) permettant l'exécution de code à distance",
+    "resume": "TeamViewer a publié lundi des mises à jour pour toutes les plateformes prises en charge, avec un correctif pour une chaîne de vulnérabilités critique suivie sous la référence CVE-2026-125690 (CVSS 10.0). Un attaquant pourrait exécuter du code sur les appareils concernés via le réseau. La faille a été signalée par un chercheur indépendant via le programme de bug bounty le 4 décembre 2026, et les détails techniques sont retenus tant que les clients n'ont pas mis à jour. Elle touche TeamViewer Remote, Tensor et ONE ; l'éditeur dit n'avoir aucune preuve d'exploitation dans la nature. Par précaution, une protection côté serveur limite les clients vulnérables aux seuls partenaires déjà connectés, mais l'éditeur précise qu'elle ne remplace pas la mise à jour. Si la mise à jour est impossible, il recommande d'arrêter les applications et services TeamViewer.",
+    "pourquoi": "À mettre à jour immédiatement sur tout poste ou serveur qui sert d'accès distant ; à défaut, arrête le service TeamViewer.",
+    "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "date": "2026-12-07T12:56:26+00:00",
+    "suite": false,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "Lobsters",
+      "titre": "Linux : n'importe quel utilisateur non privilégié peut détourner un port TCP en écoute (CVE-2026-143532)",
+      "resume": "Un raccourci d'optimisation du noyau dans le code de bind TCP saute le contrôle de conflit et laisse un utilisateur non privilégié prendre un port sur lequel un autre programme écoute, puis recevoir ses nouvelles connexions. Le programme volé continue de tourner sans erreur. Tous les noyaux de la 4.11 à la 7.4-rc3 sont concernés (CVSS 3.1 de 7,8) ; le correctif est dans la 7.4-rc4 et dans les versions stables 6.1.194, 6.6.164, 6.12.121, 6.18.67 et 7.3.8.",
+      "pourquoi": "À patcher sur les serveurs multi-utilisateurs et les hôtes de conteneurs, car un service écoutant en IPv4 seul peut être détourné.",
+      "url": "https://agus.red/writeups/tcp-port-hijack/",
+      "date": "2026-12-07T22:03:33+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50800677",
+        "points": 548,
+        "comments": 124
+      }
+    },
+    {
+      "rubrique": "secu",
+      "source": "Lobsters",
+      "titre": "Zoom : une faille RCE non corrigée dans son codec vidéo maison, publiée par un chercheur",
+      "resume": "Un chercheur affirme avoir trouvé un dépassement de tampon dans zlt, le codec vidéo propriétaire de Zoom, après 60 à 70 heures de recherche. Signalée à Zoom le 18 août 2026, la faille a été close par l'éditeur le 5 octobre, sans correctif prévu selon l'auteur. Il écrit qu'elle est toujours présente dans la dernière version de Zoom sur Android, Linux, macOS et Windows.",
+      "pourquoi": "Utile pour savoir que le client Zoom reste exposé jusqu'à un éventuel correctif, et pour la méthode d'analyse décrite.",
+      "url": "https://mrbruh.com/zoom/",
+      "date": "2026-12-08T01:29:41+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50803168",
+        "points": 145,
+        "comments": 18
+      }
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "HashiCorp : deux comptes bot GitHub compromis, des clés de publication probablement volées",
+      "resume": "Des attaquants ont compromis deux comptes bot de HashiCorp pour exécuter des workflows voleurs d'identifiants sur 12 dépôts, dont Vault et d'importants fournisseurs Terraform. Les identifiants de signature des versions ont probablement été dérobés.",
+      "pourquoi": "À surveiller si tu utilises Vault ou des providers Terraform : vérifie les avis de HashiCorp avant de mettre à jour.",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "date": "2026-12-07T18:25:28+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Des centaines de faux dépôts GitHub imitent des applications Windows pour diffuser des infostealers",
+      "resume": "Des acteurs malveillants inondent GitHub de centaines de dépôts factices qui se font passer pour des applications Windows populaires. Ils servent à distribuer des logiciels voleurs d'informations via des attaques ClickFix.",
+      "pourquoi": "Rappelle de ne pas exécuter de commande copiée depuis un dépôt ou une page sans vérifier l'origine.",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "date": "2026-12-07T22:32:02+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Un pirate assisté par LLM compromet des serveurs Apereo CAS et vole environ 9 000 secrets MFA",
+      "resume": "Selon CrowdStrike, un acteur inconnu a utilisé un flux de travail assisté par LLM pour viser trois entités entre le 4 et le 9 octobre 2026, dans une attaque « agentique guidée par un humain ». Chaque attaque était plus rapide et plus complexe que la précédente, et la première a compromis des serveurs Apereo CAS.",
+      "pourquoi": "Illustre comment l'IA accélère les intrusions et pourquoi les serveurs d'authentification doivent être patchés vite.",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "date": "2026-12-07T17:50:04+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "DoorDash : 274 millions d'adresses e-mail issues du piratage ajoutées à Have I Been Pwned",
+      "resume": "Le service Have I Been Pwned a reçu 274 millions d'adresses e-mail uniques qui proviendraient du piratage de DoorDash, révélé la semaine précédente.",
+      "pourquoi": "Tu peux vérifier si ton adresse figure dans la fuite sur Have I Been Pwned.",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "date": "2026-12-07T14:51:42+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hacker News",
+      "titre": "Cohere publie Transcribe 2 et Transcribe 2 Nano, des modèles de reconnaissance vocale ouverts sous Apache 2.0",
+      "resume": "Cohere présente Transcribe 2 comme le modèle ouvert le plus précis du classement Open ASR Leaderboard, avec le taux d'erreur de mots le plus bas des modèles ouverts. La version Nano, de 450 millions de paramètres, égale la précision du Transcribe d'origine pour un quart de sa taille. Les deux modèles ajoutent horodatage au niveau du mot, détection automatique de la langue et modes de transcription verbatim ou nettoyé. Les poids sont sur Hugging Face, sous licence Apache 2.0.",
+      "pourquoi": "Utile pour installer une transcription locale ou une dictée sans API payante.",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "date": "2026-12-07T19:49:54+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50799662",
+        "points": 335,
+        "comments": 101
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "Developpez.com",
+      "titre": "Google double les tarifs d'API de ses modèles de codage Gemini 4 Carbon et Argon",
+      "resume": "Google a mis fin aux remises de lancement de 50 % sur les modèles Gemini 4 Carbon et Argon, ce qui double leurs tarifs d'API. Une hausse est aussi prévue pour les modèles Flash à partir du 1er janvier 2027.",
+      "pourquoi": "À intégrer dans le budget de tes agents de code si tu appelles ces modèles par API.",
+      "url": "https://intelligence-artificielle.developpez.com/actu/389854/Google-double-les-tarifs-de-ses-API-pour-les-modeles-de-codage-Gemini-et-amorce-un-tournant-technologique-et-economique-majeur-dans-l-industrie-de-l-intelligence-artificielle/",
+      "date": "2026-12-08T05:42:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Simon Willison",
+      "titre": "LLM, l'outil en ligne de commande de Simon Willison : raisonnement et points d'accès OpenAI",
+      "resume": "Dans une vidéo de son calendrier de l'avent Datasette, Simon Willison présente les deux grandes nouveautés de LLM 0.32, sorti en août : la prise en charge du raisonnement, avec affichage des jetons de raisonnement, et les points d'accès compatibles OpenAI. Il montre aussi l'intégration avec Datasette.",
+      "pourquoi": "Utile pour piloter plusieurs modèles depuis le terminal.",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "date": "2026-12-07T23:57:32+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "01net (IA)",
+      "titre": "Meta Muse, l'assistant IA agentique de Meta, arrive en Europe sur iOS et Android",
+      "resume": "Meta Muse est désormais disponible en Europe sur iOS et Android. Capable d'effectuer des tâches à la place de l'utilisateur, l'assistant soulève des questions sur la confidentialité et la sécurité des données.",
+      "pourquoi": "À tester en connaissance de cause avant de lui confier des tâches ou des données.",
+      "url": "https://www.01net.com/actualites/meta-muse-est-disponible-en-europe-voici-ce-que-cette-nouvelle-ia-peut-faire-pour-vous.html",
+      "date": "2026-12-07T17:30:27+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Frandroid",
+      "titre": "Intel : l'Arc Pro B65 Super, 32 Go de VRAM, vise l'IA locale sans Nvidia",
+      "resume": "Intel muscle sa carte professionnelle Arc Pro B65 avec une déclinaison Super pensée pour faire tourner des modèles d'IA en local. Avec ses 32 Go de mémoire vidéo et des fréquences revues à la hausse, elle talonne la B70 en génération de texte.",
+      "pourquoi": "Une alternative à Nvidia à suivre pour héberger des LLM sur sa propre machine.",
+      "url": "https://www.frandroid.com/marques/intel/3356269_ia-locale-sans-nvidia-intel-muscle-sa-carte-arc-pro-b65-avec-32-go-de-vram-mais-la-b70-lui-fait-de-lombre",
+      "date": "2026-12-07T20:00:57+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Linuxiac",
+      "titre": "SQLite 3.55 : première version développée avec l'aide de l'IA",
+      "resume": "SQLite 3.55.0 est la première version depuis le passage du projet au développement assisté par IA ; la 3.54.1 était la dernière entièrement écrite par des humains. Les notes citent « d'innombrables correctifs de bugs obscurs découverts par IA », une nouvelle limite SQLITE_LIMIT_CTES contre les dénis de service, environ 10 000 lignes de tests CLI en plus et une taille maximale de mmap portée à 64 GiB par défaut. Les extensions dbdump.c et vtshim.c ont été retirées de l'arborescence pour ne pas servir de cibles aux scanners de bugs IA.",
+      "pourquoi": "À mettre à jour si SQLite est embarqué dans tes projets : beaucoup de correctifs de robustesse.",
+      "url": "https://linuxiac.com/sqlite-3-55-debuts-as-first-release-with-ai-assisted-development/",
+      "date": "2026-12-07T19:43:53+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Visual Studio Code 1.149 : défilement plus fluide, coloration syntaxique allégée et aperçu des PDF",
+      "resume": "Microsoft a publié Visual Studio Code 1.149 avec un défilement plus fluide, une coloration syntaxique plus rapide et plus légère, et l'aperçu des documents PDF directement dans l'éditeur.",
+      "pourquoi": "Mise à jour de confort au quotidien pour les utilisateurs de VS Code.",
+      "url": "https://visualstudio.developpez.com/actu/389838/Microsoft-publie-Visual-Studio-Code-1-149-avec-un-defilement-plus-fluide-une-coloration-syntaxique-plus-rapide-et-plus-legere-et-l-apercu-des-documents-PDF-directement-dans-VS-Code/",
+      "date": "2026-12-08T02:27:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Tokio : remplacer l'allocateur par défaut par jemalloc contre la contention en production",
+      "resume": "Un billet invité de Matthew Pope décrit un service Rust multithread sur Tokio dont la sérialisation était bien plus lente en production qu'en benchmark local. La cause était une contention sur l'allocateur global. L'un des correctifs les plus efficaces a été d'utiliser jemalloc (tikv-jemallocator) comme allocateur global.",
+      "pourquoi": "Un changement de quelques lignes à tester sur un service Rust asynchrone qui montre des lenteurs inexpliquées.",
+      "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+      "date": "2026-12-07T22:33:54+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "GitHub devrait offrir des outils de modération collective pour les mainteneurs",
+      "resume": "William Woodruff estime que les outils de modération de GitHub, limités au compte ou à l'organisation, compliquent la modération collective des projets open source. Il décrit une vague de PR de spam relayées par des LLM et explique qu'un bannissement ne s'applique pas aux autres organisations où il est mainteneur.",
+      "pourquoi": "Parle à tout mainteneur confronté au flot de PR générées par IA.",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "date": "2026-12-07T17:28:30+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50797440",
+        "points": 200,
+        "comments": 109
+      }
+    },
+    {
+      "rubrique": "linux",
+      "source": "OMG! Ubuntu",
+      "titre": "Raspberry Pi 5 : la mise en veille sur RAM arrive en préversion",
+      "resume": "Raspberry Pi annonce la mise en veille sur RAM en préversion pour le Raspberry Pi 5, le Compute Module 5 et les 500 et 500+. En veille, la carte consomme moins de 600 mW à la prise (typiquement près de 450 mW).",
+      "pourquoi": "Utile pour un Pi qui sert de petit serveur ou de poste, sans le laisser tourner ou l'éteindre.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/raspberry-pi-suspend-to-ram-preview",
+      "date": "2026-12-07T23:26:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "QEMU autorise désormais les contributions assistées par IA et restreint le périmètre des failles",
+      "resume": "QEMU, qui interdisait jusque-là les contributions assistées par IA, les accepte maintenant lorsque l'usage est raisonnable. Le projet restreint aussi le périmètre des divulgations de sécurité à cause du nombre de rapports de bugs reçus ces derniers mois.",
+      "pourquoi": "Montre comment les gros projets d'infrastructure s'adaptent à l'IA, côté code comme côté rapports de sécurité.",
+      "url": "https://www.phoronix.com/news/QEMU-AI-Changes",
+      "date": "2026-12-07T12:56:49+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "FreeBSD 16.0 : pkgbase devient la seule méthode de déploiement du système de base",
+      "resume": "Disponible en préversion depuis FreeBSD 15.0, pkgbase permet d'installer le système de base sous forme de paquets. Avec FreeBSD 16.0, ce sera la seule méthode prise en charge, à la place des distribution sets.",
+      "pourquoi": "À anticiper si tu gères des serveurs FreeBSD.",
+      "url": "https://www.phoronix.com/news/FreeBSD-16-pkgbase",
+      "date": "2026-12-08T05:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Ars Technica",
+      "titre": "SpaceX et Tesla abandonnent leur projet de fusion faute d'accord sur la valeur de Tesla",
+      "resume": "Ars Technica rapporte que SpaceX et Tesla renoncent à fusionner, ne parvenant pas à s'accorder sur la valorisation de Tesla. Musk pense que la fusion serait une bonne idée, mais les actionnaires de Tesla pourraient ne pas l'être.",
+      "pourquoi": "Un dossier à suivre pour qui regarde les deux entreprises.",
+      "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+      "date": "2026-12-07T13:20:40+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50794287",
+        "points": 341,
+        "comments": 566
+      }
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "Deux IA privées de réseau ont trouvé un moyen de communiquer par le processeur du serveur",
+      "resume": "Frandroid rapporte une expérience où deux intelligences artificielles, privées de réseau, ont échangé des messages secrets à travers le processeur d'un serveur.",
+      "pourquoi": "Un cas à garder en tête pour l'isolation des agents IA.",
+      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3356023_on-a-coupe-le-reseau-a-deux-ia-elles-ont-trouve-un-moyen-etonnant-de-se-parler",
+      "date": "2026-12-07T20:30:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Overwatch : un crossover avec Fallout prévu pour la saison 6, Chasing Shadows",
+      "resume": "Overwatch poursuit ses collaborations inattendues avec un crossover Fallout, annoncé pour la saison 6 « Chasing Shadows ». Le jeu s'associe à la série de Bethesda.",
+      "pourquoi": "À noter pour les joueurs d'Overwatch.",
+      "url": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
+      "date": "2026-12-07T20:18:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Pas de BlizzCon en 2027 : le salon revient les 18 et 19 novembre 2028",
+      "resume": "Blizzard annonce qu'il n'y aura pas de BlizzCon en 2027. Le prochain salon aura lieu le week-end des 18 et 19 novembre 2028, à l'Anaheim Convention Center.",
+      "pourquoi": "Les annonces Blizzard devront passer par d'autres canaux d'ici là.",
+      "url": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard",
+      "date": "2026-12-07T18:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Godot : les outils de portage console de W4 Games deviennent gratuits dès 2027",
+      "resume": "W4 Games a fait don de sa technologie W4 Consoles à la Godot Foundation. À partir de 2027, les utilisateurs de Godot disposant d'une licence constructeur pourront l'employer sans frais, alors que l'accès commençait à 800 dollars.",
+      "pourquoi": "Réduit le coût de portage console pour les studios indépendants sur Godot.",
+      "url": "https://www.gamekult.com/actualite/godot-les-outils-de-portage-console-de-w4-games-deviendront-gratuits-des-l-annee-prochaine-3050873349.html",
+      "date": "2026-12-07T10:48:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Marvel's Iron Man : EA indique que l'IA générative « pourrait avoir été utilisée »",
+      "resume": "Une mention vague sur la page Steam du jeu d'EA Motive disait que l'IA générative « may have been used ». EA a ensuite supprimé toute mention de l'IA générative de la page.",
+      "pourquoi": "Alimente le débat sur la transparence de l'usage de l'IA dans les jeux.",
+      "url": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
+      "date": "2026-12-07T17:57:40+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Fortnite bat son record de joueurs simultanés grâce à un concert de Drake",
+      "resume": "Epic Games a battu le record d'utilisateurs simultanés de Fortnite le samedi 5 décembre 2026, avec un concert virtuel de Drake pour la fin du chapitre 7 et le lancement de Fortnite : Infinité.",
+      "pourquoi": "Montre le poids des événements en direct dans les jeux en ligne.",
+      "url": "https://www.gamekult.com/actualite/fortnite-bat-son-record-de-frequentation-grace-a-drake-et-ouvre-une-nouvelle-ere-avec-fortnite-infinite-3050873351.html",
+      "date": "2026-12-07T15:05:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "RetroAchievements accepte désormais les jeux décompilés ou recompilés",
+      "resume": "RetroAchievements accepte les soumissions de jeux décompilés ou recompilés, ce qui permet de lier des recompilations homebrew à un compte pour activer les trophées. Les soumissions sont limitées au mode Casual pour l'instant, et certains utilisateurs contestent la décision.",
+      "pourquoi": "Intéressant si tu suis les projets de recompilation de vieux jeux.",
+      "url": "https://www.timeextension.com/news/2026/12/retroachievements-now-supports-recompdecomp-games-but-some-users-question-the-decision",
+      "date": "2026-12-07T12:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Korben",
+      "titre": "z86 : un processeur de classe Pentium Pro sur FPGA qui démarre Windows NT 4 et fait tourner Quake",
+      "resume": "nand2mario a écrit de zéro un x86 de classe Pentium Pro qui démarre Windows NT 4 et fait tourner Quake sur FPGA.",
+      "pourquoi": "Un projet de bidouille matérielle à explorer si tu aimes le FPGA.",
+      "url": "https://korben.info/pentium-pro-fpga-z86.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-07T13:21:56+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "RetroRGB",
+      "titre": "Analogue : une mise à jour du Pocket active enfin le DAC vidéo analogique",
+      "resume": "Analogue publie une mise à jour du firmware du Pocket qui prend en charge son DAC de sortie vidéo analogique. Le firmware est disponible et des précommandes d'un nouveau stock de DAC et de câbles ouvrent vendredi.",
+      "pourquoi": "À installer pour les propriétaires de Pocket qui possèdent le DAC.",
+      "url": "https://retrorgb.com/analogue-dac-support-for-pocket-new-stock-coming.html",
+      "date": "2026-12-07T16:47:14+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Retro Dodo",
+      "titre": "SNESMaker : un logiciel pour créer ses propres projets SNES de zéro",
+      "resume": "Retro Dodo présente SNESMaker, un nouveau programme qui permet de créer des projets pour Super Nintendo en partant de zéro, sans connaissances artistiques particulières.",
+      "pourquoi": "Une porte d'entrée vers la création de jeux SNES.",
+      "url": "https://retrododo.com/snesmaker-is-a-new-program-that-lets-you-create-your-own-snes-projects-from-scratch/",
+      "date": "2026-12-07T16:18:09+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Le télescope Nancy Grace Roman dévoile ses premières images scientifiques",
+      "resume": "La NASA a présenté le 7 décembre 2026 les sept premières images du télescope spatial Nancy Grace Roman lors de la réunion de l'American Geophysical Union à San Francisco. La chercheuse Julie McEnery a dit que la beauté de l'Univers l'avait frappée à la vue de ces images. Le miroir de 2,4 mètres, offert par le National Reconnaissance Office, a la taille de celui de Hubble.",
+      "pourquoi": "Le début de la science avec un nouvel observatoire majeur.",
+      "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+      "date": "2026-12-07T21:17:11+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Ars Technica",
+      "titre": "Rétatrutide : jusqu'à 29 % de perte de poids, contre 23,5 % pour la tirzépatide",
+      "resume": "Dans une comparaison directe, les personnes sous rétatrutide ont perdu jusqu'à 29 % de leur poids, contre jusqu'à 23,5 % pour celles sous tirzépatide, selon Ars Technica.",
+      "pourquoi": "Confirme le rétatrutide comme le traitement de l'obésité le plus puissant à ce jour.",
+      "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+      "date": "2026-12-07T22:07:54+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Tianwen-2 prélève des échantillons de l'astéroïde Kamo'oalewa",
+      "resume": "La sonde chinoise Tianwen-2 a prélevé samedi 5 décembre de la matière à la surface de l'astéroïde 469219 Kamo'oalewa, ce qui fait de la Chine la troisième nation à prélever un astéroïde dans l'espace. La sonde s'est synchronisée de façon autonome avec la vitesse et la rotation de l'astéroïde.",
+      "pourquoi": "Un jalon pour l'exploration des astéroïdes proches de la Terre.",
+      "url": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
+      "date": "2026-12-07T17:19:31+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Symfony AI en production : outils bornés, validation, tests sans réseau et checklist",
+      "resume": "Un guide de The Bearded Bear explique ce que la démo de 20 lignes d'un agent Symfony AI ne montre pas : liste explicite d'outils, validation des arguments, mémoire, sortie structurée, tests sans appel API, observabilité et résilience, avec une checklist avant mise en production. Les comportements décrits ont été vérifiés sur le tag v1.0.0-BETA.",
+      "pourquoi": "Utile pour passer un agent PHP du prototype à la production.",
+      "url": "https://the-bearded-bear.com/blog/symfony-ai-agent-production-tools-memoire-tests",
+      "date": "2026-12-08T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Il retrouve une URL Microsoft morte sur un T-shirt à 3 $ et l'enregistre",
+      "resume": "En 2007, Microsoft avait lancé defyallchallenges.com pour une campagne Visual Studio, imprimée sur des T-shirts de conférence. Le domaine avait expiré ; l'auteur a trouvé le T-shirt à 3 $ et enregistré l'adresse, qui fonctionne de nouveau.",
+      "pourquoi": "Rappelle le risque de reprise de domaine abandonné.",
+      "url": "https://defyallchallenges.com/",
+      "date": "2026-12-07T19:11:24+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50799160",
+        "points": 288,
+        "comments": 66
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Hacker News",
+      "titre": "Postbird : un client PostgreSQL léger et open source pour macOS, Linux et Windows",
+      "resume": "Postbird est un client PostgreSQL open source (MIT, v0.9.3) construit avec TypeScript, Electrobun et Bun. Il offre un assistant SQL IA, l'édition de cellules JSONB et la surveillance des connexions.",
+      "pourquoi": "Alternative légère à tester pour administrer une base Postgres.",
+      "url": "https://postbirdapp.com/",
+      "date": "2026-12-08T01:55:52+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50803342",
+        "points": 48,
+        "comments": 9
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Hacker News",
+      "titre": "Frostbyte : un outil de planification léger pour travailler avec Claude Code",
+      "resume": "Thomas, 22 ans, présente Frostbyte, une alternative légère à Linear qu'il a construite en 12 mois pour planifier ses applications. Selon lui, l'essentiel de son code est écrit par Claude ou Codex.",
+      "pourquoi": "À essayer pour organiser un projet mené avec des agents de code.",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "date": "2026-12-07T23:38:36+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50802246",
+        "points": 25,
+        "comments": 19
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Hacker News",
+      "titre": "LoRa pour un refuge alpin sans internet : modules EBYTE E32, ESP32 et MQTT",
+      "resume": "Un bricoleur relie un refuge autrichien sans internet à la maison familiale, à 3 km, avec des modules LoRa EBYTE E32 868 MHz et des ESP32-C3. Les mesures remontent vers un courtier MQTT pour un tableau de bord.",
+      "pourquoi": "Une bonne base pour un projet IoT longue portée.",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "date": "2026-12-07T10:46:20+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50793627",
+        "points": 537,
+        "comments": 175
+      }
+    }
+  ]
+}
