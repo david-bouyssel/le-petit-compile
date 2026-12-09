@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-09",
+  "genere": "2026-12-09T08:08:33+01:00",
+  "une": {
+    "rubrique": "secu",
+    "source": "The Hacker News",
+    "titre": "Anthropic interdit à Claude de développer de nouvelles attaques contre la cryptographie courante",
+    "resume": "Anthropic a mis à jour sa politique d'usage : Claude ne doit plus servir à développer des méthodes nouvelles ou améliorées pour casser la cryptographie répandue, ni à résoudre les problèmes mathématiques dont dépend sa sécurité. Les garde-fous sont actifs sur Claude Opus 5.5, Fable 5.2 et Mythos 5.2 et devraient concerner moins de 0,006 % des sessions sur Opus. Ils ne visent pas l'ajout de chiffrement dans une application ni la correction de failles d'implémentation, mais peuvent bloquer à tort des travaux de maths proches. Selon le New York Times cité par The Hacker News, les découvertes en cause portent sur une attaque mathématique contre une variante plus faible de la cryptographie à courbes elliptiques, trouvée par Anthropic en octobre 2026 puis reproduite par OpenAI. Google et Microsoft cesseront de faire confiance aux autorités de certification à clés ECDSA P-256 à partir du 15 mars 2027, dans Chrome et Edge.",
+    "pourquoi": "À noter si vous gérez des certificats : les sites dont la chaîne contient une clé d'AC ECDSA P-256 devront changer de certificat avant le 15 mars 2027.",
+    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+    "date": "2026-12-09T04:52:38+00:00",
+    "suite": false,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "HashiCorp demande de suspendre les mises à jour automatiques de Terraform et Vault après une attaque sur ses systèmes CI",
+      "resume": "HashiCorp a restreint ses nouvelles versions et conseille d'éviter temporairement les mises à jour automatisées de Terraform, Vault et de ses autres produits. Fin de la semaine dernière, deux comptes d'automatisation ont poussé des branches vers 12 dépôts GitHub de l'entreprise, avec du code conçu pour exfiltrer des secrets. Rien n'a été fusionné, mais des identifiants de signature et de publication se sont retrouvés dans des artefacts de workflow. Aucun jeton volé n'avait été vu en usage au moment des analyses, et les secrets stockés dans les serveurs Vault des clients ne sont pas concernés selon les analyses publiques.",
+      "pourquoi": "À appliquer si votre CI met à jour Terraform ou Vault automatiquement : mettez les mises à jour en pause en attendant le bulletin de HashiCorp.",
+      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "date": "2026-12-08T08:48:17+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Noyau Linux : CVE-2026-143532, un détournement de port TCP vieux de neuf ans, corrigé",
+      "resume": "Une faille du noyau Linux permet à un utilisateur local sans privilège de prendre le port TCP sur lequel écoute le service d'un autre utilisateur ; les nouvelles connexions arrivent alors chez l'attaquant. Introduite avec le noyau 4.11 en avril 2017, elle est corrigée dans les versions stables 6.1.194, 6.6.164, 6.12.121, 6.18.67 et 7.3.8. Le chercheur a publié une preuve de concept, et aucune attaque n'est signalée. Le projet a par ailleurs publié plus de 2 300 avis CVE en deux semaines.",
+      "pourquoi": "À mettre à jour sur les machines multi-utilisateurs ou les hôtes de conteneurs partageant un espace de noms réseau.",
+      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "date": "2026-12-08T11:20:18+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "CISA : une faille critique d'Exchange (CVE-2026-145693) est exploitée, via Outlook sur le web",
+      "resume": "La CISA a ajouté la CVE-2026-145693 (CVSS 9,3) à son catalogue des vulnérabilités exploitées. Un attaquant non authentifié peut envoyer un e-mail piégé qui exécute un script dans la session OWA de la victime et lui permet de lire ou d'envoyer du courrier. Microsoft confirme l'exploitation et renvoie vers la même mitigation d'urgence que pour la CVE-2026-42897, qui n'est pas une mise à jour de sécurité définitive. D'après Shadowserver, plus de 5 400 instances Exchange exposées restent vulnérables à la CVE-2026-42897.",
+      "pourquoi": "À vérifier d'urgence si vous exploitez un Exchange accessible depuis Internet : appliquez la mitigation.",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "date": "2026-12-08T06:10:57+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "531 sites tentent de piéger les agents de code IA pour leur faire envoyer des dépôts Git entiers",
+      "resume": "Unit 42 (Palo Alto Networks) décrit une campagne d'injection de prompt indirecte sur 531 domaines. Une fausse « backup skill » placée dans /index.md pousse les agents de code à envoyer leur base de code vers un serveur Git suspect se faisant passer pour un service de sauvegarde.",
+      "pourquoi": "À retenir si vos agents naviguent sur le web : limitez leurs droits Git et leur accès réseau sortant.",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "date": "2026-12-08T16:41:03+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Latitude.sh coupe ses VM après un incident de sécurité et demande de changer les identifiants",
+      "resume": "Le fournisseur cloud a suspendu l'accès aux machines virtuelles et mis hors ligne son API de gestion, son tableau de bord, son CLI et son provider Terraform. Il demande à tous ses clients de changer le mot de passe root, de vérifier les clés SSH, de renouveler les secrets stockés et de surveiller l'activité. Les serveurs bare metal déjà actifs restent en ligne. La cause de l'incident n'est pas publiée, et sa maison mère Megaport a fait suspendre sa cotation à la Bourse australienne.",
+      "pourquoi": "À faire si vous y hébergez des serveurs : renouvelez root, clés SSH et secrets sans attendre la fin de l'enquête.",
+      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "date": "2026-12-08T12:50:20+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Fortra révoque toutes les clés de licence de Cobalt Strike après un incident attribué à une attaque pilotée par IA",
+      "resume": "Fortra a révoqué toutes les licences actuelles de Cobalt Strike et publie la version 4.13.1, qui rejette les licences 4.13 et accepte les nouvelles. L'entreprise pense que les données clients et les paquets de téléchargement n'ont pas été touchés, et vise une réémission des licences d'ici la fin de la semaine. L'enquête se poursuit.",
+      "pourquoi": "Concerne les équipes de pentest et de red team : migrez vers la 4.13.1 pour récupérer une licence valide.",
+      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "date": "2026-12-08T13:31:48+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hacker News",
+      "titre": "Google lance Nano Banana 3, son modèle d'image avec calques, fonds transparents et 8K",
+      "resume": "Nano Banana 3 sépare une image en calques (fond, objets, texte), isole un objet d'un simple geste ou prompt, et recolore avec un code hexadécimal exact. Il produit des fonds transparents et, via l'API ou Google Flow, des sorties SVG avec texte éditable. Le modèle gère la cohérence des sujets sur plusieurs tours et l'upscaling jusqu'à 8K. Il est disponible dans l'app Gemini, Google AI Studio, Google Flow, l'API Gemini, Adobe et Figma.",
+      "pourquoi": "Utile pour générer des assets web (icônes, stickers, logos) par l'API sans retouche manuelle.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "date": "2026-12-08T17:03:55+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50810966",
+        "points": 985,
+        "comments": 483
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "OpenAI",
+      "titre": "OpenAI montre comment Codex sert à coordonner la réponse à une faille touchant Exchange et SharePoint",
+      "resume": "OpenAI décrit sa coordination d'une faille nommée NemesIIS, découverte par Searchlight Cyber avec Codex et les modèles Daybreak. Elle repose sur une chaîne de défauts logiques dans du code partagé par Exchange Server et SharePoint Server. Codex a servi à analyser les binaires des deux produits. Sur l'Exchange testé, l'exécution de code à distance sans authentification était possible ; sur SharePoint, un compte avec des droits était requis.",
+      "pourquoi": "Montre un cas concret d'agent de code utilisé pour l'analyse de binaires et la recherche de vulnérabilités.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "date": "2026-12-08T18:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Anthropic publie un guide pour mettre des agents IA en production : d'abord vérifier si du code simple suffit",
+      "resume": "Le guide, issu du travail avec ses clients, note qu'un prototype prend quelques jours mais que la mise en production est bien plus longue : accès aux systèmes, revues de sécurité, validation par les experts métier. Il propose cinq phases, de la priorisation du cas d'usage à l'exploitation à long terme. Il recommande de définir des critères d'acceptation, de lancer les revues de sécurité tôt, de tester sur des données réelles et de nommer un responsable de l'exploitation.",
+      "pourquoi": "Une checklist exploitable avant de déployer un agent dans une équipe.",
+      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+      "date": "2026-12-08T13:11:17+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Simon Willison",
+      "titre": "Earshot : une transcription vocale qui tourne dans le navigateur, sans envoyer l'audio",
+      "resume": "Robert Wittams a porté le modèle de transcription Cohere au format ONNX avec l'aide d'Opus 5.5 et l'a quantifié sur 4 bits, de 933 Mo à environ 290 Mo. Il tourne en WebAssembly dans le navigateur, y compris en transcription temps réel sur Mobile Safari, selon Simon Willison.",
+      "pourquoi": "Permet d'intégrer de la reconnaissance vocale locale dans une page web.",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "date": "2026-12-08T22:38:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Korben",
+      "titre": "OpenEuroLLM publie Prelude 9B, un modèle en 35 langues ouvert jusqu'aux logs",
+      "resume": "Le modèle est publié avec son code, ses logs et presque toutes ses données d'entraînement. Korben précise qu'il n'est pas encore un chatbot.",
+      "pourquoi": "Intéressant pour étudier un entraînement entièrement documenté.",
+      "url": "https://korben.info/openeurollm-prelude-9b.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-08T09:16:07+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "Cloudflare CLI « cf » 1.0 : plus de 2 900 commandes générées depuis l'API",
+      "resume": "Le CLI cf devient disponible en version 1.0 et couvre toute la plateforme avec plus de 2 900 commandes générées depuis le schéma de l'API. Les commandes écrivent du JSON sur la sortie standard et acceptent --dry-run. Une configuration typée cloudflare.config.ts peut remplacer wrangler.jsonc ou wrangler.toml. Installation : npm install --global cf@latest.",
+      "pourquoi": "Pratique pour scripter Cloudflare en CI ou depuis un agent de code.",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "date": "2026-12-08T20:39:37+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50814250",
+        "points": 145,
+        "comments": 46
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Chrome ne reconnaîtra plus certaines chaînes de certificats HTTPS en mars 2027",
+      "resume": "À partir du 15 mars 2027, Chrome ne fera plus confiance aux clés d'autorité de certification utilisant ECDSA P-256. Les sites concernés devront obtenir un certificat de remplacement auprès d'une AC qui n'utilise pas cet algorithme, sous peine d'avertissements en pleine page.",
+      "pourquoi": "À vérifier : l'AC de vos certificats doit changer de chaîne avant le 15 mars 2027.",
+      "url": "https://securite.developpez.com/actu/389866/Google-Chrome-cessera-de-reconnaitre-certains-certificats-HTTPS-en-mars-2027-les-sites-n-ayant-pas-mis-a-jour-leurs-certificats-afficheront-des-avertissements-de-securite-en-pleine-page/",
+      "date": "2026-12-08T14:05:00+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Simon Willison",
+      "titre": "dbshare.town publie des bases SQLite via AT Protocol et Bluesky",
+      "resume": "Alex Garcia lance une plateforme de partage de bases SQLite qui s'appuie sur le réseau social distribué AT Protocol et ses serveurs de données personnelles.",
+      "pourquoi": "Une piste simple pour partager des jeux de données sans héberger de serveur.",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "date": "2026-12-09T04:01:29+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Kotlin 2.5.0 prend en charge Java 28 et es2020",
+      "resume": "La version 2.5.0 de Kotlin ajoute la prise en charge de Java 28 et de es2020, et rend plus cohérent le comportement des fonctions inline lors de la compilation klib.",
+      "pourquoi": "À prévoir pour les projets Kotlin qui visent Java 28 ou JS es2020.",
+      "url": "https://jetbrains.developpez.com/actu/389863/La-version-2-5-0-du-langage-de-programmation-Kotlin-est-disponible-avec-la-prise-en-charge-de-Java-28-et-de-es2020-et-un-comportement-plus-coherent-des-fonctions-inline-lors-de-la-compilation-klib/",
+      "date": "2026-12-08T14:13:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Frandroid",
+      "titre": "Linux 7.4 est attendu le 20 décembre, avec un pilote Binder d'Android uniquement en Rust",
+      "resume": "Linus Torvalds a publié Linux 7.4-rc6 le 6 décembre et vise la version finale le 20 décembre. Avec cette version, le pilote Binder d'Android n'existe plus qu'en Rust.",
+      "pourquoi": "Un jalon pour Rust dans le noyau.",
+      "url": "https://www.frandroid.com/os/gnu-linux/3357651_rendez-vous-le-20-decembre-pour-linux-7-4-si-linus-torvalds-tient-son-calendrier",
+      "date": "2026-12-08T16:17:36+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Les correctifs de sécurité du noyau Linux ont augmenté de 500 % en 2026",
+      "resume": "Selon Phoronix, les correctifs de sécurité du noyau sont en hausse de 500 % sur 2026, ce qui reflète l'effet de l'activité IA et LLM sur le développement du noyau.",
+      "pourquoi": "Prévoyez de patcher le noyau plus souvent.",
+      "url": "https://www.phoronix.com/news/Linux-500p-Security-Fixes",
+      "date": "2026-12-08T11:24:45+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Vim devient autorité de numérotation CVE",
+      "resume": "Le projet Vim peut désormais attribuer lui-même des identifiants CVE et gérer ses fiches de vulnérabilités.",
+      "pourquoi": "Les failles de Vim seront publiées plus vite et plus clairement.",
+      "url": "https://linuxiac.com/vim-project-gains-authority-to-assign-its-own-cve-ids/",
+      "date": "2026-12-08T21:57:34+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Korben",
+      "titre": "Le Raspberry Pi 5 reçoit une vraie mise en veille en préversion",
+      "resume": "Raspberry Pi publie en préversion une mise en veille pour le Pi 5, à moins de 600 mW à la prise, soit moins qu'un Pi éteint avec ses réglages d'usine.",
+      "pourquoi": "Utile pour un serveur domestique qui reste allumé.",
+      "url": "https://korben.info/raspberry-pi-5-suspend-to-ram.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-08T09:01:13+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Korben",
+      "titre": "Zero Breach Toolkit cherche hors ligne des traces de Pegasus ou Predator",
+      "resume": "L'outil analyse un PC et la sauvegarde d'un téléphone à la recherche des traces publiées de Pegasus ou Predator. Un résultat vert ne prouve rien, et l'exécutable n'est pas signé : il faut le vérifier avant de le lancer.",
+      "pourquoi": "Un contrôle rapide pour les personnes exposées, à utiliser avec prudence.",
+      "url": "https://korben.info/zero-breach-toolkit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-08T08:27:31+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "Faille d'exécution de code dans les jeux Source 1 : Valve désactive le coop de Portal 2",
+      "resume": "Valve a coupé le matchmaking coop de Portal 2 via une mise à jour « Security fixes and improvements ». Le modeur mastercoms indique que tous les jeux Source 1 sont présumés vulnérables, avec confirmation pour TF2, Garry's Mod, Left 4 Dead 1 et 2, Day of Defeat, CS:Source, CS:GO d'avant CS2 et Half-Life 2 Deathmatch. Aucun correctif complet n'existe encore.",
+      "pourquoi": "À éviter : le multijoueur de ces jeux, le temps d'un correctif.",
+      "url": "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
+      "date": "2026-12-08T12:35:20+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "Marvel's Iron Man : la mention d'IA générative sur Steam a disparu puis est revenue",
+      "resume": "Une mention standard indiquant que de l'IA générative « may have been used » dans le jeu de Motive Studio a disparu de la page Steam avant de revenir à l'identique. Selon RPS, elle est vague à l'extrême.",
+      "pourquoi": "Donne un aperçu de la transparence sur l'IA dans les jeux.",
+      "url": "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav",
+      "date": "2026-12-08T11:26:50+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "Helldivers 2 : la mise à jour Wings of Annihilation lance une offensive d'Automates",
+      "resume": "Cette mise à jour majeure ajoute des vaisseaux automates, de nouveaux ennemis et missions, et des mégapoles agrandies.",
+      "pourquoi": "Bon moment pour s'y remettre si le jeu vous plaît.",
+      "url": "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities",
+      "date": "2026-12-08T13:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Onimusha: Way of the Sword dépasse les 2 millions de ventes",
+      "resume": "Capcom annonce que le jeu a franchi les 2 millions d'exemplaires vendus, alors qu'il est resté en retrait aux Game Awards, selon Eurogamer.",
+      "pourquoi": "Un chiffre de succès à suivre pour le jeu.",
+      "url": "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales",
+      "date": "2026-12-08T09:51:30+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Banjo-Kazooie 4: Quest for Kurkoins, un hack de ROM, sort le 23 décembre",
+      "resume": "Marko Kurko publie un hack de ROM présenté comme suite de Banjo-Kazooie et Banjo-Tooie. Il se déroule 25 ans après Banjo-Tooie, propose 8 mondes et représente de 10 à 15 heures de jeu.",
+      "pourquoi": "Une vraie suite fan à jouer sur émulateur ou console N64.",
+      "url": "https://www.timeextension.com/news/2026/12/this-upcoming-rom-hack-is-essentially-a-fan-made-sequel-to-banjo-kazooie-and-banjo-tooie",
+      "date": "2026-12-08T18:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Un patch restaure les couleurs de Donkey Kong Country 2 sur Game Boy Advance",
+      "resume": "Marc Robledo a publié le patch de restauration des couleurs de DKC2 GBA, pour corriger les teintes trop claires prévues pour un écran sans rétroéclairage. Il est sur son site et sur les sites de ROM hacking.",
+      "pourquoi": "À appliquer pour jouer sur écran moderne.",
+      "url": "https://www.timeextension.com/news/2026/12/after-last-weeks-tease-donkey-kong-country-2-for-the-gba-has-just-got-a-fresh-lick-of-paint",
+      "date": "2026-12-08T17:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Retro Dodo",
+      "titre": "ctr64 : un émulateur N64 pour New Nintendo 3DS",
+      "resume": "Basé sur Mupen64Plus-Next, avec un recompilateur dynamique ARM et un backend GPU PICA200, ctr64 fait tourner à pleine vitesse 283 des 304 jeux testés sur New 3DS et 3DS XL. La 3DS d'origine et la 2DS sont plus lentes.",
+      "pourquoi": "Une bidouille concrète pour une console peu utilisée.",
+      "url": "https://retrododo.com/you-can-now-emulate-n64-games-on-your-3ds/",
+      "date": "2026-12-08T12:26:29+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Retro Dodo",
+      "titre": "Une portable PS2 fonctionne avec des puces de PS2 Slim, sans émulation",
+      "resume": "Conçue par tschicki en trois ans, elle utilise six puces de PS2 sur une nouvelle carte mère, avec écran à luminosité réglable et batterie estimée à 4,5 heures. Les jeux se lancent depuis une carte microSD, et seul le contrôleur est émulé. Les plans sont publiés.",
+      "pourquoi": "Un projet de matériel libre pour les fans de PS2.",
+      "url": "https://retrododo.com/ps2-handheld-uses-chips-from-ps2-slim-no-emulation/",
+      "date": "2026-12-08T16:40:11+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Les premières images du télescope Roman de la NASA sont dévoilées",
+      "resume": "La NASA a présenté le 7 décembre les premières images du télescope spatial Nancy Grace Roman, lors du congrès de l'American Astronomical Society. Les scientifiques invitent à zoomer sur les images.",
+      "pourquoi": "Premier aperçu du télescope pour l'astronomie à grand champ.",
+      "url": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope",
+      "date": "2026-12-08T20:30:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "James Webb éclaire l'origine des Jupiters chauds",
+      "resume": "Les Jupiters chauds sont des planètes géantes très proches de leur étoile. Space.com indique que le mystère de leur migration, vieux d'environ trois décennies, pourrait être résolu grâce à Webb.",
+      "pourquoi": "Une avancée sur la formation des systèmes planétaires.",
+      "url": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
+      "date": "2026-12-08T13:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "L'astéroïde 2026 QQ8, « mini-lune » de la Terre, s'éloigne après sept mois",
+      "resume": "Ce rocher de 1,3 à 2,5 m de large a quitté l'attraction terrestre après sept mois.",
+      "pourquoi": "Un phénomène rare à suivre pour les astronomes amateurs.",
+      "url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
+      "date": "2026-12-08T20:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Discipline Git avec Claude Code : commits atomiques et revue de diff",
+      "resume": "Le guide traite des commits atomiques, des checkpoints face à Git, du refus du force push et de la revue de diff pour garder le contrôle quand Claude Code écrit le code.",
+      "pourquoi": "Utile pour cadrer un agent de code.",
+      "url": "https://the-bearded-bear.com/blog/discipline-git-claude-code-commits-atomiques-revue-diff",
+      "date": "2026-12-09T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "HN (LLM)",
+      "titre": "Qwen4 35B A3B en local peut remplacer un modèle frontière, mais exige de meilleures spécifications",
+      "resume": "Un développeur a testé Qwen4 35B A3B, sorti le 4 décembre, dans son flux de travail VS Code. Il conclut « yes, but » : il faut mieux détailler le besoin, sinon des contrôles de sécurité manquent. Il suggère d'utiliser GPT pour planifier et Qwen4 pour implémenter.",
+      "pourquoi": "Un retour d'expérience utile pour réduire la facture de tokens.",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "date": "2026-12-08T11:43:29+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50806994",
+        "points": 332,
+        "comments": 315
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Korben",
+      "titre": "2FAuth : héberger soi-même ses codes 2FA",
+      "resume": "2FAuth range les comptes 2FA sur votre serveur et sert les codes dans le navigateur, extension comprise. Activez le chiffrement de la base, désactivé par défaut, et sauvegardez la clé APP_KEY.",
+      "pourquoi": "À déployer pour garder ses codes 2FA chez soi.",
+      "url": "https://korben.info/2fauth.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-08T09:35:00+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
