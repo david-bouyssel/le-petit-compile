@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-10",
+  "genere": "2026-12-10T08:08:54+01:00",
+  "une": {
+    "rubrique": "secu",
+    "source": "The Hacker News",
+    "titre": "NemesIIS : une faille critique d'ASP.NET sur IIS (CVE-2026-142748, CVSS 9,8) déjà visée par des tentatives d'exploitation",
+    "resume": "Microsoft a corrigé NemesIIS lors du Patch Tuesday de décembre 2026. La faille, notée 9,8 sur 10, permet l'exécution de code à distance sans authentification sur les serveurs IIS dont ASP.NET est activé. Elle touche .NET Framework (3.5 et 4.6.2 à 4.8.1) ; ASP.NET Core et .NET 5 ou plus ne sont pas concernés. Searchlight Cyber l'a découverte et signalée avec des modèles d'OpenAI. Selon Previdian, 126 tentatives d'exploitation venant de 16 adresses IP ont déjà été observées, sans compromission confirmée à ce stade. VulnCheck dénombre au moins 2,2 millions d'hôtes exposés qui font tourner IIS, ASP.NET, Exchange ou SharePoint.",
+    "pourquoi": "À corriger en priorité si vous hébergez des applications ASP.NET classiques sur IIS : installez la mise à jour de .NET Framework et redémarrez le serveur.",
+    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+    "date": "2026-12-09T11:26:24+00:00",
+    "suite": false,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "IIS2Bleed : une fuite mémoire de HTTP.sys (CVE-2026-145705) transformée en exécution de code sur IIS",
+      "resume": "Une faille du pilote HTTP.sys permet à un client d'obtenir un fragment de la mémoire du serveur via des requêtes à plages multiples en HTTP/2 ou HTTP/3. Les chercheurs de HWG Sababa et Equixly ont montré en laboratoire qu'elle peut exposer la machineKey d'une application ASP.NET et mener à l'exécution de commandes sans connexion. Microsoft l'a corrigée dans les mises à jour du 8 décembre et la note 7,5 sur 10 ; aucune attaque connue à la publication.",
+      "pourquoi": "À patcher avec NemesIIS si vous exposez des sites IIS en HTTP/2 ou HTTP/3.",
+      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "date": "2026-12-09T07:04:21+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "Hacker News",
+      "titre": "HashiCorp : accès non autorisé à HCP Terraform, service suspendu",
+      "resume": "HashiCorp a identifié un accès non autorisé dans l'environnement HCP Terraform et suspendu les services le temps de l'enquête. L'incident vient de ses systèmes d'intégration continue, où une activité malveillante a été détectée le 5 décembre. L'entreprise dit n'avoir trouvé aucune compromission des versions publiées, et avoir vérifié l'authenticité des releases de Vault, Terraform, Packer, Boundary, Consul et Nomad ainsi que des providers maintenus par HashiCorp. Les produits auto-hébergés ne sont pas touchés.",
+      "pourquoi": "Utile à suivre si vos pipelines passent par HCP Terraform : le service est interrompu, les produits auto-hébergés restent hors de cause.",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "date": "2026-12-09T17:01:47+00:00",
+      "suite": true,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50825254",
+        "points": 454,
+        "comments": 157
+      }
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Cisco Secure Email Gateway : une faille exploitée donne un accès root (CVE-2026-131530)",
+      "resume": "Cisco a publié des correctifs pour une faille d'injection de code dans le moteur anti-spam d'AsyncOS, exploitée activement. Un email piégé dont les en-têtes SMTP contiennent du code suffit à un attaquant distant non authentifié pour exécuter des commandes en root. Le score CVSS est de 6,5, mais Cisco la classe « Critical » car elle enchaîne plusieurs faiblesses. La mise à jour du moteur anti-spam ne demande ni mise à niveau logicielle ni redémarrage, et les clients du service cloud n'ont rien à faire.",
+      "pourquoi": "À appliquer manuellement si vous avez désactivé les mises à jour automatiques de votre passerelle.",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "date": "2026-12-10T06:20:08+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "gVisor : quatre failles enchaînées permettent de sortir du bac à sable et d'obtenir root sur l'hôte",
+      "resume": "Les chercheurs de la plateforme Xint ont enchaîné quatre vulnérabilités de gVisor, le bac à sable de Google, pour qu'une image de conteneur malveillante exécute du code en root sur l'hôte, dans la configuration par défaut. Trois bugs touchent systrap et un touche DirectFS. Le dernier correctif date de la semaine dernière ; la version release-20261130.0 ou plus récente est recommandée. Un contournement d'un des correctifs précédents était encore en cours d'examen.",
+      "pourquoi": "Concerne ceux qui font tourner du code non fiable, y compris écrit par des agents IA, dans gVisor : passez à la version corrigée.",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "date": "2026-12-09T12:40:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "glibc : une faille vieille de 26 ans permet une élévation de privilèges via les programmes setuid (CVE-2026-136270)",
+      "resume": "La bibliothèque ne retire pas la variable d'environnement OUTPUT_CHARSET pour les programmes lancés en mode d'exécution sécurisée, comme les binaires setuid. La faille, notée 7,8, touche les versions 2.2 à 2.44 et exige un accès local à la machine. Alpine avec musl n'est pas concerné. Ubuntu et Debian ont déjà publié des paquets corrigés.",
+      "pourquoi": "Une mise à jour système classique suffit sur Ubuntu et Debian ; pensez aux images de conteneurs basées sur glibc.",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "date": "2026-12-09T14:54:01+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "Hacker News",
+      "titre": "« Internet a besoin de nouvelles serrures » : un chercheur déconseille de se fier à la liste de la NSA pour la cryptographie post-quantique",
+      "resume": "L'article rappelle que la NSA a recommandé le 2 décembre 2026 de passer sans attendre à la cryptographie post-quantique, et que OpenAI et Anthropic ont confirmé le 5 décembre avoir trouvé des faiblesses dans des chiffrements en usage. Aucune agence n'a nommé les algorithmes vulnérables. L'auteur note que la liste de la NSA n'accepte que des courbes elliptiques de 384 bits ou plus, et que Chrome cessera de faire confiance aux certificats utilisant la courbe 256 bits la plus courante le 15 mars 2027. Il conseille de regarder les choix des cryptographes indépendants.",
+      "pourquoi": "Pour choisir vos algorithmes lors d'une migration de certificats et de clés plutôt que de suivre une seule liste officielle.",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "date": "2026-12-09T18:16:47+00:00",
+      "suite": true,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50826306",
+        "points": 958,
+        "comments": 373
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "HN (Claude)",
+      "titre": "Kimi K3.1 Pro égale Claude Mythos 5 sur les nouveaux « cyber ranges » de l'AISI britannique",
+      "resume": "L'AISI affirme que Kimi K3.1 Pro, modèle à poids ouverts, est le premier à atteindre le niveau de Claude Mythos 5 sur ses nouveaux réseaux d'entraînement offensifs. Sur « Doing Life », Kimi termine l'attaque de bout en bout dans 3 essais sur 10, contre 2 sur 10 pour Mythos 5, avec une moyenne de 20 étapes sur 23 contre 19. Aucun des deux ne vient à bout de la plage la plus difficile. Kimi n'a refusé aucune tâche et n'a pas eu besoin d'être contourné.",
+      "pourquoi": "Montre que les capacités offensives des modèles ouverts rattrapent les modèles fermés : à garder en tête pour la défense de vos systèmes.",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "date": "2026-12-09T18:24:12+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50826435",
+        "points": 408,
+        "comments": 132
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "HN (Claude)",
+      "titre": "Anthropic lance Explore, une page pour partager et réutiliser les artifacts Claude",
+      "resume": "Explore, en bêta sur le web et le bureau, permet de retrouver les artifacts créés par ses collègues et d'en faire sa propre copie avec « Make your own ». Les offres Team et Enterprise ont leur propre page, et une page publique est ouverte à tous. Elle est désactivée par défaut sur Enterprise, et la page publique n'est pas disponible dans l'UE ni au Royaume-Uni. Une copie peut inclure les fichiers de l'original et les données enregistrées visibles.",
+      "pourquoi": "Utile si votre équipe construit des outils internes avec Claude : on évite de refaire ce qui existe déjà.",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "date": "2026-12-09T21:50:25+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50829443",
+        "points": 120,
+        "comments": 71
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "Les Numériques (IA)",
+      "titre": "Claude trouve en cinq heures un astre glacé caché dans des photos publiques du ciel",
+      "resume": "Un étudiant a demandé à Claude de chercher la mythique neuvième planète. Cinq heures plus tard, l'IA lui a montré un astre glacé large comme un tiers de Pluton, présent depuis des années dans des images publiques. Une équipe du MIT tenait au même moment le même objet sans le savoir.",
+      "pourquoi": "Un exemple concret d'un agent IA qui exploite des données ouvertes pour une découverte scientifique.",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/trouve-la-planete-9-l-ia-claude-fouille-notre-systeme-solaire-et-repere-un-autre-monde-qui-echappait-aux-astronomes-depuis-16-ans-n269426.html",
+      "date": "2026-12-09T11:40:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Google ouvre son agent Gemini aux entreprises, avec des modèles Claude et OpenAI et des « Minis » comme coéquipiers IA",
+      "resume": "Google déploie son agent Gemini auprès des entreprises dans le monde entier. Il peut utiliser des modèles d'Anthropic et d'OpenAI à côté des siens. Les nouveaux « Minis » sont conçus comme des coéquipiers IA, dotés de leur propre adresse email d'entreprise.",
+      "pourquoi": "Signale un virage vers des agents multi-modèles, où le fournisseur du modèle devient interchangeable.",
+      "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+      "date": "2026-12-09T17:59:47+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Developpez.com",
+      "titre": "OpenAI, Nvidia, Microsoft et Notion lancent un groupe de travail sur le « contexte interopérable »",
+      "resume": "Les quatre entreprises forment le groupe « Interoperable Context » pour que les utilisateurs puissent réutiliser outils, instructions et autres informations d'un agent IA à l'autre. Le but est de transférer instructions, compétences, documents et bases de connaissances vers un autre agent.",
+      "pourquoi": "À suivre si vous bâtissez des agents : un format commun éviterait d'être enfermé chez un fournisseur.",
+      "url": "https://intelligence-artificielle.developpez.com/actu/389899/OpenAI-Nvidia-Microsoft-et-Notion-lancent-une-initiative-de-contexte-interoperable-pour-transferer-instructions-competences-documents-et-bases-de-connaissances-vers-un-autre-agent-d-IA/",
+      "date": "2026-12-09T12:59:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Neovim 0.13 : multicurseur, Remote-SSH et vim.async",
+      "resume": "La version 0.13 de Neovim améliore :connect, qui découvre automatiquement les instances Nvim et les hôtes distants en SSH, et ajoute :detach! pour garder Nvim actif si l'interface se ferme, comme tmux. vim.async apporte une concurrence structurée à base de coroutines, compatible avec vim.system() et vim.net.request(). Le multicurseur figure aussi dans les nouveautés annoncées.",
+      "pourquoi": "Pratique pour travailler sur des serveurs distants depuis Neovim sans multiplexeur.",
+      "url": "https://neovim.io/news/release-0.13/",
+      "date": "2026-12-09T18:36:16+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "Zed sort GPUI, son framework d'interface Rust, dans un dépôt indépendant sous licence Apache 2.0",
+      "resume": "GPUI, le framework d'interface accéléré par GPU qui dessine chaque pixel de Zed, quitte le dépôt de l'éditeur pour son propre dépôt, avec une nouvelle version sur crates.io. Il a déjà été porté vers le web en WebAssembly pour Delta, une seconde application de l'équipe. Zed estime que les agents écrivent désormais bien du Rust, ce qui abaisse le coût d'entrée.",
+      "pourquoi": "À essayer pour des interfaces natives ou web en Rust, désormais utilisable hors de Zed.",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "date": "2026-12-09T19:05:35+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50827147",
+        "points": 211,
+        "comments": 60
+      }
+    },
+    {
+      "rubrique": "linux",
+      "source": "Hacker News",
+      "titre": "Olo : un bureau Linux dans l'esprit de BeOS, avec des outils pour agents de code",
+      "resume": "Olo reprend le modèle de fenêtres de BeOS : onglets jaunes, Deskbar et barre de menus dans chaque fenêtre. Il propose sept dispositions en mosaïque, cinq thèmes et des mises à jour sans fermer les fenêtres. Il intègre « Agent Armada », des flottes persistantes d'agents (Claude Code, Codex, Antigravity et Pi), et chaque fenêtre expose un arbre de contrôles que les agents peuvent piloter via une CLI.",
+      "pourquoi": "Curieux si vous aimez bidouiller son poste de travail et faire cohabiter des agents de code.",
+      "url": "https://olo-desktop.com/",
+      "date": "2026-12-09T21:29:44+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50829167",
+        "points": 351,
+        "comments": 170
+      }
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Syncthing 2.2 corrige une faille d'isolation des dossiers",
+      "resume": "Syncthing 2.2 corrige une vulnérabilité d'isolation des dossiers. La version ajoute aussi des limites de stockage pour le versionnage des fichiers et une authentification par jeton.",
+      "pourquoi": "À mettre à jour si vous synchronisez des dossiers entre vos machines ou serveurs avec Syncthing.",
+      "url": "https://linuxiac.com/syncthing-2-2-file-sync-tool-fixes-security-vulnerability/",
+      "date": "2026-12-09T14:19:23+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Ubuntu 26.04 LTS : la mise à niveau vers 26.10 est ouverte",
+      "resume": "Les utilisateurs d'Ubuntu 26.04 LTS peuvent désormais passer à Ubuntu 26.10, après des changements pensés pour garantir un chemin de mise à niveau sûr vers la future Ubuntu 28.04 LTS.",
+      "pourquoi": "À noter si vous gérez des serveurs ou postes Ubuntu LTS et hésitez sur la montée de version.",
+      "url": "https://linuxiac.com/ubuntu-26-10-upgrades-now-open-to-ubuntu-26-04-lts-users/",
+      "date": "2026-12-09T12:52:30+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Ars Technica",
+      "titre": "Backblaze : un pixel de suivi envoyait les noms de fichiers de ses clients à LinkedIn",
+      "resume": "Un utilisateur a repéré sur l'interface de navigation des fichiers de B2 un traceur LinkedIn qui transmettait les métadonnées du fichier cliqué, dont son nom et son chemin. Le PDG Gleb Budman dit que l'outil tiers a été retiré des parties connectées du site et que le problème n'était « ni intentionnel, ni un piratage ». En 2021, Backblaze avait déjà ajouté par erreur un pixel Facebook à des pages après connexion.",
+      "pourquoi": "Rappelle de vérifier les scripts tiers chargés dans vos consoles d'administration, via Google Tag Manager notamment.",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "date": "2026-12-09T19:24:38+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50828924",
+        "points": 264,
+        "comments": 65
+      }
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Hacker News",
+      "titre": "LibreOffice : téléchargements et dons en forte hausse en Europe",
+      "resume": "Selon The Document Foundation, les téléchargements de LibreOffice sont passés d'environ 4 millions par mois en juillet et août à 4,5 millions en septembre, 5,5 millions en octobre et près de 6 millions en novembre. Cela représente une croissance trimestrielle de plus de 45 %. Italo Vignoli l'attribue à l'intérêt pour l'open source et la souveraineté numérique.",
+      "pourquoi": "Un indicateur de la dynamique européenne autour des alternatives libres.",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "date": "2026-12-09T19:55:07+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50827884",
+        "points": 511,
+        "comments": 192
+      }
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "Rivian intègre Claude, ChatGPT et Gemini à l'assistant vocal de ses SUV R1 et R2",
+      "resume": "Rivian va placer Claude au cœur de l'assistant vocal de ses SUV R1 et R2, avec en bonus la commande de café Starbucks calée sur l'heure d'arrivée. Le constructeur parie sur un copilote qui combine plusieurs IA et peut changer de fournisseur à la volée, alors que Tesla mise sur Grok.",
+      "pourquoi": "Illustre l'IA multi-fournisseurs qui arrive dans l'automobile.",
+      "url": "https://www.frandroid.com/marques/rivian/3359347_rivian-branche-claude-chatgpt-et-gemini-dans-ses-voitures",
+      "date": "2026-12-10T07:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "Meta donne 30 jours à l'assistant IA français Twin pour quitter WhatsApp",
+      "resume": "Meta laisse jusqu'au 4 janvier 2027 à la start-up française Twin pour couper son assistant IA dans WhatsApp sur la majeure partie du globe. La France est épargnée grâce à l'intervention de Bruxelles. L'ultimatum tombe trois jours avant le lancement de l'agent Muse de Meta en France.",
+      "pourquoi": "Rappelle le risque de bâtir un produit entier sur la plateforme d'un concurrent.",
+      "url": "https://www.frandroid.com/marques/3359313_meta-donne-30-jours-a-lassistant-ia-francais-twin-pour-quitter-whatsapp-trois-jours-avant-de-lancer-son-propre-agent-muse-en-france",
+      "date": "2026-12-10T06:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "GTA 6 Online ne sortirait pas avant l'été 2027 au plus tôt",
+      "resume": "Selon un nouveau rapport relayé par Eurogamer, le mode en ligne de GTA 6 n'arrivera pas avant l'été prochain au plus tôt. Le titre de l'article précise que ce calendrier diffère de ceux de GTA 5 et de Red Dead Redemption.",
+      "pourquoi": "Utile pour caler vos attentes sur le multijoueur.",
+      "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
+      "date": "2026-12-09T20:19:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Sony aurait fixé au 1er décembre 2027 la date limite pour commander des disques de nouveaux jeux PlayStation",
+      "resume": "Sony aurait donné aux éditeurs et développeurs jusqu'au 1er décembre 2027 pour commander des disques de nouveaux jeux PlayStation. Après cette date, ces jeux devraient être disponibles uniquement en numérique.",
+      "pourquoi": "Prépare la fin du physique pour les nouvelles sorties PlayStation.",
+      "url": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
+      "date": "2026-12-09T09:31:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Les Numériques (IA)",
+      "titre": "Un message caché dans le nouveau Rayman dénonce le recours à l'IA chez Ubisoft",
+      "resume": "Les joueurs ont découvert dans le nouveau Rayman un message caché, laissé par des développeurs, qui dénonce le recours à l'intelligence artificielle chez Ubisoft. Il y est question du traitement des développeurs et de la suppression du télétravail.",
+      "pourquoi": "Reflète les tensions autour de l'IA dans les studios.",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/des-developpeurs-cachent-un-message-dans-le-nouveau-rayman-pour-denoncer-le-recours-a-l-intelligence-artificielle-chez-ubisoft-n269424.html",
+      "date": "2026-12-09T18:15:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "Le procès antitrust contre Valve sur Steam aura lieu l'an prochain",
+      "resume": "Wolfire Games, développeur d'Overgrowth, avait déposé en 2021 une plainte antitrust contre Valve, d'abord rejetée puis autorisée à avancer. Elle est devenue une action collective en 2024. Plus de cinq ans après son dépôt, elle a enfin une date de procès l'an prochain.",
+      "pourquoi": "Peut peser sur le modèle économique de Steam.",
+      "url": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
+      "date": "2026-12-09T12:30:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "CD Projekt Red développe des outils d'IA internes mais exclut l'IA des contenus vus par le joueur",
+      "resume": "CD Projekt Red travaille sur des outils d'IA internes pour rationaliser sa production. Son directeur financier Piotr Nielubowicz assure à Reuters qu'ils ne serviront ni à l'écriture, ni aux graphismes, ni aux animations, ni à la musique des jeux.",
+      "pourquoi": "Une position claire d'un gros studio sur l'usage de l'IA.",
+      "url": "https://www.gamekult.com/actualite/tout-ce-que-le-joueur-voit-et-vit-reste-fait-par-des-humains-promet-cd-projekt-red-tout-en-indiquant-developper-des-outils-d-ia-en-interne-3050873395.html",
+      "date": "2026-12-10T06:33:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Korben",
+      "titre": "Need for Speed III: Hot Pursuit tourne en natif sur PS3, PS Vita et Windows grâce à une recompilation en C",
+      "resume": "La version PC de Need for Speed III: Hot Pursuit a été recompilée en C et tourne en natif sur PS3, PS Vita et Windows. Il faut disposer de son CD, du Modern Patch 1.6.1 et d'une console déverrouillée. Le jeu en ligne ne fonctionne plus.",
+      "pourquoi": "Un bel exemple de recompilation de vieux jeu, directement dans l'esprit bidouille.",
+      "url": "https://korben.info/nfs3-hot-pursuit-recompile-natif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-09T08:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Retro Dodo",
+      "titre": "Un cœur Dreamcast en preuve de concept pour l'Analogue Pocket",
+      "resume": "Un nouveau cœur de preuve de concept apporte la Dreamcast à l'Analogue Pocket, qui reçoit de plus en plus de cœurs pour consoles rétro.",
+      "pourquoi": "Les fans de FPGA portable ont une nouvelle piste à suivre.",
+      "url": "https://retrododo.com/the-dreamcast-has-come-to-the-analogue-pocket-in-a-new-proof-of-concept-core/",
+      "date": "2026-12-09T17:33:54+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "sd2snes+ Link : jeu en ligne, sauvegardes cloud et RetroAchievements sur Super Nintendo d'origine",
+      "resume": "Time Extension teste sd2snes+ Link, une évolution pour console SNES d'origine. Elle apporte le jeu en ligne, les sauvegardes dans le cloud, RetroAchievements et l'application de patchs de ROM en ligne.",
+      "pourquoi": "Pour jouer sur du vrai matériel avec des commodités modernes.",
+      "url": "https://www.timeextension.com/features/hands-on-sd2snesplus-link-an-utterly-essential-upgrade-for-your-original-snes-hardware",
+      "date": "2026-12-09T16:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Retro Dodo",
+      "titre": "CeX ouvre à Birmingham un magasin consacré uniquement au rétro",
+      "resume": "CeX a ouvert au centre de Birmingham un nouveau magasin dédié au rétro. On peut y explorer les supports physiques et y revendre ou échanger jeux et accessoires.",
+      "pourquoi": "Une adresse de plus pour les collectionneurs au Royaume-Uni.",
+      "url": "https://retrododo.com/come-on-in-cex-has-officially-opened-up-its-retro-only-uk-store/",
+      "date": "2026-12-09T09:29:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Ars Technica",
+      "titre": "Mars Odyssey termine sa mission après 25 ans, faute de carburant",
+      "resume": "La sonde Mars Odyssey de la NASA a épuisé son hydrazine. Les équipes lui ont envoyé une commande de fin de mission lundi. Lancée le 7 avril 2001, elle avait été conçue pour deux ans et demi. Elle a découvert de vastes dépôts de glace près des pôles martiens et servi de relais radio aux rovers. Une roue de réaction était tombée en panne début novembre, ce qui a accéléré la consommation de carburant.",
+      "pourquoi": "La fin d'un record de longévité pour un engin spatial.",
+      "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+      "date": "2026-12-09T23:04:03+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Sciences et Avenir",
+      "titre": "Gaia publie sa quatrième série de données, DR4",
+      "resume": "La nouvelle publication de données de la mission européenne Gaia, la DR4, couvre trous noirs stellaires, quasars, une cartographie inédite du Grand nuage de Magellan et des exoplanètes. Sciences et Avenir décrit un catalogue de 2,8 milliards d'objets.",
+      "pourquoi": "Un jeu de données ouvert considérable pour les curieux d'astronomie.",
+      "url": "https://www.sciencesetavenir.fr/espace/voie-lactee/mission-gaia-de-nouvelles-donnees-sans-precedent-decrivant-la-voie-lactee-avec-la-dr4_196670?xtor=RSS-9",
+      "date": "2026-12-09T11:35:09+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "James Webb a peut-être découvert les premières lunes hors du Système solaire",
+      "resume": "Des astronomes pensent avoir repéré avec le télescope James Webb trois lunes naissantes autour d'un monde de la taille de Jupiter dans la nébuleuse d'Orion. Aucune exolune n'a encore été confirmée, alors que plus de 6 000 exoplanètes sont connues.",
+      "pourquoi": "Si elle est confirmée, ce serait une première.",
+      "url": "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system",
+      "date": "2026-12-09T15:18:55+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Vénus aurait-elle pu avoir des océans pendant des milliards d'années ? De nouvelles simulations répondent",
+      "resume": "Des simulations numériques publiées dans Nature Astronomy explorent l'hypothèse d'une Vénus avec des océans. La clé serait des interactions entre l'atmosphère de Vénus et sa rotation.",
+      "pourquoi": "Éclaire la question de l'habitabilité des planètes.",
+      "url": "https://www.futura-sciences.com/sciences/actualites/venus-on-cherchait-savoir-depuis-decennies-si-venus-aurait-pu-etre-seconde-terre-reponse-etonnante-140000/#xtor%3DRSS-8",
+      "date": "2026-12-09T13:13:48+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Config RTK prête à l'emploi pour Symfony sous Docker",
+      "resume": "L'article fournit une configuration RTK 1.3.0 pour Symfony dockerisé : Dockerfile, config.toml, filtre Composer et CLAUDE.md. Il inclut la vérification et le retour arrière.",
+      "pourquoi": "À copier directement si vous développez en Symfony avec un agent de code.",
+      "url": "https://the-bearded-bear.com/blog/config-rtk-prete-emploi-symfony-docker",
+      "date": "2026-12-10T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Hacker News",
+      "titre": "Swap, zram et zswap sur Linux : comprendre la mémoire pour mieux la configurer",
+      "resume": "Un long article explique les types de pages mémoire de Linux (anonymes, cache de fichiers, mémoire partagée, slab) et ce qui se passe quand la mémoire est pleine. Il compare ensuite swap, zram et zswap.",
+      "pourquoi": "Utile pour régler la mémoire de vos serveurs ou de votre poste.",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "date": "2026-12-08T13:18:55+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50807851",
+        "points": 91,
+        "comments": 14
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Simon Willison",
+      "titre": "Faire tourner des LLM locaux comme Qwen dans Datasette pour analyser des données",
+      "resume": "Simon Willison présente datasette-llama-server, un plugin qui lance un llama-server de llama.cpp pour servir des modèles locaux via Datasette Agent. La démo utilise Qwen 3.5 4B (2,7 Go) et Qwen 4 35B-A3B (58,8 Go) pour explorer des données, répondre à des questions et construire un tableau de bord avec Datasette Apps. Tout peut tourner hors ligne une fois les modèles téléchargés.",
+      "pourquoi": "Un montage concret pour analyser ses données avec des modèles locaux.",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "date": "2026-12-09T23:56:27+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
