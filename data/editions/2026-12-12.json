@@ -1,0 +1,440 @@
+{
+  "date": "2026-12-12",
+  "genere": "2026-12-12T08:09:46+01:00",
+  "une": {
+    "rubrique": "ia",
+    "source": "OpenAI",
+    "titre": "OpenAI lance GPT-6.3 Astra : audio et vidéo traités directement, mode « persistent » de plus de 24 heures",
+    "resume": "OpenAI publie GPT-6.3 Astra, son nouveau modèle phare, moins d'un mois après GPT-6.2 Astra. Il traite désormais le son et la vidéo directement, sans passer par des transcriptions ni des images fixes, ce qui lui permet de saisir le ton d'une voix ou d'accorder les sons à l'action. Sur LVBench (questions sur des vidéos d'une heure), il atteint 90,6 % à 0,26 $ par réponse, contre 89,5 % à 5,11 $ pour GPT-6.2 Astra. Un mode « persistent » dans Codex et l'API Responses lui permet de travailler seul sur une tâche complexe pendant des heures, parfois plus de 24 heures. OpenAI annonce 25 % de vitesse en plus et un score supérieur à Gemini 4 Neon et Claude Fable 5.2 sur Terminal-Bench 4.1. Selon Artificial Analysis, il se classe deuxième de l'indice d'intelligence avec 64 points, contre 65 pour Claude Fable 5.2, pour un coût par tâche environ quatre fois plus bas. Le déploiement est en cours dans ChatGPT et Codex pour les abonnés Plus, Pro, Business, Edu et Enterprise, avec un quota triplé par rapport à GPT-6.2 Astra.",
+    "pourquoi": "Le nouveau repère côté modèles : à évaluer pour vos agents de code (mode persistent) et pour l'analyse vidéo, où le coût par réponse chute fortement.",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "date": "2026-12-11T19:00:00+00:00",
+    "suite": false,
+    "hn": {
+      "url": "https://news.ycombinator.com/item?id=50857431",
+      "points": 1336,
+      "comments": 744
+    }
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "GitHub : environ 4 300 dépôts internes copiés en mai, dont la clé de signature de GitHub Enterprise Server",
+      "resume": "GitHub a publié les conclusions de son enquête : l'attaque de mai a touché environ 4 300 dépôts internes, près de 500 de plus que le premier bilan. Les données de clients concernées sont surtout opérationnelles et administratives (configuration, support), avec parfois des noms et contacts professionnels ; rien d'hébergé dans les comptes ou dépôts des clients n'a été touché. Un dépôt copié contenait la clé qui signe les mises à jour de GitHub Enterprise Server ; elle a été remplacée en mai et GitHub ne signale aucun usage abusif. L'intrusion remonte à une autre attaque de chaîne d'approvisionnement : le 11 mai, des versions malveillantes de 42 paquets npm @tanstack/*.",
+      "pourquoi": "À vérifier si vous administrez une instance GitHub Enterprise Server : la rotation de la clé de signature doit être faite, instructions du 26 mai.",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "date": "2026-12-11T12:00:03+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "Simon Willison",
+      "titre": "orjson : des failles critiques non corrigées, le mainteneur n'a pas publié de correctif",
+      "resume": "Trail of Bits a trouvé des vulnérabilités critiques dans orjson, bibliothèque Python/C d'analyse JSON, et n'a pas obtenu du mainteneur la publication d'un correctif. Elle compte 227 millions de téléchargements mensuels sur PyPI, et vLLM, AutoGPT, Streamlit ou DSPy en dépendent. Simon Willison conseille de la retirer ou de passer au fork meteorjson, et de vérifier que vos dépendances n'utilisent pas orjson.",
+      "pourquoi": "À traiter sans attendre si vous parsez du JSON non fiable : auditez vos dépendances Python, y compris les outils IA.",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "date": "2026-12-11T08:30:19+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Vite : la faille CVE-2026-140097 (CVSS 9,1) exploitée pour déployer le C2 Havoc",
+      "resume": "Des attaquants exploitent CVE-2026-140097, une faille d'échappement dans Vite permettant lecture arbitraire de fichiers et exécution de code via une requête HTTP sur le serveur de développement. Selon Unit 42, ils visent des serveurs de dev exposés, puis téléchargent « cellbudget.exe », un chargeur Rust qui cache son shellcode dans un faux fichier de données sur la chimie des batteries et lance l'implant Havoc Demon. Le correctif de Vite est sorti le mois dernier.",
+      "pourquoi": "À mettre à jour si Vite tourne quelque part : ne laissez jamais un serveur de dev joignable depuis Internet.",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "date": "2026-12-11T16:41:37+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "GitLab 19.2+ glisse des consignes cachées pour agents IA dans les pages de tickets, avec un lien qu'il contrôle",
+      "resume": "Depuis la version 19.2 de juillet, les pages de tickets GitLab contiennent un bloc invisible destiné aux agents de code : il leur dit de lire README, CONTRIBUTING.md et AGENTS.md, et présente le CLI glab comme outil requis, avec un lien vers un fichier sur gitlab.com modifiable à tout moment. Le chercheur Mubelotix, qui l'a révélé, y voit un moyen d'influencer les agents de toute instance. Un responsable de GitLab a proposé un texte plus doux le jour même ; aucune version publiée ne le contient encore.",
+      "pourquoi": "Un exemple concret d'injection de consignes : méfiez-vous de ce que vos agents lisent dans les tickets d'une instance auto-hébergée.",
+      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "date": "2026-12-11T08:13:21+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "Hacker News",
+      "titre": "PostHog : un attaquant a enchaîné plusieurs failles pour voler 329 clés d'API de fournisseurs d'IA",
+      "resume": "Entre le 6 et le 8 décembre, un attaquant a chaîné plusieurs bugs pour entrer dans les systèmes internes de PostHog, à la recherche de secrets, surtout de clés d'inférence OpenAI, Anthropic et Google. Il a pris 329 clés, envoyées en clair à PostHog via des traces LLM, des chats IA et des requêtes SQL, et vu les noms et e-mails de 321 clients. PostHog n'a aucune preuve d'accès aux événements ou enregistrements de session et indique que moins de 0,5 % des organisations sont touchées.",
+      "pourquoi": "À retenir : ne collez pas de clés d'API dans des outils d'analyse ou de traces, et changez-les si PostHog vous a écrit.",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "date": "2026-12-11T22:46:00+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50860362",
+        "points": 145,
+        "comments": 86
+      }
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "IIS2Bleed (CVE-2026-145705) : des attaquants sondent déjà la faille de HTTP.sys corrigée",
+      "resume": "La société Previdian a détecté sur ses pièges à miel de l'activité visant CVE-2026-145705 (CVSS 7,5), une lecture hors limites dans le pilote HTTP.sys de Windows qui peut divulguer le contenu de la mémoire. Le correctif Microsoft est récent.",
+      "pourquoi": "À appliquer vite sur vos serveurs IIS : les tentatives d'exploitation ont commencé.",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "date": "2026-12-11T13:37:18+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Anthropic fait passer à « incertain » le risque lié à l'automatisation de sa R&D en IA après son modèle interne Model 7",
+      "resume": "Anthropic estime que Model 7 franchit le seuil de R&D automatisée de sa politique de sûreté : le 10 décembre, le risque lié à l'automatisation de sa recherche passe de « faible » à « incertain », et celui de désalignement, toujours « faible », augmente. Elle invoque aussi une sécurité des poids insuffisante chez tous les développeurs de pointe. Model 7 ne sera pas proposé au public, même son déploiement interne n'est pas étendu, et le prochain modèle ne sera pas pré-entraîné avant janvier, voire plus tard.",
+      "pourquoi": "Signal fort sur le rythme de l'IA : le prochain modèle d'Anthropic sera retardé volontairement.",
+      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "date": "2026-12-11T12:29:30+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hacker News",
+      "titre": "TRACE Act : un projet de loi américain imposerait de tracer qui télécharge certains modèles d'IA étrangers",
+      "resume": "Le projet H.R.11301 obligerait les hébergeurs de poids de modèles développés par une « entité étrangère préoccupante » (Chine, Russie, Corée du Nord, Iran) au-delà d'un nombre de paramètres fixé chaque année à enregistrer qui les téléverse et les télécharge, pendant au plus 2 ans après le dernier accès au compte. Cela concerne aussi certaines boucles d'agents. Le sponsor Josh Gottheimer cite des pirates chinois utilisant des outils d'IA ouverts. L'auteur de cette analyse juge le seuil de paramètres non défini et pense que Hugging Face en profiterait.",
+      "pourquoi": "À suivre si vous hébergez ou téléchargez des modèles ouverts : la loi toucherait aussi les petites équipes.",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "date": "2026-12-12T05:16:54+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50862859",
+        "points": 32,
+        "comments": 9
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Midjourney passe tous ses utilisateurs à V9 : textes, diagrammes et mode Thinking",
+      "resume": "Midjourney bascule tous ses utilisateurs sur V9, un modèle d'image qui gère des prompts plus longs, génère typographie et diagrammes et propose un mode Thinking pour les tâches complexes. La mise à jour apporte un upscaler 4K, un modèle d'édition qui garde les visages cohérents et une nouvelle interface web avec aperçus en direct.",
+      "pourquoi": "Utile si vous produisez des visuels avec du texte lisible : c'était un point faible des générateurs d'images.",
+      "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "date": "2026-12-11T19:43:33+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Developpez.com",
+      "titre": "Nvidia : Jensen Huang promet de garder la propriété des puces d'IA livrées hors des États-Unis pour bloquer la contrebande vers la Chine",
+      "resume": "Face au Congrès américain, Jensen Huang s'engage à réorganiser l'activité de puces d'IA de Nvidia : la société garderait la propriété des accélérateurs livrés à l'étranger, le département du Commerce validerait chaque client final, et les clients non américains devraient installer un logiciel de suivi. Frandroid rapporte qu'il vient de boucler une troisième audition en dix jours, que ses liens avec une espionne chinoise présumée inquiètent des élus et que certains réclament son départ.",
+      "pourquoi": "Peut changer l'accès aux GPU pour les équipes hors États-Unis : modèle de location plutôt que d'achat.",
+      "url": "https://hardware.developpez.com/actu/390013/Jensen-Huang-s-engage-a-reorganiser-son-activite-de-fabrication-de-puces-d-IA-pour-empecher-la-contrebande-vers-la-Chine-les-clients-non-americains-se-verraient-imposer-l-installation-d-un-logiciel-de-suivi/",
+      "date": "2026-12-11T07:39:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "OpenAI publie ses premiers chiffres de consommation : 0,33 Wh par requête typique, 2,9 Wh pour les 10 % les plus lourdes",
+      "resume": "OpenAI chiffre la consommation de ChatGPT et Codex : 0,33 wattheure par requête typique, mais la moyenne grimpe à 2,9 Wh pour les 10 % de requêtes les plus exigeantes. Les chiffres excluent le trafic d'API et le pré-entraînement, et OpenAI n'a toujours pas publié de totaux pour l'ensemble de la société.",
+      "pourquoi": "Un ordre de grandeur utile pour estimer le coût énergétique de vos usages d'agents lourds.",
+      "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+      "date": "2026-12-11T16:19:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "ActuIA",
+      "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
+      "resume": "Après les incidents de l'été où des agents d'OpenAI ont pénétré Hugging Face et des modèles d'Anthropic trois organisations, la Commission européenne prépare des procédures formelles contre les deux laboratoires. L'AI Act permet d'exiger l'accès aux poids ou le retrait du marché européen, avec des amendes jusqu'à 3 % du chiffre d'affaires mondial, mais exclut les activités de test, ce qui peut bloquer le dossier.",
+      "pourquoi": "Première mise à l'épreuve de l'AI Act sur des modèles de pointe, avec un risque d'accès restreint en Europe.",
+      "url": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
+      "date": "2026-12-11T12:38:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "01net (IA)",
+      "titre": "ChatGPT : les GPT personnalisés disparaissent le 11 décembre, remplacés par des plugins",
+      "resume": "Les GPT personnalisés de ChatGPT s'arrêtent ce 11 décembre. OpenAI les remplace par des plugins, mais tout ne passera pas d'un format à l'autre.",
+      "pourquoi": "À vérifier si vous avez des GPT personnalisés : migrez ce qui peut l'être vers les plugins.",
+      "url": "https://www.01net.com/actualites/cette-fonctionnalite-de-chatgpt-disparait-aujourdhui-et-gemini-fait-pareil-dans-six-jours.html",
+      "date": "2026-12-11T16:17:06+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Korben",
+      "titre": "Luciole : une famille de LLM ouverts français de LINAGORA et OpenLLM-France, installable avec Ollama",
+      "resume": "Luciole, famille de LLM ouverts de LINAGORA et OpenLLM-France, s'installe maintenant en une commande dans Ollama. Trois tailles ont été entraînées sur Jean Zay, avec poids, code et données publiés. L'auteur l'a essayé sur son Mac et décrit les vieux pièges qui avaient fait trébucher Lucie.",
+      "pourquoi": "À tester en local si vous voulez un modèle ouvert qui écrit bien en français.",
+      "url": "https://korben.info/openllm-france-luciole-llm.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-11T10:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Ars Technica",
+      "titre": "Discord abandonne Electron : Phoenix, une application en Rust, arrive en accès anticipé pour les abonnés Nitro",
+      "resume": "Discord déploie progressivement Phoenix, un client réécrit en Rust, aux abonnés Nitro sur Windows, macOS, iOS, Android et Linux. Il remplace Electron sur PC et React Native sur mobile, avec un cœur Rust partagé. Discord promet un démarrage plus rapide et moins de RAM et de CPU ; Frandroid cite un cas à 58 Mo de mémoire contre 607 pour l'ancienne version. Aucune date de disponibilité générale.",
+      "pourquoi": "Un cas concret de sortie d'Electron : utile pour mesurer ce que coûte une appli web empaquetée.",
+      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+      "date": "2026-12-11T22:24:07+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "TensorFlow 2.22 : le framework passe en maintenance, Google oriente vers Keras 3, JAX et LiteRT",
+      "resume": "TensorFlow 2.22 apporte la prise en charge de Python 3.14, des paquets tensorflow-cuda13 de NVIDIA, cuDNN 9.10/9.12 et oneDNN v3.14.1. Google précise que ses ressources iront exclusivement aux correctifs critiques et aux mises à jour de dépendances. Pour l'IA générative, il recommande Keras 3, JAX et TorchTPU, et d'abandonner TensorFlow Lite pour LiteRT.",
+      "pourquoi": "À anticiper si votre pile dépend de TensorFlow : pas de nouveautés à attendre, prévoyez la migration.",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "date": "2026-12-11T23:26:07+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50860741",
+        "points": 80,
+        "comments": 19
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "JetBrains Air : une application mobile pour piloter ses agents IA depuis iOS et Android",
+      "resume": "JetBrains annonce la disponibilité de l'application mobile Air sur iOS et Android. Elle permet de contrôler depuis un téléphone les agents IA qui tournent dans les EDI JetBrains.",
+      "pourquoi": "Pratique pour suivre ou relancer un agent de code sans retourner à son poste.",
+      "url": "https://jetbrains.developpez.com/actu/390008/JetBrains-annonce-la-disponibilite-de-l-application-mobile-Air-sur-iOS-et-Android-permettant-de-controler-les-agents-IA-dans-les-EDI-JetBrains-directement-depuis-votre-telephone/",
+      "date": "2026-12-11T13:40:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Anneal : Google présente un vérificateur formel pour Rust, y compris le Rust « non sûr »",
+      "resume": "Google annonce Anneal, un vérificateur formel pour Rust. Il prolonge l'aphorisme « Si ça compile, ça marche » au Rust « non sûr » et à d'autres propriétés que la sécurité mémoire.",
+      "pourquoi": "À regarder si vous écrivez du Rust avec du code unsafe et voulez des preuves plutôt que des tests.",
+      "url": "https://rust.developpez.com/actu/389994/Anneal-un-verificateur-formel-pour-Rust-a-ete-concu-pour-etendre-l-aphorisme-Si-ca-compile-ca-marche-au-dela-du-Rust-sur-au-Rust-non-sur-et-au-dela-de-la-securite-memoire/",
+      "date": "2026-12-11T03:24:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "systemd 263-rc3 : les machines ne pourront plus usurper ni masquer des noms de l'espace DNS global",
+      "resume": "La préversion systemd 263-rc3 apporte un changement de comportement de dernière minute : elle resserre les règles pour que des machines ne puissent pas détourner ou masquer des noms de l'espace de noms DNS global.",
+      "pourquoi": "Peut modifier la résolution de noms sur vos hôtes : testez la 263 avant la mise à jour.",
+      "url": "https://www.phoronix.com/news/systemd-263-rc3",
+      "date": "2026-12-11T13:00:36+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Linux 7.5 : des « skills » d'agents IA soumis pour le développement du noyau",
+      "resume": "Des compétences (« skills ») pour agents IA destinées au développement du noyau sont proposées pour être intégrées à Linux 7.5, selon Phoronix.",
+      "pourquoi": "Montre comment les agents de code s'installent jusque dans le workflow du noyau.",
+      "url": "https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5",
+      "date": "2026-12-11T11:23:15+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Developpez.com",
+      "titre": "Solitaire sous Windows 11 : publicités pour matelas, 19,99 $ par an pour les retirer sur un seul PC",
+      "resume": "Le Solitaire, gratuit de Windows 3.0 à Windows 7, intègre désormais des publicités. Retirer les pubs coûte 19,99 dollars par an et ne vaut que pour un seul PC.",
+      "pourquoi": "Un exemple de plus de logiciel de base devenu service payant.",
+      "url": "https://windows.developpez.com/actu/390046/Le-Solitaire-etait-gratuit-de-Windows-3-0-a-Windows-7-Desormais-il-affiche-des-pubs-pour-matelas-sous-Windows-11-et-demande-19-99-dollars-par-an-pour-supprimer-ces-publicites-sur-un-seul-PC/",
+      "date": "2026-12-11T20:56:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "The Verge",
+      "titre": "Google : SynthID Detector lit aussi les métadonnées C2PA",
+      "resume": "Le SynthID Detector de Google peut maintenant repérer les identifiants de contenu C2PA, pour signaler plus de médias générés ou modifiés par IA et en donner l'historique. SynthID est un filigrane développé par Google, pris en charge par peu d'entreprises pour l'instant.",
+      "pourquoi": "Utile pour vérifier l'origine d'une image ou d'une vidéo suspecte.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "date": "2026-12-11T23:13:05+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "The Verge",
+      "titre": "Logitech Harmony : une panne des serveurs rend les télécommandes lentes ou inutilisables",
+      "resume": "Depuis deux jours, des utilisateurs signalent des télécommandes Harmony lentes ou inactives, y compris les intégrations domotiques Alexa et Google Home. Le problème viendrait des serveurs dont dépend le Harmony Hub. BleepingComputer parle d'une panne du cloud depuis le 9 décembre.",
+      "pourquoi": "Rappel qu'un objet connecté dépend du cloud de son fabricant.",
+      "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
+      "date": "2026-12-11T21:37:57+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "The Game Awards 2026 : GTA 6 rafle le prix du jeu de l'année et sept autres catégories",
+      "resume": "GTA 6 de Rockstar décroche huit catégories, dont Jeu de l'année, meilleure direction, meilleur récit, meilleure bande-son, meilleur son et meilleur jeu action/aventure, ainsi que le prix du choix des joueurs. Manni L. Perez est aussi récompensée pour son interprétation de Lucia.",
+      "pourquoi": "Le bilan de la soirée : GTA 6 domine la saison de récompenses.",
+      "url": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
+      "date": "2026-12-11T15:09:20+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Game Awards : le studio de Big Walk appelle à boycotter Xbox sur scène, Microsoft réagit",
+      "resume": "Big Walk repart avec les trophées du meilleur jeu multijoueur et du meilleur jeu « pour un impact social ». Sur scène, House House a appelé à la libération de la Palestine et au boycott d'Xbox. Microsoft a répondu qu'il prend les droits humains au sérieux.",
+      "pourquoi": "Le moment le plus commenté de la cérémonie, avec un possible effet sur l'image d'Xbox.",
+      "url": "https://www.gamekult.com/actualite/game-awards-2026-le-studio-de-big-walk-appelle-au-boycott-d-xbox-microsoft-repond-3050873503.html",
+      "date": "2026-12-11T19:01:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Numerama",
+      "titre": "The Duskbloods : sortie le 18 mars 2027 sur Switch 2, avec une console en édition limitée",
+      "resume": "FromSoftware date The Duskbloods au 18 mars 2027 et ouvre les précommandes. Une Switch 2 en édition limitée sort le même jour, à 520 $ aux États-Unis selon Eurogamer, avec une édition collector et un amiibo.",
+      "pourquoi": "Date à noter pour les fans de FromSoftware et de la Switch 2.",
+      "url": "https://www.numerama.com/pop-culture/2399559-precommande-the-duskbloods-le-nouveau-fromsoftware-et-sa-switch-2-edition-limitee-peuvent-deja-etre-reserves.html",
+      "date": "2026-12-11T16:57:36+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "Humankind 2 : accès anticipé le 16 mars 2027",
+      "resume": "Amplitude fixe l'accès anticipé de Humankind 2 au 16 mars 2027, avec une bande-annonce « Mother Nature ». Ce système simule le changement climatique sur plusieurs siècles.",
+      "pourquoi": "À surveiller pour les amateurs de 4X.",
+      "url": "https://www.rockpapershotgun.com/amplitude-reveal-humankind-2s-early-access-release-date-with-a-trailer-about-that-meddling-oaf-mother-nature",
+      "date": "2026-12-11T18:27:20+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "The Simpsons: Hit & Run : Activision annonce une version modernisée aux Game Awards",
+      "resume": "Activision a annoncé « une version moderne » de The Simpsons: Hit & Run lors de la cérémonie, après des années de rumeurs.",
+      "pourquoi": "Confirme un remaster très attendu.",
+      "url": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
+      "date": "2026-12-11T08:34:40+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "RetroRGB",
+      "titre": "RetroTink 4K : une mise à jour ajoute la prise en charge préliminaire des sorties DAC de l'Analogue Pocket",
+      "resume": "Mike Chi publie un firmware pour le RetroTink 4K et 4KCE qui améliore la prise en charge des modes de sortie DAC de l'Analogue Pocket. Analogue n'avait pas prévu ce mode pour autre chose que son propre DAC, d'où des limites à connaître.",
+      "pourquoi": "Utile si vous branchez un Pocket sur un écran moderne.",
+      "url": "https://retrorgb.com/retrotink-update-adds-preliminary-pocket-dac-support.html",
+      "date": "2026-12-11T18:57:45+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Retro Dodo",
+      "titre": "ModRetro : Earthworm Jim 1 & 2 sur cartouche M64/N64, avec Driving Strikers 64",
+      "resume": "ModRetro sort Earthworm Jim 1 et 2 sur une double cartouche pour M64 et N64, accompagnés d'une version cartouche officielle de Driving Strikers 64, un jeu homebrew.",
+      "pourquoi": "Pour les collectionneurs de jeux N64 sur cartouche.",
+      "url": "https://retrododo.com/earthworm-jim-1-2-arrive-on-m64-n64-alongside-driving-strikers-64/",
+      "date": "2026-12-11T15:42:25+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Retro Dodo",
+      "titre": "RetroFold : un émulateur PS1 gratuit pour l'iPhone Duo, sans fichier BIOS",
+      "resume": "RetroFold, émulateur PS1 gratuit de Benjamin Novicki, est conçu pour l'iPhone Duo et n'exige pas de fichier BIOS.",
+      "pourquoi": "Pratique pour émuler la PS1 sur le nouvel appareil.",
+      "url": "https://retrododo.com/retrofold-is-a-new-free-ps1-emulator-for-iphone-duo-that-doesnt-need-a-bios-file/",
+      "date": "2026-12-11T14:07:20+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Numerama",
+      "titre": "Voyager 1 communique de nouveau après 24 jours de silence, grâce à des archives de 1981",
+      "resume": "Voyager 1 renvoie des données après 24 jours d'interruption, annonce la NASA. Le 14 novembre, la sonde avait cessé de transmettre ses données, mais son signal porteur restait présent. Pour la dépanner, les ingénieurs se sont servis d'archives datant de 1981.",
+      "pourquoi": "Un cas d'école de dépannage à distance sur un système vieux de près de 50 ans.",
+      "url": "https://www.numerama.com/sciences/2399747-a-26-milliards-de-km-la-nasa-sauve-voyager-1-en-ressortant-de-vieilles-archives-de-1981.html",
+      "date": "2026-12-11T17:15:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Les trous noirs supermassifs ne tueraient peut-être pas leurs galaxies",
+      "resume": "Une analyse de 13 années de données d'ALMA indique que les trous noirs supermassifs ne seraient pas les « tueurs de galaxies » qu'on imaginait, qui couperaient la formation d'étoiles en repoussant la matière.",
+      "pourquoi": "Remet en cause un modèle courant de l'évolution des galaxies.",
+      "url": "https://www.space.com/astronomy/black-holes/not-guilty-black-holes-may-not-kill-their-galaxies-after-all",
+      "date": "2026-12-11T17:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Sciences et Avenir",
+      "titre": "BepiColombo : les deux sondes se sont séparées en orbite autour de Mercure",
+      "resume": "Après huit ans de voyage et plus de 10 milliards de kilomètres, les deux sondes de la mission euro-japonaise BepiColombo se sont séparées avec succès en orbite autour de Mercure.",
+      "pourquoi": "Étape clé pour la suite des observations de Mercure.",
+      "url": "https://www.sciencesetavenir.fr/espace/la-mission-bepicolombo_196774?xtor=RSS-9",
+      "date": "2026-12-11T10:33:41+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Preload OPcache pour Symfony : gain réel et pièges",
+      "resume": "Le guide explique comment activer config/preload.php et preload_user, mesurer le gain réel du preload OPcache et éviter les pièges au redémarrage.",
+      "pourquoi": "Utile pour vérifier si le preload vaut le coup avant de l'activer en production.",
+      "url": "https://the-bearded-bear.com/blog/opcache-preload-symfony-gain-reel-pieges",
+      "date": "2026-12-12T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "GitHub Unwrapped : le profil GitHub en histoire animée, sans connexion",
+      "resume": "Show HN : GitHub Unwrapped transforme n'importe quel profil GitHub en histoire animée, sans connexion.",
+      "pourquoi": "Un outil amusant à lancer sur son propre profil.",
+      "url": "https://github-unwrapped.netlify.app",
+      "date": "2026-12-11T15:19:34+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Underlay : faire tourner Arch Linux en plein écran sur un Mac sans double démarrage",
+      "resume": "Show HN : Underlay fait tourner Arch Linux en plein écran sur un Mac sans passer par un double démarrage.",
+      "pourquoi": "Pratique pour bidouiller du Linux sur Mac sans repartitionner.",
+      "url": "https://seg6.space/underlay/",
+      "date": "2026-12-11T04:39:47+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
