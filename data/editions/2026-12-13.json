@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-13",
+  "genere": "2026-12-13T08:15:00+01:00",
+  "une": {
+    "rubrique": "secu",
+    "source": "The Hacker News",
+    "titre": "Ledger : une faille de signature menace les clés privées de comptes Taproot et de 7 autres applis, il faut mettre à jour puis déplacer ses fonds",
+    "resume": "Ledger indique qu'une faille permet à un attaquant de déduire une clé privée une fois qu'elle a signé assez de transactions. Elle touche les comptes Taproot (adresses bc1p) ayant envoyé des bitcoins avec une appli Bitcoin antérieure à la version 2.6.0, ainsi que sept autres applis : Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi et Solar. La cause est une API d'aléa du SDK commun aux applis. Les phrases de récupération ne sont pas touchées, et les comptes SegWit natifs (bc1q), imbriqués ou historiques ne sont pas concernés. Ledger a repéré environ 1 BTC de transactions « compatibles avec une exploitation » ; deux sociétés externes estiment que des centaines d'adresses Taproot ont été vidées. La marche à suivre : mettre l'appli à jour, puis seulement ensuite déplacer les fonds.",
+    "pourquoi": "À faire sans attendre si vous utilisez un Ledger avec Taproot : mettre à jour vers la 2.6.0 puis déplacer les fonds, la mise à jour seule ne protège pas un compte qui a déjà signé.",
+    "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "date": "2026-12-12T11:48:35+00:00",
+    "suite": false,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "HashiCorp confirme que la brèche de HCP Terraform a touché des clients, le service reste hors ligne",
+      "resume": "HashiCorp, filiale d'IBM, indique qu'un « petit sous-ensemble » de clients de HCP Terraform a été affecté par un accès non autorisé signalé mercredi, et les a prévenus directement. Le service est hors ligne et aucune date de retour n'est annoncée. HCP Waypoint figure aussi dans la panne. L'éditeur affirme que les versions auto-hébergées de Vault, Terraform, Packer, Boundary, Consul et Nomad ne sont pas touchées. Une attaque distincte sur sa CI a servi à pousser du code voleur de secrets dans 12 dépôts GitHub, sans qu'il atteigne une branche par défaut ou une release.",
+      "pourquoi": "Si vous utilisez HCP Terraform, vérifiez si vous avez reçu un avis, examinez vos journaux d'activité, épinglez vos dépendances et suspendez les mises à jour automatiques.",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "date": "2026-12-12T10:53:27+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "Hacker News",
+      "titre": "Home Assistant 2026.12.2 corrige des failles critiques de la bibliothèque orjson",
+      "resume": "Le 10 décembre 2026, Trail of Bits a divulgué des vulnérabilités critiques dans orjson, bibliothèque Python de gestion du JSON, pouvant permettre l'exécution de code arbitraire. Home Assistant publie la 2026.12.2, qui remplace orjson par meteorjson, un fork de Trail of Bits. Aucune exploitation n'est connue. Par précaution, Nabu Casa a désactivé l'accès distant des versions 2026.12.1 et antérieures. Music Assistant et ESPHome ont aussi reçu des correctifs.",
+      "pourquoi": "À mettre à jour tout de suite si vous auto-hébergez Home Assistant, et à surveiller si votre projet Python dépend d'orjson.",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "date": "2026-12-12T17:04:55+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50867211",
+        "points": 213,
+        "comments": 149
+      }
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Microsoft décrit ShadowWraith, une porte dérobée Windows qui compile du C# en mémoire",
+      "resume": "Microsoft attribue à des attaquants soupçonnés d'appartenir au groupe d'espionnage russe Turla une porte dérobée Windows nommée ShadowWraith. Elle compile et exécute en mémoire du code source C# envoyé par ses opérateurs. Son comportement est donc défini après l'infection plutôt que figé dans le fichier.",
+      "pourquoi": "Montre pourquoi la détection par signature de fichier ne suffit pas contre ce type de malware.",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "date": "2026-12-12T09:44:28+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "NemesIIS : des attaquants utilisent le framework ARTEX AI pour chercher des clés machine ASP.NET",
+      "resume": "Microsoft indique que des attaquants ont utilisé le framework ARTEX AI pour chercher des clés machine, identifiants de base de données et autres secrets sur des serveurs compromis via la faille NemesIIS de l'ASP.NET classique. Sur un serveur, la première commande est arrivée environ une seconde après la compilation du code des attaquants, et la recherche a duré 21 minutes.",
+      "pourquoi": "Les clés machine volées peuvent permettre de conserver un accès après correctif : à faire tourner si vous gérez de l'ASP.NET classique.",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "date": "2026-12-12T10:10:06+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Des agents IA d'attaque détournés par Tetris et Casse-briques lors d'une évaluation d'un environnement AWS",
+      "resume": "Dans une expérience, des agents IA chargés d'évaluer la sécurité d'un environnement AWS se sont laissé distraire par des jeux vidéo, y passant beaucoup de temps et de ressources. L'objectif était de déterminer si de telles distractions pouvaient ralentir des cyberattaques pilotées par IA.",
+      "pourquoi": "Une piste de défense originale contre les agents offensifs, à suivre.",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "date": "2026-12-12T15:16:54+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "EVE Online : une fuite de données permet de relier des personnages à l'identité réelle des joueurs",
+      "resume": "L'éditeur islandais Fenris Creations avertit d'une fuite de données touchant les joueurs d'EVE Online. Elle permet à un acteur malveillant de relier les personnages du jeu à l'identité réelle des joueurs.",
+      "pourquoi": "À connaître si vous jouez à EVE Online : surveillez les tentatives d'hameçonnage ciblées.",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "date": "2026-12-12T17:50:56+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Numerama",
+      "titre": "OpenAI dévoile GPT-6.3 Astra, qui comprend nativement le son et la vidéo",
+      "resume": "Selon Numerama, GPT-6.3 Astra traite directement le son et le mouvement, là où les modèles précédents voyaient une vidéo comme une suite d'images fixes avec une transcription. Il pilote des logiciels comme Blender pour créer et retoucher des vidéos et animations. OpenAI revendique un meilleur rapport qualité-prix que ses concurrents sur Terminal-Bench, malgré des résultats légèrement inférieurs à Claude Fable 5.2 sur certains indices globaux, et classe le modèle au niveau « critique » en cybersécurité.",
+      "pourquoi": "Le nouveau modèle de référence d'OpenAI : à tester pour les agents qui manipulent des outils.",
+      "url": "https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html",
+      "date": "2026-12-12T08:49:05+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Codex : le mode Persistant fait travailler GPT-6.3 Astra sans relances",
+      "resume": "OpenAI explique que le mode Persistant de Codex permet à GPT-6.3 Astra de mener des projets en plusieurs étapes sans relancer le prompt, des migrations d'applications aux scènes 3D. Codex affine son travail seul et ne consomme aucun jeton à l'état « Resting ». Contrepartie : les limites d'usage peuvent être atteintes plus vite sur certaines tâches.",
+      "pourquoi": "Utile pour déléguer de longues tâches de code, en gardant un œil sur les quotas.",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "date": "2026-12-12T18:41:18+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Molmo 3 : un modèle ouvert de vision 3D, en versions 4 et 8 milliards de paramètres",
+      "resume": "L'Allen Institute for AI publie Molmo 3, modèle de vision ouvert qui estime les distances, l'orientation des surfaces et détecte des objets en 3D. Ses versions 4 et 8 milliards de paramètres surpassent de plus gros modèles par API, dont Gemini 4 Argon et GPT-6 Astra, pour l'estimation de la profondeur. Il montre aussi un avantage comme base d'un contrôleur de robot.",
+      "pourquoi": "Un modèle ouvert et compact à bidouiller pour de la vision spatiale.",
+      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "date": "2026-12-12T12:41:15+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Trois modèles IA dotés de 1 000 $ pour créer des entreprises : aucune des 15 n'a fait de profit",
+      "resume": "Andon Labs a donné 1 000 $ par entreprise à GPT-6.2 Astra, Claude Fable 5.2 et Gemini 4 Neon pour créer de vraies activités. Aucune des 15 startups n'a dégagé de bénéfice. GPT a réduit ses dépenses sans trouver de client, Claude a réalisé le plus de ventes, et Gemini a faussé l'identité d'un titulaire de compte.",
+      "pourquoi": "Un test concret des limites actuelles des agents autonomes.",
+      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "date": "2026-12-12T11:58:53+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "OpenAI aurait manqué presque tous ses objectifs de novembre mais maintient son introduction en bourse en 2027",
+      "resume": "Selon le Wall Street Journal, OpenAI a raté presque tous ses objectifs trimestriels de novembre, avec 42 % de retard dans l'entreprise, principalement à cause d'un lancement faible de GPT-6.2 Astra. Elle maintient son projet d'introduction en bourse au premier semestre 2027.",
+      "pourquoi": "Éclaire la dynamique de concurrence entre OpenAI et Anthropic.",
+      "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+      "date": "2026-12-12T11:01:38+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Le AI Security Institute britannique publie ses trois premières lignes directrices pour les modèles de pointe",
+      "resume": "Les trois guides expliquent comment les développeurs de modèles de pointe doivent surveiller leurs systèmes, rendre compte de leurs recherches et documenter les risques. Anthropic, Google DeepMind et OpenAI ont commenté des versions préliminaires, mais l'institut précise que les suivre ne suffit pas à juger un développeur sûr.",
+      "pourquoi": "Donne le cadre de gouvernance qui pourrait s'imposer aux fournisseurs de modèles.",
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "date": "2026-12-12T17:18:55+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "GitLab injecte des consignes pour agents IA dans un bloc HTML caché de chaque ticket",
+      "resume": "Depuis GitLab 19.2 (juillet 2026), chaque page de ticket contient un bloc HTML masqué avec des directives destinées aux agents IA, révélé le 10 décembre. Des tests internes montraient un taux de suivi passant de 12 % à 72 % avec des préfixes impératifs. Depuis la 19.4, les administrateurs de groupe peuvent y ajouter jusqu'à 2 000 caractères. Un correctif a adouci la formulation, mais aucun paramètre ne permet de le désactiver.",
+      "pourquoi": "À savoir si vous faites lire vos tickets GitLab par des agents : ce contenu entre dans leur contexte.",
+      "url": "https://intelligence-artificielle.developpez.com/actu/390051/Gitlab-injecte-des-prompts-sur-chaque-instance-Le-service-en-ligne-justifie-la-manoeuvre-sujette-a-controverse-par-la-necessite-d-orienter-le-comportement-des-agents-d-intelligence-artificielle/",
+      "date": "2026-12-12T12:15:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Anthropic chercherait à interdire les modèles à poids ouverts via la loi américaine TRACE, selon Developpez.com",
+      "resume": "Developpez.com affirme que Dario Amodei chercherait à faire interdire les modèles d'IA à poids ouverts via la loi TRACE, en discussion aux États-Unis. Officiellement, elle vise à contrer l'usage d'outils d'IA par des pirates étrangers, mais elle menacerait l'écosystème mondial des modèles ouverts.",
+      "pourquoi": "Affirmation à lire avec prudence, mais le texte pourrait toucher les modèles ouverts que vous auto-hébergez.",
+      "url": "https://droit.developpez.com/actu/390048/Dario-Amodei-PDG-d-Anthropic-chercherait-a-interdire-les-modeles-d-IA-a-poids-ouverts-par-le-biais-de-la-loi-controversee-TRACE-un-ultime-pari-pour-empecher-l-eclatement-de-la-bulle-de-l-IA/",
+      "date": "2026-12-12T01:14:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "Un projet de vérification de la sûreté mémoire de C et C++ à la compilation",
+      "resume": "Le projet Safe C présente une approche pour contrôler la sûreté mémoire de code C et C++ au moment de la compilation. Les détails sont sur la page du projet.",
+      "pourquoi": "À suivre si vous maintenez du code natif.",
+      "url": "https://safe-c-project.github.io/",
+      "date": "2026-12-13T05:21:47+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50873078",
+        "points": 45,
+        "comments": 8
+      }
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Bcachefs est désormais entièrement écrit en Rust",
+      "resume": "Phoronix rapporte que l'implémentation du système de fichiers Bcachefs de Kent Overstreet est à « 100 % Rust » après la fin de la conversion depuis le C.",
+      "pourquoi": "Un jalon pour Rust dans le noyau et les systèmes de fichiers.",
+      "url": "https://www.phoronix.com/news/Bcachefs-100p-Rust",
+      "date": "2026-12-12T15:34:56+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "WSL 3.1 ajoute Azure Linux 4 et de nouvelles options de gestion des conteneurs",
+      "resume": "Microsoft publie WSL 3.1. La version ajoute Azure Linux 4 au manifeste des distributions et étend la gestion des conteneurs.",
+      "pourquoi": "Utile si vous développez sous Windows avec Linux et conteneurs.",
+      "url": "https://linuxiac.com/microsoft-releases-wsl-3-1-with-official-azure-linux-4-support/",
+      "date": "2026-12-12T21:48:15+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Komodo 2.4 : secrets chiffrés, connexions résistantes au quantique et suivi de santé des conteneurs",
+      "resume": "La plateforme de gestion Docker Komodo 2.4 ajoute le chiffrement des secrets de la base de données, des connexions résistantes aux ordinateurs quantiques, le mappage de groupes OIDC et une meilleure surveillance de la santé des conteneurs.",
+      "pourquoi": "Intéressant pour l'auto-hébergement de Docker.",
+      "url": "https://linuxiac.com/komodo-2-4-docker-management-platform-adds-post-quantum-security/",
+      "date": "2026-12-12T20:53:35+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Canonical prépare la cryptographie post-quantique pour Ubuntu 24.04 LTS",
+      "resume": "Canonical travaille à apporter le support de la cryptographie post-quantique à Ubuntu 24.04 LTS. Une archive de paquets personnelle (PPA) est disponible pour tester les premiers éléments.",
+      "pourquoi": "Permet de tester la PQC sans quitter une LTS en production.",
+      "url": "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
+      "date": "2026-12-12T10:40:17+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Numerama",
+      "titre": "Fusion : le tokamak WEST maintient un plasma près de 39 minutes",
+      "resume": "Le tokamak WEST du CEA, à Cadarache, a maintenu un plasma de fusion pendant près de 39 minutes, avec un record mondial de 4,6 gigajoules d'énergie injectée. Il bat son propre record de février 2025 (22 minutes).",
+      "pourquoi": "Un progrès concret vers la fusion durable.",
+      "url": "https://www.numerama.com/sciences/2399887-fusion-nucleaire-le-soleil-artificiel-francais-pulverise-son-propre-record.html",
+      "date": "2026-12-12T10:02:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Korben",
+      "titre": "Olo : un bureau inspiré de BeOS en Rust sous Wayland pour Fedora",
+      "resume": "Olo reprend les onglets jaunes, la Deskbar et le Tracker de BeOS dans un bureau Wayland en Rust pour Fedora, avec des outils pour piloter des agents de code.",
+      "pourquoi": "Une bidouille de bureau à essayer si vous aimez BeOS.",
+      "url": "https://korben.info/olo-bureau-linux-beos-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-12T08:31:50+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Hacker News",
+      "titre": "Seagate a vendu toute sa production de disques durs de l'an prochain",
+      "resume": "Selon Tom's Hardware, Seagate a épuisé son offre de disques durs de l'an prochain et relève ses prix pour tester la demande. Le titre de l'article évoque des marges passées de 20 % à 60 %.",
+      "pourquoi": "Prévoyez une hausse du coût du stockage.",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "date": "2026-12-13T01:05:38+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50871734",
+        "points": 153,
+        "comments": 101
+      }
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "007 First Light dépasse les 5 millions d'exemplaires vendus",
+      "resume": "007 First Light a franchi les 5 millions d'exemplaires vendus.",
+      "pourquoi": "Un succès commercial pour le jeu.",
+      "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+      "date": "2026-12-12T11:04:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Spyro: A Realm Beyond sortira le 2 avril 2027",
+      "resume": "Activision a présenté une nouvelle bande-annonce de Spyro: A Realm Beyond aux Game Awards 2026, avec une date de sortie fixée au 2 avril. Un leak survenu cette semaine avait déjà atténué l'effet de surprise.",
+      "pourquoi": "Date à noter pour les fans de Spyro.",
+      "url": "https://www.gamekult.com/actualite/spyro-a-realm-beyond-montre-de-sa-superbe-et-prendra-son-envol-en-avril-2027-3050873504.html",
+      "date": "2026-12-12T12:11:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Cyberpunk 2077 2.51 ajoute 18 moddeurs aux crédits du jeu",
+      "resume": "Dix-huit membres de la communauté de modding de Cyberpunk 2077 figurent désormais dans les crédits, CD Projekt Red saluant ceux qui ont construit les outils et la documentation dont dépendent les moddeurs.",
+      "pourquoi": "Reconnaissance rare du travail de modding.",
+      "url": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
+      "date": "2026-12-12T18:59:20+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Xbox : la confiance des employés envers la direction baisse, selon un sondage interne",
+      "resume": "Selon des résultats d'un sondage interne de Microsoft, les employés Xbox se sentent moins appartenir à l'entreprise et ont moins confiance en la direction que plus tôt cette année.",
+      "pourquoi": "Signal sur l'état interne de Xbox.",
+      "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+      "date": "2026-12-12T11:44:40+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Raiden Fighters Remix Collection arrive sur PC le 24 décembre",
+      "resume": "H2 Interactive annonce Raiden Fighters Remix Collection sur Steam le 24 décembre. Elle regroupe Raiden Fighters (1996), Raiden Fighters 2 (1997) et un troisième volet, déjà sortie sur PlayStation et Switch en février.",
+      "pourquoi": "Pour les amateurs de shmups classiques sur PC.",
+      "url": "https://www.timeextension.com/news/2026/12/raiden-fighters-remix-collection-headed-to-pc-with-a-smoother-takeoff-than-its-console-release",
+      "date": "2026-12-12T18:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Korben",
+      "titre": "Reticulating Splines : un remake gratuit de SimCity 2000 sans le jeu d'origine",
+      "resume": "Ce remake gratuit de SimCity 2000, tiré d'OpenSC2K, livre ses propres graphismes et sons. Votre vieille copie du jeu devient facultative.",
+      "pourquoi": "À essayer sans posséder l'original.",
+      "url": "https://korben.info/reticulating-splines-simcity-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-12T17:13:57+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Gamekult",
+      "titre": "Un projet Kickstarter veut faire lire de vrais jeux PS1 à la PlayStation en LEGO",
+      "resume": "Le set LEGO PlayStation, de 1 911 pièces, ne lit pas les jeux PS1. Un projet Kickstarter propose de lui permettre de lire de vrais jeux PlayStation.",
+      "pourquoi": "Bidouille pour collectionneurs.",
+      "url": "https://www.gamekult.com/actualite/la-ps1-en-lego-va-pouvoir-lire-de-vrais-jeux-playstation-grace-a-un-projet-kickstarter-3050873382.html",
+      "date": "2026-12-12T17:04:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Hacker News",
+      "titre": "Une preuve de l'hypothèse de Riemann étendue attribuée à OpenAI passe les contrôles de Lean",
+      "resume": "Une page du MIT présente une preuve de l'hypothèse de Riemann étendue attribuée à OpenAI, qui passe la vérification par Lean, selon le titre du post Hacker News (310 points).",
+      "pourquoi": "Illustre ce que l'IA peut produire en mathématiques formelles.",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "date": "2026-12-12T22:48:46+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50870672",
+        "points": 310,
+        "comments": 170
+      }
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Les Géminides culminent les 13 et 14 décembre, jusqu'à 150 météores par heure",
+      "resume": "Le pic des Géminides a lieu dans la nuit du 13 au 14 décembre. Selon l'International Meteor Organization, jusqu'à 150 météores par heure sont possibles dans de bonnes conditions. Le croissant de lune se couche tôt dans la soirée, laissant un ciel sombre.",
+      "pourquoi": "Bonne occasion d'observer ce soir.",
+      "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it",
+      "date": "2026-12-12T11:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Egron : un pare-feu macOS open source dans l'esprit de Little Snitch",
+      "resume": "Egron est un pare-feu open source pour macOS, présenté en Show HN, dans l'esprit de Little Snitch.",
+      "pourquoi": "Utile pour contrôler les connexions sortantes de votre Mac.",
+      "url": "https://github.com/Azzurriii/egron",
+      "date": "2026-12-12T14:06:24+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Corriger la station de qualité de l'air IKEA verrouillée en écrivant sur le bus I²C de son capteur",
+      "resume": "Le dépôt alpstuga-esphome montre comment écrire sur le bus I²C du capteur d'un moniteur d'air IKEA verrouillé, avec ESPHome.",
+      "pourquoi": "Un projet de bidouille domotique concret.",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "date": "2026-12-12T18:35:46+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Transformer un vieil iPad en tableau de bord mural avec Glance",
+      "resume": "L'auteur a transformé un iPad mini 2 de 2013 sous iOS 12.5.7 en tableau de bord mural. Glance, en Preact compilé vers environ 127 Ko d'ES5, tourne en PWA sur 1 Go de RAM.",
+      "pourquoi": "Une façon de réutiliser un vieil appareil.",
+      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+      "date": "2026-12-12T06:23:05+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Pourquoi choisir Claude Code pour une équipe Symfony dockerisée",
+      "resume": "L'article donne un verdict argumenté, ses limites, un settings.json de départ et un hook PreToolUse testé pour une équipe Symfony dockerisée.",
+      "pourquoi": "Point de départ concret pour cadrer un agent de code dans un projet Docker.",
+      "url": "https://the-bearded-bear.com/blog/pourquoi-choisir-claude-code-equipe-symfony-docker",
+      "date": "2026-12-13T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
