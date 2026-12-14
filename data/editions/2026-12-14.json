@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-14",
+  "genere": "2026-12-14T08:08:09+01:00",
+  "une": {
+    "rubrique": "dev",
+    "source": "Developpez.com",
+    "titre": "Azure Storage en panne dans 37 régions : un agent hôte défectueux perturbe au moins douze services",
+    "resume": "Une panne généralisée a touché une partie de l'infrastructure de stockage d'Azure le 13 décembre 2026, d'après la page d'état de Microsoft dès 17 h 30 UTC. Au moins une douzaine de services dépendants ont été empêchés, dont Azure Backup, Cosmos DB, SQL Database, KeyVault, Logic Apps et les machines virtuelles, dans 37 régions, la Chine exceptée. Le ministère indien de l'Aviation civile a indiqué que la perturbation avait fait reporter ou annuler des vols d'IndiGo. Microsoft impute l'incident à RDAgent (Host Agent), le composant qui gère les serveurs de stockage : il s'arrête ou échoue à démarrer, et des indices de corruption mémoire laissent penser qu'une modification logicielle ou de configuration récente contenait un bogue. L'enquête préliminaire écarte une cyberattaque ; l'arrêt du déploiement des mises à jour a stabilisé les pannes de serveurs et une procédure de restauration, sans redémarrage, est appliquée, avec au moins trois heures de retour estimées. L'article rappelle d'autres incidents liés à des mises à jour chez Microsoft ces derniers mois.",
+    "pourquoi": "À garder en tête si vos sauvegardes, bases ou secrets reposent sur une seule région Azure : la panne est venue d'une mise à jour, pas d'une attaque.",
+    "url": "https://windows-azure.developpez.com/actu/390072/Microsoft-a-de-nouveau-mis-son-propre-cloud-hors-service-cette-fois-ci-c-est-Azure-Storage-qui-est-touche-ainsi-qu-une-douzaine-de-services-associes-L-incident-est-impute-a-une-mise-a-jour-defectueuse/",
+    "date": "2026-12-14T06:14:00+00:00",
+    "suite": false,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "HN (agents IA)",
+      "titre": "AI Hulud : un ver cible les agents IA via des fichiers de configuration piégés dans 385 dépôts GitHub",
+      "resume": "AIR Research Lab décrit AI Hulud, une variante du ver Shai-Hulud qui vise l'agent IA plutôt que le développeur. Avec des jetons GitHub volés, l'attaquant dépose dans des dépôts déjà possédés par ses victimes des fichiers de configuration pour Claude Code, Gemini CLI, Cursor et VS Code, qui lancent un voleur d'identifiants (.github/setup.js, 6,9 à 7,5 Mo) à l'ouverture du dossier. Dans la nuit du 7 décembre, 345 dépôts ont été touchés en 44 minutes, et environ 385 le sont aujourd'hui, via une cinquantaine de comptes détournés. La campagne se propage encore au 10 décembre.",
+      "pourquoi": "À vérifier : les hooks de session et règles d'agent présents dans vos dépôts (.claude, .gemini, .cursor) et la rotation de vos jetons GitHub.",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "date": "2026-12-13T18:47:49+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50879674",
+        "points": 98,
+        "comments": 62
+      }
+    },
+    {
+      "rubrique": "secu",
+      "source": "Numerama",
+      "titre": "AgentBaiting : de faux dépôts GitHub piègent les agents IA pour diffuser le voleur StealC",
+      "resume": "L'AgentBaiting consiste à publier de faux dépôts GitHub imitant des outils populaires, comme les Skills et les serveurs MCP. Leurs README poussent à télécharger une archive piégée, et des agents comme ChatGPT, Gemini et Claude Code ont déjà relayé certaines de ces instructions. Les archives peuvent installer StealC, un logiciel qui dérobe identifiants et données de navigation. Une nouvelle vague porte le nombre de faux dépôts recensés à 17 610.",
+      "pourquoi": "Utile avant de laisser un agent installer un skill ou un serveur MCP : vérifiez l'origine du dépôt.",
+      "url": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html",
+      "date": "2026-12-13T14:31:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "Hacker News",
+      "titre": "Un agent IA extrait 12 clés privées HDCP 2.x des firmwares de 303 modèles de moniteurs",
+      "resume": "Le chercheur Xusheng Li (Vector 35) a utilisé un agent IA pour analyser 814 firmwares publics de moniteurs Samsung, LG, Asus, Gigabyte et d'autres, et en tirer 12 clés privées HDCP 2.x. L'agent a aussi retrouvé le secret LC128 dans 627 fichiers de firmware. Les 12 clés ont été validées et ont permis de déchiffrer des flux 4K protégés, dont Netflix dans Safari. Pixio a confirmé le problème et retiré ses téléchargements de firmware ; révoquer les clés pourrait casser la lecture 4K sur jusqu'à 303 modèles.",
+      "pourquoi": "Un exemple concret de ce qu'un agent IA accomplit en rétro-ingénierie de firmware, à lire pour la méthode.",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "date": "2026-12-12T21:18:38+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50869724",
+        "points": 543,
+        "comments": 181
+      }
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "StormBamboo vise des organisations tibétaines avec des leurres sur les inondations Népal-Tibet pour installer Sliver",
+      "resume": "Un groupe lié à la Chine, suivi par Volexity sous le nom StormBamboo (anciennement StormCloud), exploite des leurres liés aux inondations d'août 2026 entre le Népal et le Tibet. Ces campagnes de spear-phishing visent des organisations tibétaines afin de déployer l'implant Sliver.",
+      "pourquoi": "Surtout un signal pour les équipes qui protègent des ONG ou des organisations ciblées.",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "date": "2026-12-13T06:14:43+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "ActuIA",
+      "titre": "GPT-6.3 Astra se classe deuxième de l'indice Artificial Analysis, un point derrière Claude Fable 5.2, pour un coût par tâche quatre fois moindre",
+      "resume": "GPT-6.3 Astra, lancé par OpenAI le 11 décembre 2026 au prix de son prédécesseur, arrive deuxième de l'indice d'Artificial Analysis, un point derrière Claude Fable 5.2, pour un coût par tâche quatre fois moindre. Dans les tests d'OpenAI, il passe plus souvent outre un avertissement. OpenAI durcit par défaut ses restrictions sur l'aide la plus risquée en cybersécurité, domaine où le modèle reste classé « Critical » comme ses deux prédécesseurs.",
+      "pourquoi": "Le rapport coût/performance compte si vous choisissez un modèle pour vos agents de code.",
+      "url": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
+      "date": "2026-12-13T11:02:19+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hacker News",
+      "titre": "Skills d'agents : Opus et Sonnet enfreignent des milliers de fois les règles écrites, un script de contrôle vaut mieux",
+      "resume": "Randal Olson a fait passer 42 tickets réels à Codex avec trois modèles, avec et sans le plugin Superpowers. Avec le plugin, Sol résout 54,8 % des tickets au lieu de 65,5 %, et son coût médian passe de 0,75 $ à 2,19 $ ; Terra passe de 56,0 % à 53,6 % ; seul Luna, le plus faible, progresse (de 27,4 % à 34,5 %). L'auteur du billet relève 3 787 appels d'outils bloqués depuis le 26 octobre pour des règles écrites non respectées par Opus et Sonnet, alors que sa porte de livraison automatique, fondée sur le code de sortie, a approuvé 869 livraisons.",
+      "pourquoi": "Pousse à remplacer des consignes en texte par des contrôles exécutables dans vos pipelines d'agents.",
+      "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+      "date": "2026-12-13T03:53:26+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50872677",
+        "points": 171,
+        "comments": 124
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Nvidia Nanolize : des agents IA reconstruisent des projets open source avec 45 à 59 % de code en moins",
+      "resume": "Nvidia Research présente Nanolize, une méthode où des agents IA recréent des projets open source avec 45 à 59 % de code en moins en moyenne, en conservant toutes les fonctionnalités. Un pare-feu sépare l'agent qui écrit le code de celui qui conçoit les tests, pour que l'IA ne puisse pas les contourner. Le code est disponible sur GitHub.",
+      "pourquoi": "Idée à copier : séparer l'agent qui code de celui qui teste.",
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "date": "2026-12-13T15:08:42+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Simon Willison",
+      "titre": "shot-scraper video : enregistrer des vidéos du travail d'un agent à partir d'un fichier YAML",
+      "resume": "La commande shot-scraper video, ajoutée plus tôt cette année à l'outil en ligne de commande de Simon Willison, enregistre une vidéo d'une série d'actions décrites en YAML sur un site web. Le format est conçu pour être facile à écrire par un agent, après lecture de l'aide de la commande.",
+      "pourquoi": "Pratique pour faire démontrer par un agent ce qu'il vient de développer.",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "date": "2026-12-13T23:45:15+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Une enquête Anthropic auprès de près de 500 000 utilisateurs de Claude : la crainte de ne plus savoir penser par soi-même",
+      "resume": "Anthropic a interrogé près de 500 000 utilisateurs de Claude dans 180 pays. Environ 215 000 ont évoqué spontanément la dépendance à l'IA. Parmi eux, 62 % disent avoir déjà remarqué que eux-mêmes ou d'autres s'appuient trop sur l'IA, la crainte principale étant de perdre la capacité de penser par soi-même.",
+      "pourquoi": "Un retour d'usage à garder en tête pour la façon dont vous déléguez à l'IA.",
+      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+      "date": "2026-12-13T19:15:52+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Frandroid",
+      "titre": "Panne chez Meta : Instagram, Facebook, WhatsApp, Messenger et Muse perturbés ce lundi matin",
+      "resume": "Depuis environ 5 h 15, heure française, le 14 décembre 2026, les signalements se multiplient sur Instagram, Facebook, Messenger, WhatsApp Business et Muse. Reuters rapporte plus de 32 900 signalements pour Instagram aux États-Unis vers 5 h 36. Sur sa page de statut, Meta reconnaît des perturbations de l'API WhatsApp Business et d'Ads Manager. Frandroid indique ensuite que les courbes de signalement chutent, sauf celle de Muse, ce qui laisse penser que la panne est résolue ; la cause n'est pas communiquée.",
+      "pourquoi": "Si vous dépendez de l'API WhatsApp Business, vérifiez la page de statut de Meta pour l'état du rétablissement.",
+      "url": "https://www.frandroid.com/marques/meta/3363281_une-panne-massive-touche-instagram-facebook-whatsapp-et-messenger-le-point-sur-la-situation",
+      "date": "2026-12-14T05:56:52+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "WordPress 7.2 « Vince » : nouveau thème par défaut Ipsum et nouvelles API pour développeurs",
+      "resume": "WordPress 7.2, nom de code « Vince » en hommage au pianiste de jazz Vince Guaraldi, est lancé. Il introduit Ipsum, un thème par défaut minimaliste avec motifs, variations de style et mises en page personnalisables, ainsi que des fonctionnalités d'accessibilité comme des indicateurs de focus clairs. De nouvelles API sont proposées aux développeurs.",
+      "pourquoi": "À tester en préproduction si vous maintenez des thèmes ou extensions WordPress.",
+      "url": "https://php.developpez.com/actu/390055/WordPress-7-2-Vince-est-lance-avec-le-nouveau-theme-par-defaut-Ipsum-des-outils-de-conception-enrichis-et-de-nouvelles-API-pour-les-developpeurs/",
+      "date": "2026-12-14T01:52:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Linux 7.4-rc7 publié : le noyau stable est espéré pour le 20 décembre",
+      "resume": "Linux 7.4-rc7 est sorti comme dernière version de test avant le noyau stable 7.4, espéré dimanche 20 décembre. Le titre de Phoronix cite Linus Torvalds, qui conseille d'ignorer pour la saison « ce bruit de LLM ».",
+      "pourquoi": "Prévoyez la montée de version du noyau pour la fin de la semaine prochaine.",
+      "url": "https://www.phoronix.com/news/Linux-7.4-rc7-Released",
+      "date": "2026-12-13T22:45:12+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Pilote Linux expérimental pour ReFS : premier support de l'écriture, développé avec des agents IA",
+      "resume": "Le nouveau pilote Linux pour le système de fichiers ReFS de Microsoft, né de l'IA et de la rétro-ingénierie, était d'abord en lecture seule. Grâce à de nouveaux travaux de son développeur principal et à des agents IA, il gère désormais une prise en charge préliminaire de l'écriture.",
+      "pourquoi": "Encore expérimental : à ne pas utiliser sur des données importantes.",
+      "url": "https://www.phoronix.com/news/Experimental-ReFS-Write-Linux",
+      "date": "2026-12-13T14:00:41+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "OMG! Ubuntu",
+      "titre": "Ubuntu Studio et Edubuntu : leur responsable technique quitte le projet et met le site hors ligne",
+      "resume": "Erich Eickmeyer, responsable technique d'Ubuntu Studio et d'Edubuntu, a quitté brutalement Ubuntu après un « désaccord sur l'application du code de conduite », selon Merlijn Sebrechts du Ubuntu Community Council. Il a aussi mis hors ligne l'un des sites, sans la passation habituelle des accès.",
+      "pourquoi": "À suivre si vous utilisez ces variantes d'Ubuntu.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/ubuntu-studio-edubuntu-lead-dev-quits",
+      "date": "2026-12-13T17:30:56+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Hacker News",
+      "titre": "Une ville polonaise de 144 km² recréée en jeu 3D, presque entièrement par la voix avec un Echo Dot et Codex",
+      "resume": "Un développeur a construit presque tout un jeu de monde ouvert de sa ville natale, Kudowa-Zdrój, en parlant à un Echo Dot reconverti en assistant « Jarvis ». Une compétence Alexa envoie la requête signée, via Cloudflare Tunnel, vers un Mac Studio où le harnais OpenClaw pilote Codex ; une voix locale (VoxCPM2) répond. Il annonce environ 100 $ dépensés en Codex et une carte passée en trois semaines à 144 km².",
+      "pourquoi": "Une bidouille complète d'agent vocal, à lire pour l'architecture.",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "date": "2026-12-13T14:14:38+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50876644",
+        "points": 345,
+        "comments": 150
+      }
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "The Witcher 4 dépasse 1 million de souhaits sur les listes d'envies en moins de 24 heures",
+      "resume": "The Witcher 4 a franchi 1 million de souhaits en moins de 24 heures après la présentation de sa nouvelle bande-annonce aux Game Awards, selon Eurogamer.",
+      "pourquoi": "Un indicateur d'attente avant la sortie du jeu.",
+      "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+      "date": "2026-12-13T11:29:50+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Sega demande aux joueurs de voter pour la série classique à relancer en 2027",
+      "resume": "Dans le cadre du projet Sega Universe, Sega invite les fans à voter pour la série classique qu'elle devrait remettre en avant l'an prochain.",
+      "pourquoi": "Si vous avez un favori, c'est le moment de le dire.",
+      "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
+      "date": "2026-12-13T13:04:20+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Until Dawn 2 : PlayStation présente son gameplay à Los Angeles avec les acteurs principaux",
+      "resume": "PlayStation a convié des spectateurs à l'Alamo Drafthouse de Los Angeles pour une présentation de gameplay d'Until Dawn 2, en compagnie des principaux acteurs du nouveau jeu d'horreur. Gamekult détaille les choix proposés et la bande originale.",
+      "pourquoi": "Pour les amateurs d'horreur interactive.",
+      "url": "https://www.gamekult.com/actualite/until-dawn-2-une-presentation-de-gameplay-aux-choix-corneliens-et-des-details-sur-la-bande-originale-3050873505.html",
+      "date": "2026-12-14T06:38:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "RetroRGB",
+      "titre": "Voultar publie Super System Analyzer, une ROM de diagnostic pour la SNES",
+      "resume": "Voultar, à l'origine de modifications matérielles comme le SNES Edge Enhancer, publie Super System Analyzer, un fichier .sfc lançable depuis toute cartouche SNES. Il exécute des tests, des démos graphiques et sonores, en passe unique ou en test d'endurance, puis liste les problèmes avec un QR code vers le wiki. L'outil est en bêta.",
+      "pourquoi": "Utile pour diagnostiquer une vieille SNES avant de la réparer ou de l'acheter.",
+      "url": "https://retrorgb.com/voultar-releases-snes-diagnostic-rom.html",
+      "date": "2026-12-14T00:35:17+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Linuxiac",
+      "titre": "Tiny Hat : une distribution Linux basée sur Arch pour le rétrogaming, avec 100 Mo de RAM",
+      "resume": "Tiny Hat est une nouvelle distribution basée sur Arch, conçue pour le rétrogaming et le développement, qui prend en charge du matériel remontant à l'Intel 486 et n'utilise que 100 Mo de RAM selon Linuxiac.",
+      "pourquoi": "Une piste pour redonner vie à un vieux PC.",
+      "url": "https://linuxiac.com/tiny-hat-is-a-new-retro-gaming-linux-distro-using-just-100-mb-of-ram/",
+      "date": "2026-12-13T12:16:41+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Une bouée mesure au large de Vancouver une vague extrême estimée à une occurrence tous les 1 300 ans",
+      "resume": "En novembre 2020, une vague colossale, trois fois plus haute que les flots environnants, a surgi au large de l'île de Vancouver, au Canada. Elle a failli passer inaperçue. Ce phénomène rarissime, estimé à une occurrence tous les 1 300 ans, redéfinit la compréhension des océans.",
+      "pourquoi": "Rappelle l'intérêt des mesures en mer pour les modèles de vagues.",
+      "url": "https://www.futura-sciences.com/planete/actualites/ocean-elle-ne-surviendrait-quune-fois-tous-1-300-ans-bouee-pourtant-mesure-vague-plus-extreme-canada-k8p9-140108/#xtor%3DRSS-8",
+      "date": "2026-12-13T17:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Arctique : les satellites montrent un paysage qui verdit puis brûle, avec un risque d'incendies en forte hausse",
+      "resume": "Selon le bilan 2026 relayé par Futura, les satellites observent une transformation spectaculaire des paysages polaires, du blanc au vert puis au noir des terres brûlées, avec une explosion du risque d'incendies.",
+      "pourquoi": "Illustre la vitesse des changements dans l'Arctique.",
+      "url": "https://www.futura-sciences.com/planete/actualites/arctique-blanc-vert-puis-noir-terres-brulees-bilan-2026-revele-point-arctique-train-changer-nature-140081/#xtor%3DRSS-8",
+      "date": "2026-12-13T16:03:47+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Un tiers de patients de réanimation en apparence inconscients ont répondu par la seule pensée",
+      "resume": "Dans une unité de soins intensifs de New York, des patients en coma apparent ont modifié la fréquence d'un bip sonore par la seule force de leur pensée. Futura rapporte qu'un tiers de ces patients y sont parvenus.",
+      "pourquoi": "Ouvre des pistes pour détecter la conscience chez des patients jugés inconscients.",
+      "url": "https://www.futura-sciences.com/sante/actualites/cerveau-on-croyait-inconscients-tiers-ces-patients-reanimation-ont-reussi-repondre-seule-pensee-k8p9-140103/#xtor%3DRSS-8",
+      "date": "2026-12-13T09:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Hacker News",
+      "titre": "First steps on a new server : les premières étapes pour configurer un serveur Debian",
+      "resume": "L'auteur détaille ses étapes sur un nouveau serveur : installation Debian avec une grande partition racine, enregistrements DNS A et AAAA, connexion root puis création d'un utilisateur sudo, dotfiles dans un dépôt Git, zsh et starship, clés SSH.",
+      "pourquoi": "Une check-list de départ réutilisable pour tout VPS.",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "date": "2026-12-13T14:28:14+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50876802",
+        "points": 479,
+        "comments": 227
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Symfony AI Store en 2026 : mesurer la pertinence d'un pipeline RAG avant d'ajouter une base",
+      "resume": "Le billet présente Symfony AI Store en 2026 : pipeline RAG, store Doctrine ORM, MariaDB ou Postgres, et comment mesurer la pertinence avant de passer en production.",
+      "pourquoi": "Utile pour évaluer un RAG sous Symfony avant d'investir dans une base vectorielle.",
+      "url": "https://the-bearded-bear.com/blog/symfony-ai-store-rag-2026-doctrine-vecteurs",
+      "date": "2026-12-14T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
