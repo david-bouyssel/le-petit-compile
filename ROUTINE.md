@@ -112,10 +112,10 @@ Le script valide toutes les éditions et génère `docs/` (ignoré par git). S'i
 ```bash
 git add data/editions/$DATE.json
 git commit -m "chore(edition): édition du $DATE"
-git push origin HEAD:main || git push -u origin HEAD
+git push origin HEAD:refs/heads/claude/edition-$DATE
 ```
 
-Ne commite que le fichier de l'édition. Le workflow GitHub `publish.yml` fusionne une branche `claude/*` dans `main` si besoin, puis publie le site sur GitHub Pages.
+Ne commite que le fichier de l'édition. Ne pousse jamais directement sur `main` : le workflow GitHub `publish.yml` fusionne la branche `claude/*` dans `main` (uniquement si elle ne touche que `data/editions/`), puis publie le site sur GitHub Pages.
 
 ## 8. Rendre compte
 

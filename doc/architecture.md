@@ -71,7 +71,7 @@ templates/page.html ──┼─► scripts/build.py ◄────────
 3. `python3 scripts/collect.py` télécharge en parallèle environ 33 flux RSS/Atom et la une de Hacker News, garde les articles des 30 dernières heures et retire les URL déjà publiées.
 4. Claude lit les candidats, choisit une « une » et 25 à 40 articles, lit les pages d'origine si l'extrait ne suffit pas, et rédige titre, résumé et « pourquoi ».
 5. Claude écrit `data/editions/AAAA-MM-JJ.json`, puis lance `python3 scripts/build.py` jusqu'à ce que la validation passe.
-6. Claude commite uniquement ce fichier et pousse sur `main`, ou sur une branche `claude/*` si `main` lui est refusée.
+6. Claude commite uniquement ce fichier et pousse sur une branche `claude/edition-AAAA-MM-JJ`, jamais sur `main`.
 7. `publish.yml` fusionne la branche si besoin, regénère le site et le déploie.
 8. À 06:30 UTC, `cleanup.yml` supprime les branches `claude/*` déjà présentes dans `main`.
 
