@@ -30,8 +30,9 @@ Les exécutions d'une même branche passent l'une après l'autre (`concurrency`,
 
 ### Job `merge` (branche autre que `main`)
 
-La routine cloud peut n'avoir le droit de pousser que sur une branche `claude/*`. Dans ce cas, le job :
+La routine cloud pousse sur une branche `claude/*`. Le job :
 
+0. refuse la fusion (échec du job, branche conservée) si la branche modifie autre chose que `data/editions/AAAA-MM-JJ.json` : tout changement de `scripts/`, `templates/`, `config/` ou des workflows passe par une revue humaine ;
 1. fusionne la branche dans `main`, en avance rapide si possible, sinon avec un commit de fusion ;
 2. pousse `main` ;
 3. supprime la branche distante ;
