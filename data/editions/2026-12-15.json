@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-15",
+  "genere": "2026-12-15T08:10:00+01:00",
+  "une": {
+    "rubrique": "ia",
+    "source": "OpenAI",
+    "titre": "OpenAI lance Skydive : ChatGPT pilote votre Mac en temps réel via un flux vidéo de l'écran",
+    "resume": "Skydive permet à ChatGPT de voir et d'utiliser un Mac en temps réel, par instructions écrites ou vocales que l'on peut corriger en cours de route. OpenAI annonce un fonctionnement plus de 10 fois plus rapide que l'usage actuel de l'ordinateur dans ChatGPT, et sur le benchmark OSWorld 2.1 environ 2 minutes par tâche contre 11 auparavant, avec une précision comparable. Le déploiement concerne l'application de bureau ChatGPT pour macOS, pour les utilisateurs Pro hors Espace économique européen, Royaume-Uni et Suisse et les Business Premium dans le monde ; Windows est annoncé comme prochainement pris en charge. Skydive puise dans les quotas existants de ChatGPT et Codex : de 5 h par semaine (Pro 100, Business Premium) à 25 h (Pro 500, mode Default). Des garde-fous vérifient les actions en temps réel et une pause précède certaines actions sensibles, comme l'envoi d'un message ou la suppression définitive de fichiers.",
+    "pourquoi": "À tester si vous automatisez des tâches sur poste de travail avec un agent : la vitesse change la donne, mais lisez la politique de quotas avant de l'adopter.",
+    "url": "https://openai.com/index/meet-skydive",
+    "date": "2026-12-14T18:00:00+00:00",
+    "suite": false,
+    "hn": {
+      "url": "https://news.ycombinator.com/item?id=50895017",
+      "points": 1309,
+      "comments": 1139
+    }
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Faille critique Vite (CVE-2026-140097) exploitée pour voler les identifiants des outils de codage IA",
+      "resume": "Des attaquants exploitent la faille CVE-2026-140097 (CVSS 9,1) de Vite, ajoutée au catalogue KEV de la CISA, pour déployer un implant qui vise les serveurs de développement exposés au réseau (option --host ou server.host). L'implant cible les identifiants de Claude Code, Codex, Google Antigravity et Gemini CLI, ainsi que des fichiers .env, ~/.aws et ~/.kube/config. Il tente aussi d'obtenir les droits root via sudo ou la socket Docker et ajoute une clé SSH. Lupovis recense 48 adresses sur 39 réseaux dans 20 pays. L'article ne précise pas les versions de Vite concernées.",
+      "pourquoi": "Ne laissez pas de serveur Vite exposé ; si c'est le cas, retirez les clés SSH inconnues et renouvelez les secrets et sessions d'outils IA.",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "date": "2026-12-14T07:57:25+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Le paquet zotero-mcp-server 0.18.1 compromis pour diffuser un malware sur Windows et macOS",
+      "resume": "Des attaquants ont publié la version 0.18.1 de zotero-mcp-server avec un téléchargeur malveillant, après le vol des identifiants du mainteneur ; les images Docker GHCR (latest, main, 0.18, 0.18.1) sont aussi touchées. L'installation seule n'exécute rien : le code se déclenche quand un client MCP lance une sous-commande, si ~/.config/zotero-mcp/config.json existe. La dernière version saine est la 0.18.0 et la 0.18.1 est en quarantaine sur PyPI.",
+      "pourquoi": "Si vous utilisez ce serveur MCP, revenez à la 0.18.0 et renouvelez les secrets de la machine concernée.",
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "date": "2026-12-14T13:16:08+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Akira : opération internationale, plus de 300 serveurs et domaines saisis ou neutralisés",
+      "resume": "Une opération policière internationale contre le groupe de rançongiciel Akira a conduit à l'arrestation d'un membre présumé en Roumanie, à la saisie ou perturbation de plus de 300 serveurs et domaines et à la saisie de plus de 3 millions d'euros en cryptomonnaies et monnaie classique.",
+      "pourquoi": "Un coup porté à un groupe très actif, sans garantie que ses attaques cessent.",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "date": "2026-12-14T16:36:17+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "L'installateur officiel de Mailbird compromis pour distribuer un malware",
+      "resume": "Un installateur officiel et des paquets de mise à jour du client mail Mailbird ont été modifiés lors d'une attaque de chaîne d'approvisionnement, pour livrer un malware donnant accès aux systèmes Windows.",
+      "pourquoi": "Si vous avez installé ou mis à jour Mailbird récemment, vérifiez votre poste.",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "date": "2026-12-14T20:59:49+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "SoftSeal : une faille Microsoft 365 permet d'usurper plus de 100 marques dans des mails de phishing",
+      "resume": "Des attaquants ont envoyé plus de 10 millions d'e-mails de phishing usurpant des marques connues, qui passaient les contrôles d'authentification de Microsoft 365 grâce à une faille baptisée SoftSeal.",
+      "pourquoi": "Les contrôles SPF/DKIM/DMARC ne suffisent pas : prudence avec les mails de marques, même authentifiés.",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "date": "2026-12-14T14:04:56+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Faille critique de la bibliothèque Python fastcore toujours non corrigée cinq mois après sa divulgation",
+      "resume": "Une vulnérabilité critique de la bibliothèque Python fastcore, très utilisée, reste non corrigée des mois après avoir été signalée de façon responsable au mainteneur, et un code d'exploitation est disponible.",
+      "pourquoi": "À surveiller si fastcore figure dans vos dépendances.",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "date": "2026-12-14T19:32:22+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Le flux de notifications du plugin WordPress Popup Maker détourné pour injecter du JavaScript malveillant",
+      "resume": "Des pirates ont abusé du flux de notifications officiel du plugin Popup Maker dans une attaque de chaîne d'approvisionnement afin de distribuer du JavaScript malveillant et de backdoorer des sites WordPress.",
+      "pourquoi": "À vérifier si vous gérez des sites WordPress avec ce plugin.",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "date": "2026-12-14T21:56:54+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hacker News",
+      "titre": "Google lance Gemini Agent, un agent gratuit qui agit seul dans les applications Google",
+      "resume": "Selon The Decoder, le nouvel agent Gemini réunit questions, plans et tâches de fond dans une conversation continue, se connecte aux applications Google et fait le point chaque matin sans sollicitation. Ars Technica précise qu'il vit dans un seul chat sur mobile, web, macOS et Windows, et qu'il commence à être déployé gratuitement dans l'application Gemini. Le lancement concerne d'abord quatre pays. Gemini 4 Live est déployé dans le monde en plus de 70 langues.",
+      "pourquoi": "Concurrent direct de Skydive côté agents grand public : à comparer si vous cherchez un assistant qui agit sur vos mails et agendas.",
+      "url": "https://gemini.google/overview/agent/",
+      "date": "2026-12-14T17:12:31+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50893169",
+        "points": 497,
+        "comments": 245
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "DeepSeek V4.1-Flash-1214 : appels d'outils parallèles et contrôle d'ordinateur étendu",
+      "resume": "DeepSeek met à jour V4.1-Flash avec des appels d'outils parallèles, censés accélérer l'exécution des tâches par les agents. Malgré un net progrès sur les benchmarks, le modèle reste nettement derrière les meilleurs modèles propriétaires, et l'écart pourrait même se creuser légèrement. Les prix restent bien inférieurs à ceux des concurrents occidentaux dans certains cas.",
+      "pourquoi": "Utile pour qui construit des agents à bas coût : les appels d'outils parallèles réduisent la latence des boucles agentiques.",
+      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+      "date": "2026-12-14T16:07:19+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Developpez.com",
+      "titre": "OpenAI déploie GPT-6.3 Astra, avec des interactions plus naturelles",
+      "resume": "OpenAI annonce GPT-6.3 Astra, son nouveau modèle phare, qui tient compte des retours des développeurs sur le style de communication de GPT-6.2 Astra. Selon OpenAI, il offre des interactions plus naturelles, une meilleure compréhension du contexte et des intentions de l'utilisateur, et une meilleure efficacité de calcul.",
+      "pourquoi": "À essayer si le ton de GPT-6.2 Astra vous gênait dans vos intégrations.",
+      "url": "https://intelligence-artificielle.developpez.com/actu/390077/OpenAI-deploie-GPT-6-3-Astra-qui-offre-des-interactions-plus-naturelles-une-meilleure-comprehension-contextuelle-et-des-intentions-de-l-utilisateur-ainsi-qu-une-meilleure-efficacite-de-calcul/",
+      "date": "2026-12-14T14:07:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "OpenAI intègre le mode agent « Work » de ChatGPT dans les conversations classiques",
+      "resume": "OpenAI supprime son mode « Work » séparé et apporte les fonctions d'agent dans le chat ordinaire. Pour les tâches complexes, ChatGPT passe automatiquement à un niveau de raisonnement supérieur ou le propose. ChatGPT et Codex partagent désormais un même quota de jetons ; les discussions texte en mode « Instant » restent illimitées.",
+      "pourquoi": "Vérifiez votre consommation : Codex et ChatGPT puisent maintenant dans le même quota.",
+      "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+      "date": "2026-12-14T19:48:19+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "ActuIA",
+      "titre": "Magnitude fait tourner un modèle de 66 Go sur une carte graphique de 24 Go",
+      "resume": "Magnitude, moteur d'inférence open source sous licence Apache 2.0, garde en VRAM les poids les plus sollicités d'un modèle à mélange d'experts, place les suivants en mémoire vive et lit le reste sur le SSD en le préchargeant. Ses auteurs annoncent 79 tokens par seconde sur une RTX 3090 et 28 sur une RTX 3060. Ces mesures n'ont pas d'autre source que le projet et ne disent rien de la qualité d'un modèle quantifié en 2 bits.",
+      "pourquoi": "Piste intéressante pour faire tourner de gros modèles en local sur une carte grand public, à confirmer par vos propres mesures.",
+      "url": "https://www.actuia.com/actualite/magnitude-fait-tourner-un-modele-dia-de-66-go-sur-une-carte-graphique-de-24-go/",
+      "date": "2026-12-14T14:10:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "TypeScript 7.1 en Release Candidate, avec un paquet WebAssembly expérimental",
+      "resume": "Microsoft publie la Release Candidate de TypeScript 7.1. Elle améliore la nouvelle API programmatique et ajoute un paquet WebAssembly expérimental qui facilite l'exécution de TypeScript dans les navigateurs.",
+      "pourquoi": "Utile pour tester la migration de vos outils sur la nouvelle API avant la version finale.",
+      "url": "https://typescript.developpez.com/actu/390111/Microsoft-publie-la-version-Release-Candidate-de-TypeScript-7-1-avec-des-ameliorations-de-l-API-et-un-paquet-WebAssembly-experimental-qui-facilite-l-execution-de-TypeScript-dans-les-navigateurs/",
+      "date": "2026-12-14T15:39:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Visual Studio Code 1.150 : plusieurs dossiers et dépôts Git dans une même session",
+      "resume": "VS Code 1.150 permet de travailler sur plusieurs dossiers locaux et dépôts Git au sein d'une seule session, et de continuer son travail depuis un téléphone ou un navigateur. Elle fournit aussi aux agents IA davantage de contexte d'exécution.",
+      "pourquoi": "Pratique pour les projets multi-dépôts et pour les workflows avec agents.",
+      "url": "https://visualstudio.developpez.com/actu/390097/Microsoft-publie-Visual-Studio-Code-1-150-permettant-de-travailler-sur-plusieurs-dossiers-locaux-et-depots-Git-au-sein-d-une-seule-session-et-de-travailler-depuis-son-telephone-ou-son-navigateur/",
+      "date": "2026-12-14T14:06:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "HCP Terraform toujours indisponible après le week-end",
+      "resume": "La page de statut de HashiCorp indique que HCP Terraform reste en panne après le week-end. Le sujet a atteint 607 points sur Hacker News.",
+      "pourquoi": "Si vos déploiements passent par HCP Terraform, prévoyez une solution de repli.",
+      "url": "https://status.hashicorp.com",
+      "date": "2026-12-14T12:58:59+00:00",
+      "suite": true,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50889233",
+        "points": 607,
+        "comments": 379
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Oracle VirtualBox : une fin de parcours apparente, selon Phoronix",
+      "resume": "Phoronix publie un article sur ce qu'il présente comme la fin apparente du chemin pour Oracle VirtualBox.",
+      "pourquoi": "À suivre si VirtualBox fait partie de vos environnements de test.",
+      "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+      "date": "2026-12-15T04:13:52+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "FreeBSD 15.2 est disponible, avec la cryptographie post-quantique",
+      "resume": "FreeBSD 15.2 sort en version stable, avec la prise en charge de la cryptographie post-quantique et des améliorations de pilotes. FreeBSD 16.0 n'arrivera pas avant décembre prochain.",
+      "pourquoi": "Pertinent pour les serveurs et le self-hosting sous FreeBSD.",
+      "url": "https://www.phoronix.com/news/FreeBSD-15.2-RELEASE",
+      "date": "2026-12-15T01:12:56+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Raspberry Pi Imager 2.1 : plus besoin de root, Wi-Fi WPA3",
+      "resume": "Raspberry Pi Imager 2.1 ajoute la séparation des privilèges, le Wi-Fi WPA3 seul, une meilleure accessibilité et une écriture plus sûre sur le stockage.",
+      "pourquoi": "Simplifie la préparation de cartes SD pour vos projets de bidouille.",
+      "url": "https://linuxiac.com/raspberry-pi-imager-2-1-drops-root-requirements-adds-wpa3-support/",
+      "date": "2026-12-14T14:12:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Ars Technica",
+      "titre": "Microsoft : nouvelle panne Azure d'environ 11 heures",
+      "resume": "Selon le titre d'Ars Technica, Microsoft subit une panne Azure de 11 heures, un mois après avoir déclaré un « Code Red ». Des problèmes d'outillage et de permissions ont retardé la récupération automatisée. Microsoft 365 a aussi connu des dégradations de service le 14 décembre.",
+      "pourquoi": "Rappel de prévoir des plans de reprise si vous dépendez d'un seul cloud.",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+      "date": "2026-12-14T19:47:27+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Korben",
+      "titre": "AI Hulud : un ver glisse des fichiers d'agents dans les dépôts",
+      "resume": "Korben décrit AI Hulud, qui place des fichiers d'agents dans des dépôts déjà utilisés. Lors d'un essai sur Claude Code, un hook arrivé après coup s'exécute sans poser de question.",
+      "pourquoi": "Relisez les fichiers d'agents et hooks après un git pull sur un dépôt tiers.",
+      "url": "https://korben.info/ai-hulud-ver-agents-ia-depots.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-14T09:19:44+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Hacker News",
+      "titre": "Accès illégitime au système d'information de la Direction générale du Trésor",
+      "resume": "Le ministère de l'Économie et des Finances communique sur un accès illégitime au système d'information de la Direction générale du Trésor. Le sujet a recueilli 189 points sur Hacker News.",
+      "pourquoi": "Un nouvel incident touchant l'administration française.",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "date": "2026-12-14T21:12:33+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50897197",
+        "points": 189,
+        "comments": 46
+      }
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Larian dévoilera une heure de gameplay de Divinity le 22 avril 2027",
+      "resume": "Larian Studios annonce une grande présentation du gameplay de Divinity, son prochain jeu de rôle dévoilé il y a un an, le 22 avril 2027. Le studio indique que le projet avance bien.",
+      "pourquoi": "Rendez-vous à noter pour les fans de RPG après Baldur's Gate 3.",
+      "url": "https://www.gamekult.com/actualite/l-apres-baldur-s-gate-3-se-precise-larian-devoilera-une-heure-de-gameplay-de-divinity-le-22-avril-2027-3050873520.html",
+      "date": "2026-12-14T15:28:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Path of Exile 2 sort en version 1.0 et bat ses records, près d'un million de joueurs",
+      "resume": "Path of Exile 2 est sorti en version 1.0 complète et bat ses records de joueurs, avec près d'un million de joueurs simultanés.",
+      "pourquoi": "Bon moment pour s'y mettre si vous attendiez la version finale.",
+      "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
+      "date": "2026-12-14T10:13:20+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "EVE Online : fuite de données chez Fenris Creations",
+      "resume": "Le studio Fenris Creations confirme une fuite de données : adresses e-mail, noms d'utilisateur et noms de personnages exposés pour « la plupart des comptes » touchés, et nom complet et date de naissance pour certains. Le studio recommande d'activer l'authentification à deux facteurs et de se méfier du phishing.",
+      "pourquoi": "Activez la double authentification si vous avez un compte EVE.",
+      "url": "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing",
+      "date": "2026-12-14T10:33:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Evercade : Indie Heroes Collection 2 passe en « Legacy Cartridge »",
+      "resume": "Blaze Entertainment annonce que l'Indie Heroes Collection 2 devient une « Legacy Cartridge » à la fin de l'année, ce qui met fin à sa production. Ce statut s'applique aux cartouches qui ne peuvent plus être fabriquées, en général à cause de licences expirées.",
+      "pourquoi": "Dernière chance d'acheter la cartouche avant rupture.",
+      "url": "https://www.timeextension.com/news/2026/12/evercades-indie-heroes-2-to-be-retired-as-legacy-cartridge-due-to-expired-licences",
+      "date": "2026-12-14T17:10:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "RetroRGB",
+      "titre": "Analogue Dock : la sortie HDMI ajoute plus de deux images de latence",
+      "resume": "Un test avec la 240p Test Suite, relayé par RetroRGB, montre que la sortie HDMI du dock de l'Analogue Pocket ajoute plus de deux images de latence. Une sortie analogique via un DAC est évoquée comme alternative.",
+      "pourquoi": "À savoir pour le jeu d'action sur le dock.",
+      "url": "https://retrorgb.com/analogue-dock-dac-lag-analysis.html",
+      "date": "2026-12-14T16:38:01+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Un couple record de trous noirs supermassifs découvert dans l'Univers jeune",
+      "resume": "Grâce à l'observatoire Chandra de la Nasa et à l'instrument Muse du VLT de l'ESO, des astronomes ont confirmé la paire de trous noirs supermassifs la plus rapprochée jamais découverte dans l'Univers jeune.",
+      "pourquoi": "Un jalon pour comprendre la formation des trous noirs géants.",
+      "url": "https://www.futura-sciences.com/sciences/actualites/trou-noir-loupe-cosmique-revele-couple-record-trous-noirs-geants-univers-primordial-140159/#xtor%3DRSS-8",
+      "date": "2026-12-14T20:03:43+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "IMAP de la Nasa cartographie des structures inconnues aux confins du système solaire",
+      "resume": "La sonde IMAP de la Nasa révèle à la limite de l'héliosphère un filament, un ruban étroit et des lobes dans la queue, manifestations de l'interaction entre le vent solaire et l'espace interstellaire.",
+      "pourquoi": "Premières données détaillées sur la frontière de notre bulle solaire.",
+      "url": "https://www.space.com/astronomy/solar-system/nasa-maps-previously-unknown-structures-at-the-most-distant-edges-of-our-solar-system",
+      "date": "2026-12-14T11:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "HN (MCP)",
+      "titre": "Nubank fournit un serveur MCP pour les agents IA",
+      "resume": "La banque brésilienne Nubank propose un serveur MCP destiné aux agents IA.",
+      "pourquoi": "Exemple concret d'une entreprise financière qui ouvre ses services aux agents via MCP.",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "date": "2026-12-15T01:24:02+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50899739",
+        "points": 34,
+        "comments": 7
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Show HN : Grad, une pile open source de post-entraînement pour développeurs",
+      "resume": "Les auteurs de Grad entraînent depuis six mois de petits modèles open weight sur des traces LLM anonymisées issues de la production, et disent qu'ils battent des modèles de pointe sur la plupart des tâches étroites testées.",
+      "pourquoi": "Piste pour réduire les coûts sur des tâches IA ciblées, à valider sur vos propres données.",
+      "url": "https://github.com/gradiated/grad",
+      "date": "2026-12-14T17:25:06+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50893397",
+        "points": 186,
+        "comments": 18
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "HN (LLM)",
+      "titre": "LLM Memory Calculator : estimer la mémoire nécessaire à un LLM",
+      "resume": "Sebastian Raschka publie un calculateur de mémoire pour les architectures de LLM, dans sa galerie d'architectures.",
+      "pourquoi": "Pratique pour dimensionner une carte graphique avant de télécharger un modèle.",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "date": "2026-12-14T16:01:18+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50891904",
+        "points": 95,
+        "comments": 13
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Qualité Symfony avec Claude Code : quatre boucles",
+      "resume": "Quatre boucles pour garder un code Symfony propre avec Claude Code : édition, fin de tour, commit et CI, avec les outils à placer à chaque étape, des mesures et une configuration testée.",
+      "pourquoi": "Un cadre réutilisable pour fiabiliser le code généré par un agent.",
+      "url": "https://the-bearded-bear.com/blog/chaine-qualite-symfony-claude-code-quatre-boucles",
+      "date": "2026-12-15T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
