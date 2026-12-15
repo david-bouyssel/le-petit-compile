@@ -32,6 +32,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout main
+          # Garde-fou : une branche claude/* ne peut apporter que des éditions.
+          # Tout autre fichier (scripts, templates, workflows...) exige une revue humaine.
+          bad=$(git diff --name-only "main...origin/$BRANCH" | grep -vE '^data/editions/[0-9]{4}-[0-9]{2}-[0-9]{2}\.json$' || true)
+          if [ -n "$bad" ]; then
+            echo "::error::Fusion refusée : la branche modifie autre chose que data/editions/ :"
+            echo "$bad"
+            exit 1
+          fi
           git merge --ff-only "origin/$BRANCH" || git merge --no-edit "origin/$BRANCH"
           git push origin main
           git push origin --delete "$BRANCH"
