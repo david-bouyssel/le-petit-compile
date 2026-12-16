@@ -1,0 +1,385 @@
+{
+  "date": "2026-12-16",
+  "genere": "2026-12-16T08:10:00+01:00",
+  "une": {
+    "rubrique": "ia",
+    "source": "The Verge",
+    "titre": "Google ouvre gratuitement le « computer use » de Gemini sur Mac",
+    "resume": "Google annonce que l'utilisation d'ordinateur est désormais disponible gratuitement dans l'application Gemini pour macOS. L'agent travaille dans une fenêtre en arrière-plan, avec un aperçu en direct visible depuis le chat, pour des tâches répétitives comme remplir des formulaires web à partir d'un PDF, retoucher des portraits par lots ou préparer des annonces à partir de photos. La fonction était réservée le mois dernier aux abonnés AI Plus, Pro et Ultra. Elle est maintenant ouverte, en anglais, aux comptes Google personnels de plus de 18 ans aux États-Unis, en Inde, au Japon et en Corée. The Decoder ajoute l'intégration d'Apple Mail, la création de fichiers et un mini-chat Windows ouvert par Alt+G, un jour après Skydive d'OpenAI.",
+    "pourquoi": "Les agents qui pilotent le poste de travail sortent de l'offre payante : utile pour tester l'automatisation d'interface sans abonnement, en gardant à l'esprit que l'agent agit dans vos applications.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "date": "2026-12-15T23:20:39+00:00",
+    "suite": true,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Un agent IA présumé exploite la faille Citrix NetScaler CVE-2026-141110 (CVSS 9,4)",
+      "resume": "Selon Defused Cyber, un acteur « agentique » exploite cette faille critique de NetScaler SVM, qui permet à un attaquant non authentifié de contourner l'authentification. Un seul agent de pentest, tournant sur trois adresses IP, a lancé la preuve de concept publique puis passé six heures en reconnaissance, vol de configuration, tests de sortie réseau, bind shells et altérations. Citrix a corrigé la faille la semaine dernière, et l'exploitation suppose l'accès à l'interface de gestion du SVM.",
+      "pourquoi": "À patcher sans attendre (14.1-73.64 ou 13.1-64.43 et suivantes) et à retirer de l'interface de gestion de tout réseau non fiable.",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "date": "2026-12-15T12:35:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Attaque de chaîne d'approvisionnement sur bex-co/bex : des secrets exfiltrés via les logs GitHub Actions",
+      "resume": "Des commits malveillants dans le dépôt « bex-co/bex » plantent des hooks de collecte d'identifiants dans quatre scripts d'intégration continue. Ils corrigent aussi le masqueur de logs du dépôt pour laisser passer les données volées, ce qui transforme les journaux publics de GitHub Actions en canal d'exfiltration.",
+      "pourquoi": "Rappelle de relire les scripts CI et de ne pas se fier au masquage des secrets dans les logs d'un dépôt public.",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "date": "2026-12-15T16:22:43+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "NemesIIS : un malware auto-propagé exploite la faille CVE-2026-142748 sur IIS et ASP.NET",
+      "resume": "De nouvelles attaques utilisent un malware qui se propage seul pour scanner et exploiter les systèmes Microsoft IIS et ASP.NET vulnérables à la faille critique NemesIIS, référencée CVE-2026-142748.",
+      "pourquoi": "Les serveurs IIS non corrigés sont désormais exposés à une propagation automatique : vérifiez vos correctifs.",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "date": "2026-12-15T08:55:30+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Attaque de chaîne d'approvisionnement sur SerDia, logiciel de diagnostic des moteurs DEUTZ, pour diffuser un infostealer",
+      "resume": "Des centaines d'organisations sont touchées par une attaque qui a compromis l'infrastructure de mise à jour de SerDia, un logiciel de diagnostic de moteurs DEUTZ, et livré un logiciel malveillant voleur d'informations. BleepingComputer titre sur une attaque assistée par IA.",
+      "pourquoi": "Un exemple de plus de mise à jour légitime détournée : à surveiller pour les outils métiers à mise à jour automatique.",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "date": "2026-12-15T20:00:03+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Redsys, passerelle de paiement espagnole, piratée : 500 000 cartes bancaires exposées",
+      "resume": "Le processeur de paiement espagnol Redsys indique que des attaquants ont pénétré une partie de sa passerelle de paiement e-commerce. Les données de 500 000 cartes auraient été exposées.",
+      "pourquoi": "Concerne les sites marchands qui passent par Redsys : surveillez les alertes de vos banques et prestataires.",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "date": "2026-12-15T20:53:52+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "19 extensions Firefox malveillantes volent les identifiants bancaires de clients pro de Banco do Brasil",
+      "resume": "Selon Socket, 19 modules complémentaires publiés sur le site officiel de Mozilla se font passer pour des outils de diagnostic. Une fois installés, ils peuvent récupérer les identifiants de banque en ligne des clients entreprises de Banco do Brasil.",
+      "pourquoi": "Montre que le magasin officiel d'extensions ne garantit pas l'innocuité : limitez les extensions installées sur les postes sensibles.",
+      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "date": "2026-12-15T08:46:42+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "01net (IA)",
+      "titre": "Claude sait créer des widgets pour smartphone sur iPhone, iPad et Android",
+      "resume": "Selon 01net, il suffit de décrire en une phrase le widget voulu pour que Claude le crée et l'installe parmi les icônes, sur iPhone, iPad et Android. La fonction est réservée aux abonnés.",
+      "pourquoi": "Piste concrète pour personnaliser son écran d'accueil par simple description.",
+      "url": "https://www.01net.com/actualites/claude-peut-desormais-creer-des-widgets-pour-votre-smartphone.html",
+      "date": "2026-12-15T14:42:33+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Claude Enterprise : un routeur automatique choisit entre Haiku, Sonnet et Opus",
+      "resume": "L'option « Auto » d'Anthropic, en bêta, lit le premier message et fixe le modèle et le niveau de raisonnement : Haiku 5.5 pour les tâches simples, Sonnet 5.5 pour le quotidien, Opus 5.5 pour les tâches multi-étapes ou à enjeux. Les administrateurs doivent l'activer, et les utilisateurs peuvent toujours changer de modèle. Dans les tests d'Anthropic, la dépense globale est restée à peu près la même, avec des variations selon les organisations. Elle est indisponible avec zéro rétention de données, une configuration HIPAA ou des clés de chiffrement autogérées.",
+      "pourquoi": "Utile pour réduire le choix manuel du modèle en équipe, avec des limites à vérifier côté conformité.",
+      "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+      "date": "2026-12-15T13:13:57+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "DeepSeek V4.1 Flash 1214 en tête d'un classement de tâches de piratage, au coût le plus bas",
+      "resume": "Le modèle à poids ouverts a résolu 37 tâches sur 100 du classement Blackbox Arena, devant Ergo 1.0 d'Amazon et Claude Opus 5. À 1,08 $ par solution, c'est le moins cher du classement. Il n'a refusé aucune requête pour des raisons de sécurité.",
+      "pourquoi": "Un modèle ouvert, bon marché et sans garde-fous offensifs : à prendre en compte dans votre modèle de menaces.",
+      "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+      "date": "2026-12-15T18:47:30+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Google DeepMind",
+      "titre": "Google lance Lyria 4, son modèle de musique pensé pour la co-production",
+      "resume": "Lyria 4 planifie un morceau avant de le générer, avec sections, tempo, instrumentation et paroles, pour des pistes de 45 secondes à cinq minutes. Il peut s'appuyer sur vos propres enregistrements, réécrire une section ou remplacer des instruments sans tout refaire. Il est disponible dans Google Flow Music, l'API Gemini, Google AI Studio et l'app Gemini pour les abonnés Google AI Ultra éligibles, et en préversion privée pour les entreprises via l'API.",
+      "pourquoi": "Un modèle accessible par l'API Gemini, intéressant pour prototyper des outils audio.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "date": "2026-12-15T18:00:00+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50908817",
+        "points": 96,
+        "comments": 94
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Perplexity : un modèle fort qui délègue à un modèle économique bat deux routeurs automatiques sur les tâches d'agents",
+      "resume": "Selon Perplexity, associer un modèle puissant qui confie des sous-tâches à un modèle moins cher donne de meilleurs résultats que deux routeurs automatiques de modèles sur des tâches d'agents.",
+      "pourquoi": "Une piste d'architecture pour réduire le coût des agents sans routeur.",
+      "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+      "date": "2026-12-15T11:45:18+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Frandroid",
+      "titre": "Discord, Xbox et GitHub passent au Rust, aidés par des agents IA, pour réduire la mémoire",
+      "resume": "Face à la hausse du prix de la RAM et à l'embonpoint des logiciels, Microsoft, Discord et GitHub basculent vers Rust pour diminuer l'empreinte mémoire de leurs applications. Frandroid explique que des agents IA capables de traduire des bases de code entières en quelques semaines rendent cette réécriture rentable.",
+      "pourquoi": "Signal que la réécriture assistée par IA devient un levier de réduction de coûts d'infrastructure.",
+      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3366699_discord-xbox-github-comment-lia-rend-la-reecriture-en-rust-enfin-rentable-et-fait-fondre-la-consommation-de-ram-de-70",
+      "date": "2026-12-16T06:50:29+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "Les SDK Anthropic et OpenAI ajoutent 75 Mo à un binaire Go",
+      "resume": "Un développeur constate qu'un petit projet Go utilisant des API LLM produit un binaire de plus de 100 Mo, dont 75 Mo viennent des SDK Anthropic et OpenAI. Il explique que l'usage de la réflexion (MethodByName) inhibe l'élimination de code mort de l'éditeur de liens Go, et critique aussi les choix des SDK.",
+      "pourquoi": "À lire avant d'intégrer ces SDK dans un binaire Go, si la taille de l'exécutable compte.",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "date": "2026-12-15T16:19:24+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50906767",
+        "points": 199,
+        "comments": 114
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "HN (LLM)",
+      "titre": "Go publie ses règles pour les contributions assistées par LLM",
+      "resume": "L'équipe Go indique que le nombre de CL a plus que doublé en trois mois par rapport à l'an dernier, que les contributions occasionnelles ont triplé et que leur taux d'acceptation a été divisé par deux, à 30 %. Elle insiste sur la relecture humaine et sur le « pourquoi » d'une contribution plutôt que le « quoi ».",
+      "pourquoi": "Modèle de politique pour tout projet open source submergé de contributions générées.",
+      "url": "https://go.dev/blog/llm-era",
+      "date": "2026-12-15T14:53:47+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50905666",
+        "points": 395,
+        "comments": 137
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Godot 4.8 est disponible avec le nœud Trail3D et le streaming de textures",
+      "resume": "La nouvelle version du moteur open source ajoute le nœud Trail3D pour les effets qui suivent des objets en mouvement, le streaming de textures mipmap et une prise en charge étendue du développement XR.",
+      "pourquoi": "À tester si vous développez des jeux ou des effets 3D avec Godot.",
+      "url": "https://jeux.developpez.com/actu/390134/Le-moteur-de-jeu-multiplateforme-gratuit-et-open-source-Godot-4-8-est-disponible-avec-un-nouveau-noeud-Trail3D-integre-le-streaming-de-textures-et-une-prise-en-charge-etendue-du-developpement-XR/",
+      "date": "2026-12-15T13:34:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "La FreeBSD Foundation reçoit plus de 450 000 $ pour la découverte de failles assistée par IA",
+      "resume": "La fondation annonce plus de 450 000 $ de financement supplémentaire pour étendre l'usage de l'IA à la découverte et la prévention de vulnérabilités dans FreeBSD. L'annonce avait été retirée par erreur la semaine dernière puis republiée.",
+      "pourquoi": "Illustre l'IA appliquée à l'audit de code d'un système de base.",
+      "url": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting",
+      "date": "2026-12-15T21:11:31+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "OMG! Ubuntu",
+      "titre": "Firefox : un script d'installation officiel pour passer du Snap au paquet DEB sur Ubuntu",
+      "resume": "Mozilla propose un script récupéré en ligne de commande avec curl, valable sur les grandes distributions. Il détecte le meilleur format (dépôt APT ou RPM, Flatpak, Snap, binaire) et permet aussi d'installer les versions bêta, nightly ou développeur.",
+      "pourquoi": "Pratique pour remplacer le Snap par le DEB sur une machine de dev Ubuntu.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/firefox-install-script-linux",
+      "date": "2026-12-15T16:32:45+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "G20 : Donald Trump refuse toute régulation mondiale de l'IA",
+      "resume": "Au sommet du G20 de Miami, Donald Trump a fermé la porte à une régulation mondiale de l'intelligence artificielle et proposé d'en négocier les règles directement avec la Chine.",
+      "pourquoi": "Le cadre réglementaire des assistants IA pourrait se décider hors des instances multilatérales.",
+      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3366633_au-g20-donald-trump-refuse-toute-regulation-mondiale-de-lia-et-veut-en-ecrire-les-regles-seul-avec-la-chine",
+      "date": "2026-12-15T20:37:36+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Ars Technica",
+      "titre": "Wikimedia paie plus cher ses 2 500 serveurs à cause de la demande en matériel liée à l'IA",
+      "resume": "Selon Ars Technica, la Wikimedia Foundation doit désormais payer plus pour exploiter ses 2 500 serveurs, les centres de données d'IA faisant monter les prix du matériel. Le titre évoque aussi des coûts qui ont triplé et un scraping qui pèse sur les serveurs.",
+      "pourquoi": "Montre l'effet concret de la demande IA sur les infrastructures publiques.",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "date": "2026-12-15T18:49:20+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Numerama",
+      "titre": "L'UE vote pour le FSD supervisé de Tesla, lancement attendu en janvier",
+      "resume": "Les États membres de l'UE ont voté le 15 décembre 2026 en faveur du FSD supervisé de Tesla. La Commission européenne ne rendra sa décision qu'en janvier 2027 et le système reste indisponible dans les 15 pays qui ne l'ont pas encore autorisé, dont la France. Korben précise que le conducteur reste responsable et qu'il faut une Tesla HW4 ou plus récente.",
+      "pourquoi": "Pas de FSD en France avant 2027 au plus tôt.",
+      "url": "https://www.numerama.com/vroom/2402159-leurope-vote-oui-au-fsd-de-tesla-mais-son-lancement-attendra-janvier-en-france.html",
+      "date": "2026-12-15T13:51:15+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Epic Games : GTA 6 ne serait pas « hors de portée » de l'IA, selon son directeur créatif",
+      "resume": "Le directeur de la création d'Epic Games affirme que même les fonctions de Grand Theft Auto 6 ne sont pas hors de portée de l'IA générative. Developpez.com relève que le directeur des opérations Daniel Vogel a déclaré sur X qu'un tel jeu pourrait être fait en quelques mois, immédiatement validé par le PDG Tim Sweeney, ce qui provoque une polémique.",
+      "pourquoi": "Un débat chaud sur la place de l'IA dans la production de jeux.",
+      "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
+      "date": "2026-12-15T11:28:50+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Korben",
+      "titre": "s&box devient gratuit sur Steam et se recentre sur le mode Sandbox",
+      "resume": "Facepunch rend s&box gratuit sur Steam, sous Windows et Linux, et le recentre sur le mode Sandbox et le Workshop. L'export de jeux autonomes passe toujours par Valve.",
+      "pourquoi": "Une plateforme de création de jeux à essayer sans payer.",
+      "url": "https://korben.info/sbox-gratuit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-15T22:09:41+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "The Witcher 4 : Ciri remplace Geralt en personnage principal",
+      "resume": "The Witcher 4 mettra en scène Ciri à la place de Geralt pour une nouvelle trilogie, selon une interview GamesBeat du directeur artistique Mitręga et du directeur cinématiques Kajetan Kapuściński. Geralt n'est pas totalement écarté.",
+      "pourquoi": "Précise la direction du premier nouvel épisode depuis plus d'une décennie.",
+      "url": "https://www.rockpapershotgun.com/ciri-is-replacing-geralt-in-the-witcher-4-but-the-white-wolf-isnt-quite-out-of-the-picture-just-yet-we-want-to-say-that-his-story-has-ended-in-a-way",
+      "date": "2026-12-15T14:16:30+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Final Fantasy VII Revelation exige 250 Go ou plus d'espace SSD",
+      "resume": "Le dernier volet de la série Remake sortira le 8 avril 2027 sur Xbox Series X/S, PS5, PC et Switch 2. Les configurations requises annoncent 250 Go ou plus d'espace SSD, alors que le réalisateur avait évoqué environ 200 Go.",
+      "pourquoi": "Prévoyez de la place sur votre SSD.",
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "date": "2026-12-15T11:07:40+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Star Wars: Knights of the Old Republic Remake n'utilise pas d'IA générative, assure le studio",
+      "resume": "Les développeurs indiquent que le remake n'emploie pas d'IA générative, ni pour l'art et les assets, ni pour le code.",
+      "pourquoi": "Un positionnement qui répond au débat sur l'IA dans les jeux.",
+      "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
+      "date": "2026-12-15T11:20:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Commodore offre une prime à qui trouvera des failles dans le blocage des réseaux sociaux du Callback 8020",
+      "resume": "Commodore prépare le lancement du Callback 8020, un téléphone à clapet qui exclut tout accès aux réseaux sociaux pour une « détox numérique ». L'entreprise propose une prime aux utilisateurs qui découvrent des failles critiques dans ce blocage.",
+      "pourquoi": "Un défi de contournement à tenter pour les bidouilleurs.",
+      "url": "https://www.timeextension.com/news/2026/12/commodore-offers-a-bounty-to-users-who-find-critical-flaws-in-the-callback-8020s-social-media-block",
+      "date": "2026-12-15T17:00:00+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "John Romero montre « THE MACHINE », le jouet qui a inspiré le BFG 9000 de DOOM",
+      "resume": "Dans un clip, John Romero présente un pistolet jouet acheté dans un Toys R Us en 1993, dont le design a inspiré les textures du BFG 9000 chez id Software.",
+      "pourquoi": "Une anecdote de l'histoire de DOOM.",
+      "url": "https://www.timeextension.com/news/2026/12/john-romero-shows-off-the-machine-the-toys-r-us-buy-that-inspired-doom-and-its-bfg-9000",
+      "date": "2026-12-15T15:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "RetroRGB",
+      "titre": "Analogue publie des mises à jour de firmware pour Super Nt et Mega Sg",
+      "resume": "RetroRGB signale des mises à jour pour les Super Nt et Mega Sg, après l'annonce des versions « Plus » qui apportent notamment l'alimentation USB passthrough et la manette sans fil.",
+      "pourquoi": "Utile si vous possédez ces consoles FPGA.",
+      "url": "https://retrorgb.com/analogue-updates-snt-msg-firmware.html",
+      "date": "2026-12-15T17:52:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Chandra confirme le couple de trous noirs supermassifs le plus serré du jeune Univers",
+      "resume": "Les astronomes confirment, avec le télescope Chandra de la NASA, les deux trous noirs de MG B2016+11, à environ 12 milliards d'années-lumière. Ils ne sont séparés que de 570 années-lumière, la plus petite séparation confirmée à une époque où l'Univers avait environ 2 milliards d'années.",
+      "pourquoi": "Éclaire la formation des trous noirs supermassifs.",
+      "url": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
+      "date": "2026-12-15T11:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Le télescope Roman atteint le point de Lagrange L2",
+      "resume": "Le télescope spatial Nancy Grace Roman est arrivé le 8 décembre au point L2, à 1,5 million de km de la Terre, un jour après la publication de ses premières images. Cette position offre une grande stabilité optique et une vue dégagée sur le ciel.",
+      "pourquoi": "Il entre en phase d'observation.",
+      "url": "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos",
+      "date": "2026-12-15T18:00:00+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Numerama",
+      "titre": "Vénus n'aurait été habitable que 300 millions d'années, au pire moment de son histoire",
+      "resume": "Selon Numerama, Vénus aurait pu être habitable, mais pendant une durée bien plus courte qu'estimé auparavant : environ 300 millions d'années.",
+      "pourquoi": "Éclaire les comparaisons avec la Terre.",
+      "url": "https://www.numerama.com/sciences/2401903-venus-aurait-ete-habitable-pendant-seulement-300-millions-dannees-et-au-pire-moment-de-son-histoire.html",
+      "date": "2026-12-15T14:05:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Dedalus Machines : un Show HN qui veut simplifier EC2 face aux limites de Lambda",
+      "resume": "Le Show HN part des limites d'AWS Lambda (pas de root, pas de Docker, 15 minutes max, écriture limitée à /tmp) et de la complexité de la mise à l'échelle d'EC2.",
+      "pourquoi": "À regarder si vous cherchez une alternative simple à Lambda ou EC2.",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "date": "2026-12-15T15:10:39+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50905886",
+        "points": 117,
+        "comments": 54
+      }
+    }
+  ]
+}
