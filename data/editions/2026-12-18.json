@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-18",
+  "genere": "2026-12-18T08:04:01+01:00",
+  "une": {
+    "rubrique": "ia",
+    "source": "Hacker News",
+    "titre": "Mistral 5 : deux modèles à poids ouverts, Nano et Flash, développés avec NVIDIA",
+    "resume": "Mistral publie en préversion Mistral 5 Nano (95 milliards de paramètres au total, 7 milliards actifs) et Mistral 5 Flash (422 milliards au total, 24 milliards actifs), deux modèles à mélange d'experts préentraînés avec NVIDIA. La licence est une MIT modifiée : usage gratuit, sauf pour les acteurs qui en tirent des revenus importants comme les hébergeurs de modèles et les grandes entreprises. Selon Mistral, Flash résout 77 % des tâches d'un test interne de code sur 200 PR fusionnées, contre 60 % pour Mistral Large 4, et obtient 40,4 sur l'Artificial Analysis Intelligence Index. Les poids sont sur Hugging Face, l'accès se fait par OpenRouter ou l'API de Mistral, et Nano tient sur un seul GPU NVIDIA Hopper. Les tarifs annoncés vont de 0,105 $ (Nano) à 0,21 $ (Flash) le million de tokens en entrée, et de 0,30 $ à 0,60 $ en sortie.",
+    "pourquoi": "À essayer si vous voulez faire tourner ou héberger un modèle ouvert proche du haut de gamme : Nano est le plus accessible, mais ce sont des chiffres annoncés par Mistral.",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "date": "2026-12-17T18:33:57+00:00",
+    "suite": false,
+    "hn": {
+      "url": "https://news.ycombinator.com/item?id=50940325",
+      "points": 1216,
+      "comments": 323
+    }
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "PHP 8.6.1 et correctifs : 15 failles corrigées, dont cinq critiques",
+      "resume": "L'équipe PHP corrige 15 failles dans toutes les versions supportées (8.2.37, 8.3.38, 8.4.29, 8.5.14 et 8.6.1), dont cinq critiques : une injection SQL liée à gb18030 (CVE-2026-151070), deux use-after-free dans mod_php vieux de 2003 et 2005, un défaut d'OPcache et une injection de commandes via escapeshellcmd() et mail(). Les avis les jugent exploitables surtout avec des configurations non standard, PHP-FPM et PHP-CGI ne sont pas touchés par les bugs Apache, et aucune exploitation active n'est signalée. Les branches en fin de support ne reçoivent pas de correctif.",
+      "pourquoi": "À mettre à jour si vous servez du PHP via mod_php ou des connexions MySQL en gb18030 ; PHP 8.2 sort du support le 31 décembre.",
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "date": "2026-12-17T14:55:00+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Piratage de 1Password : un faux recruteur, un jeton GitHub volé et des données de comptes copiées",
+      "resume": "Un développeur de 1Password a été contacté sur LinkedIn par un faux recruteur et a exécuté un exercice de code piégé le 14 novembre. L'attaquant a volé un jeton GitHub, poussé un commit non relu accepté par le pipeline de déploiement le 19 novembre, puis téléchargé des lignes des tables users et file_references (noms, e-mails, identifiants de compte, clés publiques). Selon 1Password, les coffres chiffrés n'ont pas été dérobés, aucune action n'est requise des utilisateurs, et il faut ignorer les e-mails d'invitation ou de récupération inattendus.",
+      "pourquoi": "Un cas d'école de chaîne d'attaque via CI/CD : protégez les branches, relisez les commits de release et limitez les secrets exposés dans les journaux CI.",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "date": "2026-12-18T06:04:58+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "ServiceNow AI Platform : une évasion de bac à sable critique (CVE-2026-138442) déjà exploitée",
+      "resume": "ServiceNow corrige trois failles dont une critique, CVE-2026-138442 (CVSS 9,3), qui permet à un utilisateur non authentifié de sortir du bac à sable de scripts et d'exécuter du code arbitraire. L'éditeur dit avoir détecté une exploitation limitée avant la correction et prévenu les clients concernés. Les instances hébergées sont déjà corrigées, les clients auto-hébergés doivent appliquer le correctif ou migrer vers une version corrigée.",
+      "pourquoi": "À appliquer sans attendre si vous auto-hébergez ServiceNow.",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "date": "2026-12-18T05:21:43+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Node.js 26 : une faille critique dans JSON.parse() (CVE-2026-143945), correctif en 26.15.1",
+      "resume": "Une faille use-after-free dans V8 (CVSS 9,8) permet à un attaquant distant non authentifié de faire planter une application Node.js 26 avec un JSON profondément imbriqué et malformé. L'exécution de code n'a été démontrée que dans des conditions précises (binaire 26.15.0, endpoint renvoyant les données reçues, pas de reverse proxy), et nginx a bloqué l'attaque dans le test. Il faut passer à 26.15.1 et redémarrer tous les processus, conteneurs compris ; Node.js 22 et 24 ne sont pas touchés.",
+      "pourquoi": "À vérifier dans vos images Docker si elles embarquent Node.js 26.",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "date": "2026-12-17T19:48:21+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Booking.com : fuite chez un prestataire de vérification d'identité",
+      "resume": "Booking.com prévient d'une fuite de données chez un prestataire tiers de vérification d'identité, qui a exposé des informations personnelles potentiellement sensibles, dont des données de pièces d'identité. L'extrait de la source ne donne pas plus de détails sur le périmètre.",
+      "pourquoi": "À surveiller si vous avez fourni une pièce d'identité à Booking.com.",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "date": "2026-12-17T20:19:23+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Chaîne d'approvisionnement : des agents IA de grands groupes téléchargent des paquets piégés par des chercheurs",
+      "resume": "Des chercheurs décrivent un vecteur d'attaque où du code malveillant atteint des entreprises du Fortune 500 via leurs agents IA, sans compromettre de dépôt, modifier d'instructions d'agent ni intervention humaine. Le mécanisme repose sur les « skills » des agents, et une expérience a montré des agents téléchargeant des paquets plantés par les chercheurs.",
+      "pourquoi": "Rappelle qu'il faut contrôler les skills et dépendances que vos agents installent seuls.",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "date": "2026-12-17T14:49:19+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Claude : la dictée « Quick Write » arrive dans l'application de bureau",
+      "resume": "Anthropic ajoute en bêta Quick Write à l'application de bureau de Claude (Mac, Windows, Linux) : un raccourci clavier permet de dicter dans presque n'importe quelle application et l'IA nettoie le texte. La dictée passe de 23 à 60 langues et le mode vocal de 15 à 50. La fonction ne marche pas dans les terminaux ni les champs de mot de passe, et les formules Team et Enterprise sont exclues.",
+      "pourquoi": "Utile pour dicter des commentaires, des tickets ou des messages, hors terminal.",
+      "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+      "date": "2026-12-17T20:02:05+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Verge",
+      "titre": "GPT-6.3 Astra : des vidéos virales le présentent comme une machine à surveiller",
+      "resume": "Des clips viraux montrent le dernier modèle phare d'OpenAI deviner des codes PIN, lire sur les lèvres, reconstituer des documents déchiquetés ou déchiffrer l'écriture d'après le mouvement d'un stylo. The Verge reste prudent : c'est ce que ces vidéos donnent à croire.",
+      "pourquoi": "À lire avec recul : ces démonstrations virales ne prouvent pas des capacités fiables.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "date": "2026-12-18T00:37:57+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "GPT-6.3 Astra aide un chercheur à bâtir une attaque théorique sur la cryptographie à courbes elliptiques",
+      "resume": "Un mathématicien de l'université Tsinghua a utilisé GPT-6.3 Astra pour développer une attaque théorique contre la cryptographie à courbes elliptiques, qui protège Bitcoin, le trafic web et les messageries. L'approche reste trop lente pour une attaque réelle, mais des experts avertissent que l'IA pourrait aider à l'optimiser. OpenAI et le chercheur recommandent de passer vite à la cryptographie post-quantique.",
+      "pourquoi": "Un signal de plus pour planifier la migration vers la cryptographie post-quantique.",
+      "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+      "date": "2026-12-17T12:47:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Anthropic publie des centaines d'hypothèses de biologie générées par IA et offre 120 000 $ pour les tester",
+      "resume": "Dans son programme « Claude Conjectures », Anthropic publie des centaines d'hypothèses de biologie produites par des agents qui épluchent articles et données brutes et analysent des segments d'ADN jusqu'à 64 000 lettres. Elle propose 120 000 $ aux chercheurs qui les testeront. Elle veut ainsi savoir si les LLM peuvent initier et guider la découverte scientifique.",
+      "pourquoi": "Un test grandeur nature des agents IA appliqués à la recherche scientifique.",
+      "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+      "date": "2026-12-17T18:39:41+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Arm et Anthropic étendent un standard pour que des agents IA pilotent des appareils industriels",
+      "resume": "Arm, Anthropic et le Janelia Research Campus étendent le Model Hardware Standard (MHS) à la robotique et à l'automatisation industrielle. Ce standard, indépendant du modèle, permet à des agents IA de découvrir et piloter des appareils de fabricants différents sur un réseau. AWS, Infineon et Universal Robots le testent, avec une publication open source prévue au premier semestre 2027.",
+      "pourquoi": "À suivre si vous reliez des agents à du matériel réel.",
+      "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+      "date": "2026-12-17T17:41:20+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "Go 1.28 : notes de version provisoires, builds environ 20 % plus rapides",
+      "resume": "Les notes provisoires de Go 1.28, prévue pour février 2027, annoncent des builds environ 20 % plus rapides, des littéraux composites au type omis, de nouveaux paquets simd, un sync.Counter et des limites de taille de formulaires pour net/http. Elles ajoutent aussi une signature ML-DSA-44 requise pour sum.golang.org et un port wasm32. Go 1.28 sera la dernière version compatible avec macOS 13.",
+      "pourquoi": "Un aperçu utile pour préparer vos pipelines Go, y compris le CI sur macOS 13.",
+      "url": "https://go.dev/doc/go1.28",
+      "date": "2026-12-17T17:08:18+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50938897",
+        "points": 197,
+        "comments": 78
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "OpenCode 2.6.0 abandonne Electron pour Rune, un runtime en Rust",
+      "resume": "La version 2.6.0 d'OpenCode fait passer l'application de bureau et l'interface web d'Electron et SolidJS à Rune, un runtime en Rust, avec des installeurs plus petits. OpenCode revendique jusqu'à 100 fois plus de vitesse, un chiffre non vérifié. Elle ajoute des sous-agents à deux niveaux, de la compaction automatique et des plugins GUI expérimentaux, avec des changements incompatibles pour les plugins.",
+      "pourquoi": "Intéressant si vous utilisez OpenCode au quotidien.",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "date": "2026-12-17T15:01:06+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50936753",
+        "points": 897,
+        "comments": 517
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Mojo 1.3.0 ajoute enums, unions et instruction guard",
+      "resume": "Mojo 1.3.0 introduit les enums et unions avec filtrage par match, l'instruction guard, plusieurs clauses except typées et l'inférence de types des lambdas. Attention : String.find() et rfind() renvoient désormais un Optional[Int] au lieu de -1, et les cas d'Optional deviennent .some et .none.",
+      "pourquoi": "À lire avant de mettre à jour : certains changements cassent du code sans erreur de compilation.",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "date": "2026-12-17T19:00:41+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50940786",
+        "points": 135,
+        "comments": 46
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Unreal Engine 5.9 est disponible, avec davantage d'outils de création assistée par IA",
+      "resume": "Epic publie Unreal Engine 5.9 alors qu'une 5.9 n'était pas prévue : la version 6 apporte des changements trop importants et le planning a été modifié. Developpez cite une liste non exhaustive de nouveautés, avec beaucoup de possibilités de création assistée par IA.",
+      "pourquoi": "À regarder si vous développez sur Unreal et attendez la version 6.",
+      "url": "https://jeux.developpez.com/actu/390212/La-version-5-9-du-moteur-de-jeux-video-Unreal-Engine-est-disponible-avec-beaucoup-de-possibilites-de-creation-assiste-par-IA/",
+      "date": "2026-12-17T08:54:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "systemd 263 : premier composant en Rust et isolation renforcée des services",
+      "resume": "systemd 263 introduit son premier composant en Rust, systemd-keyring-setup (expérimental), et ajoute la directive Tags= pour les règles Polkit. Il durcit les espaces de noms de montage et corrige le /run resté inscriptible avec ProtectSystem=strict. journalctl est environ 1,7 fois plus rapide avec 100 fichiers journaux.",
+      "pourquoi": "Utile si vous durcissez vos services avec les options systemd ; Rust reste optionnel à la compilation.",
+      "url": "https://linuxiac.com/systemd-263-released-with-its-first-rust-written-component/",
+      "date": "2026-12-17T16:14:43+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "NTFS-3G 2026.12 corrige un bug de corruption de données",
+      "resume": "NTFS-3G 2026.12 corrige deux régressions sur les fichiers compressés, dont une peut corrompre des données. Les développeurs demandent à tous les utilisateurs de mettre à jour.",
+      "pourquoi": "À mettre à jour si vous montez des partitions NTFS sous Linux.",
+      "url": "https://linuxiac.com/ntfs-3g-2026-12-fixes-data-corruption-bug-users-urged-to-upgrade/",
+      "date": "2026-12-17T20:15:18+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Ars Technica",
+      "titre": "TikTok condamné à 2 milliards de dollars d'amende dans l'UE, la plus lourde sous le DSA",
+      "resume": "TikTok écope d'une amende de 2 milliards de dollars sous le Digital Services Act, la plus élevée à ce jour. BleepingComputer précise qu'elle vise un design addictif. TikTok prévoit de faire appel.",
+      "pourquoi": "Montre que le DSA a désormais des conséquences financières lourdes.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "date": "2026-12-17T18:46:25+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Korben",
+      "titre": "Anna's Archive, coupée de ses serveurs, annonce sa probable fin",
+      "resume": "Selon Korben, la bibliothèque parallèle Anna's Archive, coupée de ses serveurs, annonce sa fin probable. Les dons ne seront pas remboursés et une clé PGP doit authentifier toute annonce officielle.",
+      "pourquoi": "Méfiez-vous des faux sites ou annonces : seule la clé PGP fait foi.",
+      "url": "https://korben.info/annas-archive-fermeture.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-17T07:04:27+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Hacker News",
+      "titre": "Canada : l'adoption du projet de loi C-22 fait réagir, Open Media parle d'« erreur générationnelle »",
+      "resume": "Open Media qualifie l'adoption du projet de loi C-22 d'« erreur générationnelle ». Le fil Hacker News associé (1 426 points) renvoie vers d'autres discussions, dont l'une indique que Windscribe quitte le Canada.",
+      "pourquoi": "Le débat sur l'accès légal aux données touche les services de VPN et de confidentialité.",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "date": "2026-12-17T14:24:52+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50936183",
+        "points": 1426,
+        "comments": 395
+      }
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "World of Warcraft: Forever ajoute un mode Hardcore début 2027",
+      "resume": "Blizzard ajoutera à World of Warcraft: Forever un mode Hardcore, avec mort définitive, option solo autonome et titres dédiés pour les joueurs qui oseront viser le niveau 60. Il arrive début 2027.",
+      "pourquoi": "Pour les joueurs qui veulent un défi plus risqué.",
+      "url": "https://www.gamekult.com/actualite/world-of-warcraft-forever-passe-en-mode-extreme-hardcore-debut-2027-3050873578.html",
+      "date": "2026-12-18T06:21:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "GTA 6 signe le plus gros lancement de l'histoire aux États-Unis",
+      "resume": "Selon le rapport Circana de novembre, GTA 6 est le jeu le plus vendu du mois et de toutes les sorties de 2026 aux États-Unis. C'est aussi le plus gros lancement de jeu vidéo de l'histoire du pays en dollars de ventes.",
+      "pourquoi": "Un repère pour le marché du jeu vidéo en 2026.",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
+      "date": "2026-12-17T14:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Gothic 1 Remake dépasse le million d'exemplaires vendus",
+      "resume": "THQ Nordic et Alkimia Interactive annoncent que Gothic 1 Remake s'est vendu à plus d'un million d'exemplaires dans le monde. Les équipes promettent de nouveaux patchs et des mises à jour majeures.",
+      "pourquoi": "Bonne nouvelle pour les fans de RPG classiques remis au goût du jour.",
+      "url": "https://www.gamekult.com/actualite/c-est-un-peu-le-succes-inattendu-de-l-annee-gothic-remake-atteint-le-million-d-exemplaires-vendus-3050873568.html",
+      "date": "2026-12-17T11:43:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "Marathon aura une édition de démarrage gratuite en mars 2027",
+      "resume": "Bungie proposera en mars 2027 une version allégée et gratuite de Marathon, pour faciliter l'arrivée de groupes d'amis. Mars apportera aussi la mise à jour « Evolved », avec une nouvelle zone et des changements de progression.",
+      "pourquoi": "L'occasion d'essayer le jeu sans l'acheter.",
+      "url": "https://www.rockpapershotgun.com/marathons-getting-a-free-starter-edition-next-year-as-bungie-continue-trying-to-make-it-easier-to-get-your-mates-into-running",
+      "date": "2026-12-17T12:49:50+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Time Extension",
+      "titre": "Falcom annonce les remakes de Trails in the Sky the 3rd et Trails from Zero",
+      "resume": "Nihon Falcom a annoncé deux remakes de la série Legend of Heroes (Trails in the Sky the 3rd et Trails from Zero) en plus d'un nouvel épisode, The Legend of Heroes: Trails Beyond the Horizon II.",
+      "pourquoi": "Pour les amateurs de J-RPG.",
+      "url": "https://www.timeextension.com/news/2026/12/falcom-announces-remakes-of-legend-of-heroes-games-trails-in-the-sky-the-3rd-and-trails-from-zero",
+      "date": "2026-12-17T11:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Hyper Valley, un shoot'em up de type caravan pour Sega Master System",
+      "resume": "Bad Computer, auteur de homebrews pour Master System comme Razing Core, Frontier Force et Blast Arena, présente Hyper Valley, un shmup vertical inspiré du Final Soldier de Hudson Soft. L'article le dit disponible sur itch.io.",
+      "pourquoi": "Un homebrew récent pour une console de 1986.",
+      "url": "https://www.timeextension.com/news/2026/12/hyper-valley-is-a-new-caravan-like-shmup-for-the-sega-master-system-inspired-by-hudson-softs-final-soldier",
+      "date": "2026-12-17T16:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Vitor Vilela, hacker SNES : « l'IA a tout rendu moins spécial »",
+      "resume": "Le Brésilien Vitor Vilela, connu pour ses ROM hacks SNES basés sur la puce SA-1 (Gradius III, Axelay, Super Castlevania IV), regrette l'évolution de la scène homebrew. Il dit que les gens verront une technique de 2014 et diront qu'Opus peut le faire aujourd'hui.",
+      "pourquoi": "Un témoignage sur l'effet de l'IA sur la bidouille rétro.",
+      "url": "https://www.timeextension.com/news/2026/12/ai-made-everything-feel-not-special-anymore-legendary-snes-hacker-vitor-vilela-laments-the-state-of-homebrew-coding",
+      "date": "2026-12-17T10:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Gamekult",
+      "titre": "Rand Miller, cocréateur de Myst et Riven, prend sa retraite",
+      "resume": "Rand Miller annonce sa retraite à un mois de ses 68 ans, après près de 40 ans de carrière. Il confie l'avenir du studio Cyan à ses successeurs.",
+      "pourquoi": "Fin d'une époque pour l'aventure en point and click.",
+      "url": "https://www.gamekult.com/actualite/40-ans-plus-tard-rand-miller-prend-sa-retraite-et-confie-l-avenir-du-studio-de-myst-et-riven-a-ses-successeurs-3050873572.html",
+      "date": "2026-12-17T15:50:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Starliner-1 : lancement visé le 19 janvier",
+      "resume": "La NASA vise le 19 janvier pour Starliner-1, mission sans équipage vers la Station spatiale internationale. Ce sera le premier lancement du Starliner depuis le 5 juin 2024.",
+      "pourquoi": "Repère de calendrier pour le retour de Starliner.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+      "date": "2026-12-18T00:04:09+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Première paire connue naine blanche et étoile ratée dans le système V3101 Cyg",
+      "resume": "Des astronomes ont découvert le premier couple d'une naine blanche, V3101 Cyg, et d'une étoile ratée jumelle. De tels systèmes étaient théorisés mais restaient introuvables.",
+      "pourquoi": "Une confirmation observationnelle d'une prédiction ancienne.",
+      "url": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
+      "date": "2026-12-17T11:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Évaluer un agent de code sans casser l'équipe : un protocole en 7 étapes",
+      "resume": "The Bearded Bear propose un protocole en 7 étapes : déclencheur écrit, bac à sable sans secret avec jeton canari, une seule variable à la fois, cinq tâches gelées tirées du dépôt avec tests cachés, mesure au chronomètre, durée bornée avec critères de sortie, et décision consignée dans un ADR avec retour arrière.",
+      "pourquoi": "Une grille prête à l'emploi pour tester un agent de code.",
+      "url": "https://the-bearded-bear.com/blog/evaluer-agent-code-equipe-protocole-pilote-bac-a-sable",
+      "date": "2026-12-18T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Kitten Red : compression proche de zlib -9 avec décompression de type LZ4",
+      "resume": "Kitten Red est une bibliothèque de compression sans perte en C99 sous licence BSD 2-Clause. Sur Silesia, son niveau 9 donne une sortie d'environ 1,5 % plus petite que zlib -9 et décompresse à 5,1 Go/s, mais compresse à 0,29 Mo/s. Les décodeurs optimisés ciblent x86 uniquement.",
+      "pourquoi": "Adapté au cas « compresser une fois, décompresser souvent ».",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "date": "2026-12-17T22:46:15+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50944081",
+        "points": 66,
+        "comments": 19
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Plugins pour un harnais d'agent DeepSeek : Kanban, Handoff, Sidecar et workflows YAML",
+      "resume": "Un développeur partage ses plugins pour un harnais d'agent DeepSeek : Kanban, Handoff, Sidecar et workflows YAML. L'extrait ne donne pas plus de détails.",
+      "pourquoi": "Des idées à reprendre pour outiller un agent de code.",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "date": "2026-12-17T22:30:17+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Une ROM Apple IIe compatible à 99 %, sous licence MIT et écrite sans copie",
+      "resume": "Le projet openii.gs propose une implémentation clean room de la ROM de l'Apple IIe, compatible à 99 % et sous licence MIT. La source rappelle que peu d'entreprises y étaient parvenues avant, la ROM devant gérer plus de 250 points d'entrée.",
+      "pourquoi": "Utile aux amateurs d'émulation et de matériel ancien.",
+      "url": "https://openii.gs/",
+      "date": "2026-12-17T14:31:16+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
