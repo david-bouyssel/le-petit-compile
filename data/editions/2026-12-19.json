@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-19",
+  "genere": "2026-12-19T08:03:08+01:00",
+  "une": {
+    "rubrique": "ia",
+    "source": "Google (blog)",
+    "titre": "Gemini Helium remplace Gemini Hydrogen : un modèle rapide et moins cher pour le code et les sous-agents",
+    "resume": "Google lance Gemini Helium, un modèle pensé pour les tâches à fort volume, les sous-agents parallèles et le travail quotidien. Au réglage de réflexion par défaut, il égale le meilleur score d'intelligence de Gemini Hydrogen avec plus de 40 % de jetons de sortie en moins. Dans les tests internes de code en direct de Google, il réduit les coûts estimés de 20 à 30 % et les développeurs annulent ses modifications 40 % moins souvent. Il est facturé 1,50 $ par million de jetons en entrée et 7,50 $ en sortie, avec une fenêtre de 1 million de jetons. Il est disponible dès maintenant dans l'API Gemini, Google AI Studio, Google Antigravity, l'application Gemini et, pour les abonnés AI Pro et Ultra, le mode IA de la Recherche Google.",
+    "pourquoi": "À tester comme sous-agent bon marché dans vos workflows de code, avec un modèle plus gros pour planifier.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "date": "2026-12-18T16:33:12+00:00",
+    "suite": false,
+    "hn": {
+      "url": "https://news.ycombinator.com/item?id=50953587",
+      "points": 662,
+      "comments": 547
+    }
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "LiteLLM Proxy : des failles critiques permettent de prendre le contrôle administrateur et de voler les clés des fournisseurs d'IA",
+      "resume": "Les mainteneurs de LiteLLM ont publié cinq avis de sécurité. Un appelant disposant d'une clé valide, quelle qu'elle soit, pourrait prendre le contrôle administrateur de la passerelle et lire les secrets qu'elle détient, dont les clés des fournisseurs d'IA et la clé maîtresse. LiteLLM est une passerelle d'IA open source placée entre les applications et les fournisseurs de modèles.",
+      "pourquoi": "À mettre à jour sans attendre si vous exposez un proxy LiteLLM, et à envisager de renouveler les clés qu'il stocke.",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "date": "2026-12-18T12:02:23+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Barracuda corrige une faille zero-day de l'Email Security Gateway exploitée par injection de commandes",
+      "resume": "Barracuda Networks a publié des correctifs pour une vulnérabilité de son Email Security Gateway (ESG) exploitée dans des attaques par injection de commandes. La CISA a aussi ajouté cette faille à son catalogue des failles exploitées, avec une faille de Ping Identity PingAM et une de Drupal Core.",
+      "pourquoi": "À appliquer immédiatement si vous exploitez une passerelle ESG, la faille étant déjà exploitée.",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "date": "2026-12-18T11:24:48+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "SonicWall : une faille critique de contournement d'authentification du SMA1000 est ciblée par des attaques",
+      "resume": "SonicWall avertit ses clients que des attaquants visent une faille critique de contournement d'authentification des appliances SMA1000, corrigée jeudi.",
+      "pourquoi": "À patcher en priorité si un SMA1000 sert d'accès distant à votre infrastructure.",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "date": "2026-12-18T09:16:32+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "VMware : Broadcom corrige 13 failles, dont trois critiques pouvant mener à l'exécution de code",
+      "resume": "Broadcom a publié des mises à jour pour 13 vulnérabilités touchant VMware ESX, vCenter, Workstation, Fusion et Remote Console. Trois sont de gravité critique et quatre des treize peuvent mener à l'exécution de code sur le système qui fait tourner le logiciel.",
+      "pourquoi": "Utile à vérifier si vous administrez des hyperviseurs VMware ou un vCenter.",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "date": "2026-12-18T05:18:19+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Quest Diagnostics : la fuite de données d'octobre touche environ 2,45 millions de personnes",
+      "resume": "Le laboratoire d'analyses Quest Diagnostics confirme que l'incident révélé en octobre a exposé des informations personnelles et médicales d'environ 2,45 millions de personnes.",
+      "pourquoi": "Illustre l'ampleur des fuites de données de santé chez les prestataires.",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "date": "2026-12-18T22:41:27+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Lobsters",
+      "titre": "Anthropic bloquera la recherche sur le pré-entraînement de LLM dès son prochain modèle Opus",
+      "resume": "Anthropic étend ses garde-fous sur l'usage de Claude pour la recherche en IA. À partir de son prochain modèle Opus, la recherche sur le pré-entraînement des grands modèles de langage sera bloquée. Depuis le lancement de Claude Fable 5.2, l'entreprise a aussi modifié l'entraînement de ses modèles publics pour ralentir leurs progrès en recherche sur les LLM. Le code et le machine learning sur des modèles autres que les LLM ne sont pas visés. Les blocages seront visibles et l'utilisateur pourra poursuivre sur un modèle Claude plus ancien.",
+      "pourquoi": "À connaître si vous utilisez Claude pour de la recherche ou de l'entraînement de modèles : certains travaux pourraient être bloqués.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "date": "2026-12-19T02:07:26+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50960304",
+        "points": 400,
+        "comments": 381
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "OpenAI remplace le mode vocal avancé par GPT-Live-1.2, qui traite la vidéo en direct",
+      "resume": "GPT-Live-1.2 remplace le mode vocal avancé de ChatGPT et traite la vidéo nativement : ChatGPT peut répondre en temps réel à ce que filme la caméra ou à un écran partagé. Quinze nouvelles voix arrivent et les développeurs accèdent à la vidéo en full-duplex via l'API.",
+      "pourquoi": "Ouvre la voie à des assistants multimodaux en direct intégrables via l'API.",
+      "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+      "date": "2026-12-18T17:43:37+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Perplexity lance « Perplexity for Engineering », des agents de code multi-modèles",
+      "resume": "Perplexity lance « Perplexity for Engineering », un ensemble d'agents de code indépendants du modèle utilisé, qui le placent face à Claude Code et à Codex d'OpenAI.",
+      "pourquoi": "Un concurrent de plus à comparer pour l'assistance au code en agent.",
+      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+      "date": "2026-12-18T10:39:24+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Google interdira aux agents IA l'accès à ses plateformes publicitaires dès janvier 2027",
+      "resume": "À partir de janvier 2027, Google interdira aux agents IA et aux navigateurs autonomes d'accéder à ses plateformes publicitaires sans autorisation. Ceux qui pilotent l'interface web de Google Ad Manager avec des outils tiers, des VM cloud ou des scripts devront passer par les API officielles.",
+      "pourquoi": "À anticiper si vos automatisations publicitaires passent par un navigateur piloté.",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "date": "2026-12-18T08:55:23+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Microsoft avance à fin 2027 sa date limite pour le chiffrement résistant au quantique",
+      "resume": "Microsoft ramène de 2029 à fin 2027 l'échéance pour faire migrer ses produits et services critiques vers un chiffrement résistant au quantique, en citant des constats récents selon lesquels l'IA peut trouver de nouvelles manières d'attaquer le chiffrement actuel. L'entreprise rejoint aussi la Post-Quantum Cryptography Alliance.",
+      "pourquoi": "Signal clair pour planifier votre propre migration vers la cryptographie post-quantique.",
+      "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+      "date": "2026-12-18T19:14:55+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "CockroachDB passe au développement à code source privé",
+      "resume": "Cockroach Labs annonce que les nouvelles versions de CockroachDB ne seront plus publiées dans son dépôt public, ce qui vaut aussi pour le moteur de stockage Pebble. La licence ne change pas et le dépôt existant reste en ligne mais ne sera plus maintenu. L'entreprise invoque la sécurité face à l'analyse assistée par IA et l'incertitude juridique autour du droit d'auteur.",
+      "pourquoi": "À prendre en compte si vous dépendez du code source de CockroachDB pour l'audit ou le débogage.",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "date": "2026-12-18T20:50:26+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50957123",
+        "points": 311,
+        "comments": 195
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "modulovalue",
+      "titre": "Trois bugs dans le parseur vérifié de Rattle, le nouveau langage d'Anthropic",
+      "resume": "Un développeur a trouvé trois bugs de syntaxe dans Rattle, un langage de type Rust d'Anthropic dont le parseur est formellement vérifié, publié en préversion de recherche avec l'assistant de preuve AnTT. Par exemple, un attribut placé devant un littéral de caractère dans un match fait rejeter le fichier, alors qu'avec un nombre il est accepté. Le parseur est conforme à sa spécification : c'est la spécification qui dit autre chose que ce que ses auteurs voulaient probablement.",
+      "pourquoi": "Rappelle qu'une preuve formelle garantit la conformité à la spécification, pas l'absence de bug de conception.",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "date": "2026-12-18T23:19:45+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50958822",
+        "points": 418,
+        "comments": 97
+      }
+    },
+    {
+      "rubrique": "linux",
+      "source": "OMG! Ubuntu",
+      "titre": "Linux Mint 27 « Adrien » est disponible, basée sur Ubuntu 26.04 LTS",
+      "resume": "Linux Mint 27 est sortie sur la base d'Ubuntu 26.04 LTS. Elle apporte de nouvelles applications de bureau et la prise en charge de Wayland dans la session Cinnamon.",
+      "pourquoi": "Utile si vous gérez des postes de dev sous Mint ou voulez tester Wayland avec Cinnamon.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/linux-mint-27-new-features",
+      "date": "2026-12-18T15:33:27+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Immich 4.0 : passkeys, aperçus HDR et plus de 200 services de notification",
+      "resume": "Immich 4.0, la gestion de photos auto-hébergée, ajoute l'authentification par passkey, les aperçus d'images HDR, FUTO Backups intégré et la prise en charge de plus de 200 services de notification.",
+      "pourquoi": "Une mise à niveau intéressante si vous auto-hébergez vos photos.",
+      "url": "https://linuxiac.com/immich-4-0-self-hosted-photo-manager-adds-passkeys-hdr-previews/",
+      "date": "2026-12-18T15:36:38+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Magnolia : une autorité de certification européenne prévoit des certificats TLS post-quantiques gratuits",
+      "resume": "Magnolia, une nouvelle autorité de certification européenne, prévoit d'offrir dans le monde entier des certificats TLS post-quantiques gratuits via le protocole ACME.",
+      "pourquoi": "À suivre si vous automatisez vos certificats avec ACME.",
+      "url": "https://linuxiac.com/europe-gets-its-own-lets-encrypt-alternative-for-the-post-quantum-era/",
+      "date": "2026-12-18T21:09:53+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "The Verge",
+      "titre": "FTC et DOJ : les « reverse acquihires » devront passer par un examen antitrust",
+      "resume": "La FTC et le DOJ publient une déclaration de politique indiquant que les opérations où une entreprise récupère talents et technologie d'une autre doivent encore être déclarées, ce qui vise les « reverse acquihires » courants chez les géants de la tech, notamment dans l'IA.",
+      "pourquoi": "Peut freiner les rachats déguisés de start-ups d'IA.",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "date": "2026-12-18T22:37:33+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Korben",
+      "titre": "Just the Links : l'extension de l'EFF qui retire les résumés IA de Google et Bing",
+      "resume": "L'EFF publie une extension libre qui retire les résumés IA de Google et de Bing en modifiant l'adresse de recherche. Côté Google, l'astuce n'a rien d'officiel.",
+      "pourquoi": "Pratique pour retrouver des résultats de recherche classiques.",
+      "url": "https://korben.info/eff-just-the-links-resumes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-18T14:24:19+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "007 First Light aura une suite, toujours développée par IO Interactive",
+      "resume": "007 First Light aura officiellement une suite. Amazon MGM Studios, détenteur de la licence James Bond, garde IO Interactive, le développeur de Hitman, à bord.",
+      "pourquoi": "Bonne nouvelle pour les amateurs d'infiltration à la Hitman.",
+      "url": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
+      "date": "2026-12-18T15:03:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Paradox : la direction impose l'IA générative à ses salariés",
+      "resume": "Chez Paradox Interactive, la direction a ouvertement menacé ses employés lors d'une réunion interne alors que la communauté du studio critique l'usage de l'IA générative. Selon Eurogamer, l'éditeur aurait introduit un mandat d'usage de l'IA générative pour les travaux futurs, après la découverte par des fans d'un usage maladroit dans un DLC récent.",
+      "pourquoi": "Illustre les tensions autour de l'IA générative dans l'industrie du jeu.",
+      "url": "https://www.gamekult.com/actualite/refuser-aura-des-consequences-chez-paradox-l-ia-generative-est-desormais-obligatoire-3050873588.html",
+      "date": "2026-12-18T17:03:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gematsu",
+      "titre": "Nintendo organise un Direct dédié au film The Legend of Zelda le 22 décembre",
+      "resume": "Nintendo tiendra un Direct consacré au film The Legend of Zelda le 22 décembre.",
+      "pourquoi": "À regarder pour les premières images du film.",
+      "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22",
+      "date": "2026-12-18T14:07:16+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Sony ne presse pas la PS6 : prix de la mémoire incertains et PS5 qui se vend bien",
+      "resume": "Selon Eurogamer, Sony ne se sent pas obligé de se précipiter vers la prochaine génération de consoles PlayStation, car les prix de la mémoire sont incertains et la PS5 se porte bien.",
+      "pourquoi": "Laisse entendre que la PS5 reste la plateforme de référence encore un moment.",
+      "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "date": "2026-12-18T17:55:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Numerama",
+      "titre": "BX3D : un moteur 3D expérimental tourne sur une vraie NES, avec l'aide de l'IA",
+      "resume": "Un développeur présente BX3D, un moteur graphique expérimental capable d'afficher des environnements en 3D sur une véritable NES. Cette prouesse a été rendue possible avec l'aide de l'intelligence artificielle.",
+      "pourquoi": "Exemple concret d'IA utilisée pour de la bidouille sur matériel de 40 ans.",
+      "url": "https://www.numerama.com/tech/2404121-40-ans-apres-sa-sortie-la-nes-fait-tourner-un-jeu-en-3d-avec-laide-de-gpt-6-3-astra.html",
+      "date": "2026-12-18T14:40:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Anbernic RG 47G1 : une console d'émulation verticale sous Snapdragon G1, à partir de 150 $",
+      "resume": "Anbernic dévoile la RG 47G1, une console d'émulation verticale sous Android avec un processeur Qualcomm Snapdragon G1, un écran 4,7 pouces en 4:3 à 120 Hz et un refroidissement actif. Elle sort le 19 décembre à partir de 150 $, avec 10 $ de remise les 72 premières heures.",
+      "pourquoi": "Une option de plus pour l'émulation portable.",
+      "url": "https://www.timeextension.com/news/2026/12/the-nostalgic-anbernic-rg-47g1-launches-tomorrow-december-19-priced-from-usd150",
+      "date": "2026-12-18T09:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Starship Flight 16 : double tentative de récupération des deux étages prévue le 20 décembre",
+      "resume": "SpaceX lancera ce week-end le dernier vol d'essai de Starship de l'année, le Flight 16, prévu le dimanche 20 décembre depuis Starbase au Texas, au plus tôt vers 16 h EST (21 h GMT). L'entreprise tentera de nouveau de récupérer les deux étages de la fusée.",
+      "pourquoi": "Un rendez-vous à suivre si vous aimez le spatial.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+      "date": "2026-12-18T20:51:42+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Un signal radio mystérieux de l'étoile GJ 725A pourrait trahir une planète cachée",
+      "resume": "LOFAR a détecté un signal radio venant d'un système situé à environ 11,5 années-lumière, autour de la naine rouge GJ 725A, qui abrite déjà au moins une super-Terre d'environ trois masses terrestres. Le signal pourrait indiquer une planète supplémentaire.",
+      "pourquoi": "Piste pour détecter des exoplanètes par leurs signaux radio.",
+      "url": "https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet",
+      "date": "2026-12-18T13:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Hebe : une galaxie quasi vierge repérée par le JWST pourrait abriter les premières étoiles",
+      "resume": "Les astronomes se rapprochent peut-être des premières étoiles, nées 100 à 200 millions d'années après le Big Bang, grâce à Hebe, une galaxie quasi vierge observée telle qu'elle était 440 millions d'années après le Big Bang. Découverte en 2024 par le JWST, elle serait probablement remplie d'étoiles de première génération.",
+      "pourquoi": "Avancée vers l'observation des toutes premières étoiles.",
+      "url": "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars",
+      "date": "2026-12-18T19:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "SkyFall : des rotors d'hélicoptères martiens testés en soufflerie par la NASA",
+      "resume": "La NASA a testé en soufflerie des prototypes de rotors des hélicoptères de la mission nucléaire SkyFall pour la fine atmosphère martienne. Si tout va bien, SkyFall partirait en 2028 et larguerait trois hélicoptères en 2030.",
+      "pourquoi": "Prolonge la lignée d'Ingenuity avec trois engins.",
+      "url": "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video",
+      "date": "2026-12-18T21:00:00+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
