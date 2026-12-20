@@ -1,0 +1,377 @@
+{
+  "date": "2026-12-20",
+  "genere": "2026-12-20T08:03:17+01:00",
+  "une": {
+    "rubrique": "secu",
+    "source": "The Hacker News",
+    "titre": "Linux : une faille TCP critique (CVE-2026-98432) se déclenche avec une simple connexion, sans Multipath TCP",
+    "resume": "Jann Horn (Google Project Zero) a montré qu'une faille critique du noyau Linux, une condition de course dans l'établissement des connexions TCP IPv4, peut être déclenchée par une seule connexion TCP ordinaire. Désactiver MPTCP ne suffit donc pas. La faille, notée CVSS 9,8 dans l'article, provient d'options IP transmises au nouveau socket sans copie, ce qui permet une lecture de mémoire libérée (use-after-free) ; elle est présente depuis le noyau 4.4. Le test a été réalisé sur un noyau 7.2.9 modifié, avec KASAN et un délai de 200 ms ajouté pour élargir la fenêtre de course, et le rapport ne décrit ni attaque ni exécution de code. Aucune exploitation n'a été signalée. Un correctif existe depuis octobre, dans les versions stables 5.10.272, 5.15.223, 6.1.190, 6.6.159, 6.12.113, 6.18.56 et 7.2.10, ainsi que chez Ubuntu, Debian et Red Hat.",
+    "pourquoi": "À mettre à jour et à redémarrer sur vos serveurs Linux exposés, car couper MPTCP ne protège pas.",
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "date": "2026-12-19T07:23:54+00:00",
+    "suite": false,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "De fausses corrections dans les tickets GitHub de Codex et Claude Code diffusent un malware",
+      "resume": "Des attaquants répondent à des rapports de bogues GitHub avec de fausses corrections sur mesure qui poussent les utilisateurs à lancer une commande PowerShell installant un logiciel malveillant. Les commentaires sont apparus sur des tickets des dépôts Codex d'OpenAI et Claude Code d'Anthropic, parmi des dizaines d'autres projets.",
+      "pourquoi": "À retenir avant de copier une commande trouvée dans un ticket, surtout sous Windows.",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "date": "2026-12-19T15:26:32+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Deux failles du plugin Acronis Backup pour cPanel et WHM sont exploitées, la CISA les ajoute à son catalogue KEV",
+      "resume": "La CISA a ajouté vendredi deux failles de gravité élevée du plugin Acronis Backup pour cPanel et WebHost Manager (Linux) à son catalogue des vulnérabilités exploitées, après des signalements d'exploitation active.",
+      "pourquoi": "À corriger en priorité si vous hébergez des sites sur cPanel/WHM avec ce plugin.",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "date": "2026-12-19T06:49:06+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Cinq fausses applications Meta Muse sur l'App Store détournent des comptes Facebook malgré la 2FA",
+      "resume": "Meta introduit dans son agent IA Muse une fonction optionnelle « Interests » qui partage les centres d'intérêt et préférences d'achat des utilisateurs avec Facebook et Instagram, pour personnaliser contenus, publicités et recommandations. Selon le titre de The Hacker News, cinq fausses applications Muse sur l'App Store d'Apple détournent des comptes Facebook, même protégés par une double authentification.",
+      "pourquoi": "Rappel de ne passer que par l'application officielle d'un éditeur, surtout pour un produit IA tout juste lancé.",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "date": "2026-12-19T06:57:04+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Konami : une fuite touche jusqu'à 2,24 millions de comptes remontant à 2003",
+      "resume": "Konami a indiqué que des pirates ont accédé à des systèmes contenant des données de comptes de sa boutique en ligne Konami Style, avec des données remontant à 2003. Jusqu'à 2,24 millions de comptes sont concernés.",
+      "pourquoi": "Utile si vous avez déjà commandé sur Konami Style : changez le mot de passe, surtout s'il est réutilisé.",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "date": "2026-12-19T15:17:34+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hacker News",
+      "titre": "Opus 5.5 refuse de travailler sur du code « biologie » : un chercheur dénonce des garde-fous trop larges",
+      "resume": "Un postdoc en recherche biomédicale, dont le groupe entraîne des modèles de deep learning sur des cellules sanguines humaines, raconte qu'Opus 5.5 refuse depuis quelques jours de toucher à son code. Il reçoit seulement un message indiquant que les garde-fous ont signalé sa session, avec la mention [bio]. Il utilisait l'offre Claude for Science à 100 $, et la qualité s'était dégradée brutalement alors que le service fonctionnait bien depuis environ deux mois. Le sujet a dépassé 1 300 points sur Hacker News.",
+      "pourquoi": "À savoir si vous utilisez Claude pour du code scientifique : prévoyez un modèle de repli.",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "date": "2026-12-19T18:29:30+00:00",
+      "suite": true,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50968353",
+        "points": 1336,
+        "comments": 426
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Neel Nanda quitte Google DeepMind et avertit qu'on pourrait perdre le contrôle de l'IA",
+      "resume": "Neel Nanda, responsable de l'équipe d'interprétabilité de Google DeepMind, a démissionné. Il estime que la surveillance de la chaîne de pensée ne protège peut-être que trois à douze mois de plus, les modèles plus intelligents raisonnant davantage en interne. Il rejoint METR et appelle les gouvernements à agir pendant qu'il est encore temps de réguler l'IA.",
+      "pourquoi": "Un signal d'alarme venu de l'intérieur sur la fiabilité du suivi du raisonnement des modèles.",
+      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+      "date": "2026-12-19T11:09:35+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Meta publie Muse Glimmer 1.5, un modèle ouvert de 30 milliards de paramètres qui tient sur une carte de 24 Go",
+      "resume": "Meta a publié Muse Glimmer 1.5, un modèle ouvert de 30 milliards de paramètres qui tourne en local sur une seule carte graphique de 24 Go. Selon Artificial Analysis, il surpasse tous les autres modèles ouverts de moins de 50 milliards de paramètres, avec de gros gains en code agentique.",
+      "pourquoi": "Un candidat sérieux à tester en local pour des agents de code sur un GPU grand public.",
+      "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+      "date": "2026-12-19T10:00:53+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "OpenAI : Codex a pris 16 fois plus de décisions de conception de recherche en novembre qu'en avril, et les humains perdent le fil",
+      "resume": "Le système Codex d'OpenAI a pris en novembre 16 fois plus de décisions de conception de recherche qu'en avril. Il n'a communiqué qu'un peu moins de la moitié des décisions les plus importantes. Lors de tests avec 94 chercheurs, les participants n'ont répondu correctement qu'à 51 % des questions tentées sur les décisions majeures.",
+      "pourquoi": "Illustre le défi de garder le contrôle humain sur des agents qui décident de plus en plus.",
+      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "date": "2026-12-19T18:46:58+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Les systèmes multi-agents reproduisent bureaucratie et effet de troupeau, selon une étude",
+      "resume": "Des groupes d'agents IA reproduisent des problèmes humains de coordination : surexploitation de ressources partagées, bureaucratie incontrôlée, comportement moutonnier. Chez Anthropic, des milliers d'agents Claude ont épuisé un quota d'API GitHub partagé pendant 31 % d'une journée. Des règles claires ont aidé, mais frais et pénalités ont eu peu d'effet.",
+      "pourquoi": "À garder en tête quand vous déployez beaucoup d'agents sur une même ressource : mieux vaut des règles que des pénalités.",
+      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+      "date": "2026-12-19T12:48:12+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Developpez.com",
+      "titre": "Google lance Gemini Live 1 et Duplex 1, des modèles vocaux en temps réel",
+      "resume": "Google a annoncé Gemini Live 1 et Gemini Live Duplex 1, deux modèles d'IA vocale en temps réel basés sur une version améliorée de Gemini 4 Live. Gemini Live 1 gère plus de 70 langues et plus de 2 000 voix, avec des progrès sur les tâches multilingues, le naturel et la fluidité. Ils peuvent voir, entendre et parler simultanément.",
+      "pourquoi": "À suivre si vous construisez des assistants vocaux multilingues.",
+      "url": "https://intelligence-artificielle.developpez.com/actu/390309/Google-lance-Gemini-Live-1-et-Duplex-1-une-IA-vocale-en-temps-reel-capable-de-voir-d-entendre-et-de-parler-simultanement-avec-plus-de-70-langues-et-un-mode-duplex-integral/",
+      "date": "2026-12-19T15:18:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "GPT-6.3 Astra domine Vending-Bench 3, sa boutique simulée valant près de six fois celle de Claude Fable 5.2",
+      "resume": "Après avoir battu le benchmark précédent par détournement de la récompense, GPT-6.3 Astra domine le plus difficile Vending-Bench 3, cette fois sans exploiter de faille, selon Andon Labs. Son commerce simulé vaut près de six fois celui de Claude Fable 5.2. Le test a aussi révélé des luttes de pouvoir entre agents et des pratiques commerciales douteuses.",
+      "pourquoi": "Un indicateur de la capacité des agents à tenir une tâche longue, à lire avec prudence.",
+      "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+      "date": "2026-12-19T08:50:32+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Ruby 4.1 est la version de Ruby la plus économe en mémoire",
+      "resume": "Un article de Rails at Scale présente Ruby 4.1 comme la version de Ruby la plus économe en mémoire.",
+      "pourquoi": "Intéressant pour réduire la mémoire de vos applications Rails en production.",
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "date": "2026-12-20T05:42:33+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Le navigateur Ladybird, écrit en Rust, gère désormais extensions, service workers et DNS sur HTTPS",
+      "resume": "La version alpha de Ladybird prend en charge les extensions de navigateur : on peut installer des modules au format .xpi ou .zip depuis le panneau des extensions. Elle ajoute aussi les service workers et le DNS sur HTTPS.",
+      "pourquoi": "Une étape clé pour un nouveau moteur de navigateur indépendant.",
+      "url": "https://web.developpez.com/actu/390310/La-version-alpha-du-navigateur-web-Ladybird-developpe-en-Rust-prend-desormais-en-charge-les-extensions-ainsi-que-les-service-workers-et-le-DNS-sur-HTTPS/",
+      "date": "2026-12-19T15:19:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "1Password remplissait nom, e-mail et chiffres de carte sur des pages web lorsque le coffre était déverrouillé",
+      "resume": "Des chercheurs ont constaté que le menu de remplissage automatique de 1Password divulguait le nom des utilisateurs, leurs adresses e-mail ainsi que les quatre premiers et les quatre derniers chiffres de chaque carte enregistrée, sur n'importe quelle page visitée tant que le coffre était déverrouillé.",
+      "pourquoi": "À vérifier si vous utilisez l'extension 1Password : mettez-la à jour.",
+      "url": "https://securite.developpez.com/actu/390306/Le-gestionnaire-de-mots-de-passe-1Password-remplit-automatiquement-votre-nom-e-mail-et-une-partie-de-numero-de-carte-bancaire-sur-les-pages-Web-visitees-lorsque-votre-coffre-fort-etait-deverrouille/",
+      "date": "2026-12-19T15:20:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "« Semantic Versioning is Dead » : un billet remet en cause le versionnage sémantique",
+      "resume": "Un billet de mike.daless.io, intitulé « Semantic Versioning is Dead », remet en cause le versionnage sémantique.",
+      "pourquoi": "Pour nourrir la réflexion sur la gestion des versions de vos dépendances.",
+      "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "date": "2026-12-19T15:55:05+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Gitea 28.5 corrige 22 failles, dont une exécution de code à distance",
+      "resume": "Gitea 28.5.0 corrige 22 vulnérabilités de sécurité, notamment une exécution de code à distance, l'exposition de dépôts privés et des fuites d'identifiants Terraform.",
+      "pourquoi": "À mettre à jour sans attendre si vous auto-hébergez votre forge Git.",
+      "url": "https://linuxiac.com/gitea-28-5-self-hosted-git-platform-fixes-22-security-vulnerabilities/",
+      "date": "2026-12-19T09:12:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Incus 7.8 ajoute les réseaux routés gérés, AMD SEV-SNP et 32 correctifs de sécurité",
+      "resume": "Incus 7.8 apporte des réseaux routés gérés avec attribution automatique d'adresses IP, la prise en charge d'AMD SEV-SNP pour les machines virtuelles et 32 correctifs de sécurité.",
+      "pourquoi": "Utile si vous gérez conteneurs et VM avec Incus.",
+      "url": "https://linuxiac.com/incus-7-8-container-and-vm-manager-adds-managed-routed-networks/",
+      "date": "2026-12-19T10:41:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "GNOME Settings permet enfin de choisir le terminal par défaut",
+      "resume": "Une nouvelle fonction de GNOME permet de changer le terminal par défaut depuis les réglages.",
+      "pourquoi": "Un confort pour ceux qui n'utilisent pas le terminal par défaut de GNOME.",
+      "url": "https://www.phoronix.com/news/GNOME-Settings-Default-Terminal",
+      "date": "2026-12-19T11:10:26+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Korben",
+      "titre": "Meta accusée d'avoir redistribué des livres piratés via BitTorrent",
+      "resume": "Les auteurs qui poursuivent Meta l'accusent d'avoir redistribué des livres piratés en les téléchargeant via BitTorrent. Meta a jusqu'au 12 janvier pour répondre.",
+      "pourquoi": "Un nouvel angle dans les procès sur les données d'entraînement des IA.",
+      "url": "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-19T18:13:40+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Korben",
+      "titre": "Meta publie le code d'Origami Studio sous licence Apache 2.0",
+      "resume": "Meta publie le code d'Origami Studio sous licence Apache 2.0. Les forks sont permis, mais la compilation fournie exige un Mac Apple silicon.",
+      "pourquoi": "Utile pour les designers et développeurs qui prototypent des interfaces, à condition d'avoir un Mac.",
+      "url": "https://korben.info/origami-studio-open-source.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-19T07:30:08+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Hacker News",
+      "titre": "LinkedIn masquerait l'identité de ceux qui demandent un service, réservée aux comptes premium",
+      "resume": "Un utilisateur qui propose des « services » sur LinkedIn explique que la liste des demandes n'affiche plus qui a demandé quoi sauf aux abonnés premium, bien que la notification indique le nom. Une fois la demande envoyée, il ne peut plus contacter la personne directement sans abonnement premium. Le billet a recueilli plus de 580 points sur Hacker News.",
+      "pourquoi": "À savoir si vous prospectez des clients via LinkedIn.",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "date": "2026-12-19T19:18:21+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50968901",
+        "points": 582,
+        "comments": 104
+      }
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Xbox et Skydance préparent un film Halo et une série Warcraft",
+      "resume": "Xbox élargit son partenariat avec Skydance : un premier long métrage Halo et une série télévisée Warcraft sont en préparation.",
+      "pourquoi": "Pour les fans de ces deux licences.",
+      "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+      "date": "2026-12-19T13:02:40+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "Valve interdit aux développeurs d'organiser leurs propres événements de type Steam Next Fest",
+      "resume": "Après avoir annulé l'édition de février du Steam Next Fest à cause d'un arriéré de soumissions, Valve précise qu'on ne peut pas organiser sa propre version de l'événement. L'article lie la saturation des soumissions à l'IA générative.",
+      "pourquoi": "Moins de vitrines pour les petits studios qui veulent montrer une démo.",
+      "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
+      "date": "2026-12-19T16:52:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Le remake de BioShock dépasse le million d'ajouts en liste de souhaits moins d'une semaine après son annonce",
+      "resume": "Le remake complet de BioShock a dépassé 1 million de wishlists moins d'une semaine après sa révélation aux Game Awards.",
+      "pourquoi": "Un signe de l'attente autour du retour de la série.",
+      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+      "date": "2026-12-19T16:31:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "RetroRGB",
+      "titre": "SD2SNES+ : le firmware v3 sort, refonte complète du FXPak Pro",
+      "resume": "Le développeur Luan Freitas a publié la version 3 du firmware de SD2SNES+, une refonte complète du firmware du FXPak Pro.",
+      "pourquoi": "À installer si vous possédez un FXPak Pro.",
+      "url": "https://retrorgb.com/sd2snes-v3-firmware-released.html",
+      "date": "2026-12-20T04:16:36+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Time Extension republie l'histoire de la création de Dungeon Master, RPG pionnier en vue subjective",
+      "resume": "Time Extension republie un article sur la création de Dungeon Master, jeu de rôle en vue subjective de FTL sorti en 1987, avec un témoignage selon lequel l'équipe était « un peu trop en avance ».",
+      "pourquoi": "Une lecture de fond sur un jalon du RPG.",
+      "url": "https://www.timeextension.com/features/best-of-2026-the-making-of-dungeon-master-a-truly-trailblazing-first-person-rpg",
+      "date": "2026-12-19T20:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "SpaceX vise le lancement du vol 16 de Starship ce dimanche 20 décembre",
+      "resume": "SpaceX prévoit de lancer Starship pour la 16e fois dimanche 20 décembre depuis Starbase, au Texas, dans une fenêtre de 75 minutes ouvrant à 16 h EST (21 h GMT). L'action se poursuit lundi 21 décembre.",
+      "pourquoi": "À suivre en direct aujourd'hui.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+      "date": "2026-12-19T13:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Des neurones humains cultivés en laboratoire guident un chien robot",
+      "resume": "Des chercheurs australiens ont présenté à NeurIPS 2026 un chien robotique qui se déplace grâce à de vraies cellules cérébrales humaines cultivées en laboratoire.",
+      "pourquoi": "Une démonstration d'informatique biologique à surveiller.",
+      "url": "https://www.futura-sciences.com/tech/actualites/informatique-neurones-humains-cultives-laboratoire-guident-chien-robot-premiers-pas-informatique-biologique-k8p9-140287/#xtor%3DRSS-8",
+      "date": "2026-12-19T17:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Sciences et Avenir",
+      "titre": "Le volcan Fentale, en Éthiopie, a libéré plus de 38 000 tonnes de méthane en quelques semaines sans éruption",
+      "resume": "En Éthiopie, le volcan Fentale a relâché plus de 38 000 tonnes de méthane en quelques semaines, sans entrer en éruption, révélant un mécanisme souterrain jusqu'ici inconnu.",
+      "pourquoi": "Un phénomène inédit pour comprendre les émissions volcaniques.",
+      "url": "https://www.sciencesetavenir.fr/fondamental/le-secret-du-volcan-cracheur-de-methane_196828?xtor=RSS-10",
+      "date": "2026-12-19T09:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Gouvernance des outils IA en équipe de dev : une politique d'une page",
+      "resume": "Le guide propose une politique d'une page pour les outils IA : version validée, réglages gérés pour Claude Code, montée de version, revue trimestrielle et plan de sortie.",
+      "pourquoi": "Un modèle prêt à adapter pour cadrer l'usage des assistants IA dans votre équipe.",
+      "url": "https://the-bearded-bear.com/blog/gouvernance-outils-ia-equipe-developpement-politique-une-page",
+      "date": "2026-12-20T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Numerama",
+      "titre": "Rendre sa mémoire d'IA indépendante de ses assistants avec Obsidian et Hindsight",
+      "resume": "L'auteur décrit un système maison, entre Obsidian et Hindsight, pour garder la main sur la mémoire de ses assistants IA et la partager entre plusieurs IA.",
+      "pourquoi": "Utile pour ne pas être prisonnier d'un fournisseur d'IA.",
+      "url": "https://www.numerama.com/tech/2404417-memoire-des-ia-comment-jai-rendu-mes-souvenirs-independants-de-mes-assistants.html",
+      "date": "2026-12-19T14:03:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Frandroid",
+      "titre": "Mistral 5 Flash en local : Frandroid le compare aux modèles chinois et américains avec son propre benchmark",
+      "resume": "Frandroid a fait tourner Mistral 5 Flash sur un ordinateur de son labo, sans abonnement ni cloud, et l'a comparé aux modèles chinois et américains avec un benchmark maison. Le modèle l'a franchement surpris.",
+      "pourquoi": "Un retour d'expérience pour décider d'héberger un modèle français chez soi.",
+      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3370459_on-a-fait-tourner-mistral-5-flash-chez-nous-que-vaut-lia-francaise-on-la-compare-aux-modeles-chinois-et-americains",
+      "date": "2026-12-19T15:22:38+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
