@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-23",
+  "genere": "2026-12-23T08:10:00+01:00",
+  "une": {
+    "rubrique": "science",
+    "source": "Space.com",
+    "titre": "SpaceX réussit la première récupération complète d'une fusée orbitale : Super Heavy puis Starship rattrapés par la tour lors du vol 16",
+    "resume": "Le vol 16 de Starship a décollé lundi 21 décembre 2026 depuis Starbase, au Texas. Le booster Super Heavy a été rattrapé par les bras de la tour peu après le décollage, puis le vaisseau Ship 43 a subi le même sort mardi 22 décembre à 14h45 EST, après 22,5 heures de vol. C'est la première fois que les deux étages d'une fusée orbitale sont récupérés. Le vol a déployé 24 satellites Starlink de nouvelle génération ; c'était le cinquième vol de test de Starship en 2026 et le dernier de l'année. Elon Musk a déclaré que le vaisseau et le booster sont en bon état et seront réutilisés. Prochaines étapes évoquées : un premier lancement depuis la Floride (pad 39A) attendu fin janvier 2027 et une démonstration de transfert de propergol en orbite.",
+    "pourquoi": "Un jalon pour la réutilisation totale des lanceurs, qui conditionne les coûts d'accès à l'espace et les programmes lunaires.",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+    "date": "2026-12-22T11:00:00+00:00",
+    "suite": false,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Vercel retire 9 100 faux skills d'agents IA qui volaient des identifiants Windows",
+      "resume": "Des attaquants ont inondé le classement de skills.sh, le registre de Vercel, de milliers de skills d'agents IA malveillants. Ils servaient à installer un malware Windows qui vole données de navigateur, portefeuilles de cryptomonnaies et sessions Steam et Roblox. Vercel a retiré environ 9 100 de ces skills.",
+      "pourquoi": "À retenir avant d'installer un skill d'agent : vérifier la source plutôt que de se fier au classement.",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "date": "2026-12-22T16:32:08+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "PyMilvus 3.0.6 sur PyPI embarquait un voleur d'identifiants, diffusé via le pipeline de publication du projet",
+      "resume": "La version 3.0.6 de PyMilvus, le SDK Python de la base vectorielle Milvus, exécutait un voleur d'identifiants dès l'import du paquet. Il visait les identifiants cloud, les jetons de gestion de code, les variables d'environnement et les données d'authentification d'outils IA comme Claude Code ou Gemini CLI. Un commit malveillant ajouté à __init__.py a transité par le pipeline légitime ; la version est restée en ligne environ 30 minutes le 22 décembre. Selon SafeDep, une erreur dans le code a fait planter le malware avant l'exfiltration.",
+      "pourquoi": "Si vous avez installé la 3.0.6, repassez en 3.0.5, reconstruisez l'environnement et renouvelez les secrets exposés.",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "date": "2026-12-22T14:53:38+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Le W3C réinitialise tous les mots de passe après une intrusion via son validateur HTML",
+      "resume": "Un attaquant est entré dans le réseau du W3C par le Nu HTML Checker (GHSA-h42g-x9f9-rgvr, CVSS 9.8), où un schéma Schematron pouvait exécuter des commandes système sans authentification. Il est resté environ 32 heures et a copié les hachages de mots de passe des comptes, avec accès à des boîtes mail, dossiers de membres et code source. Le W3C ne signale aucune preuve d'abus à ce jour. Le correctif est la version 26.12.22 ; le validateur et cinq autres services restent hors ligne.",
+      "pourquoi": "À mettre à jour si vous auto-hébergez le Nu HTML Checker, et à changer tout mot de passe W3C réutilisé ailleurs.",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "date": "2026-12-22T17:42:41+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Demon Cookies : un kit d'hameçonnage contourne la MFA pour prendre des comptes Microsoft 365",
+      "resume": "ZeroBEC décrit Demon Cookies, un kit d'hameçonnage de type adversary-in-the-middle qui vole l'accès à des comptes Microsoft 365 malgré l'authentification multifacteur. Une campagne repérée le 11 décembre 2026 se faisait passer pour une demande de signature Adobe Sign.",
+      "pourquoi": "Rappelle de se méfier des demandes de signature inattendues, même avec la MFA activée.",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "date": "2026-12-22T17:31:20+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Click (ex-ClickDimensions) coupe sa plateforme après un abus des secrets d'application de clients",
+      "resume": "La plateforme d'automatisation marketing Click, anciennement ClickDimensions, s'est mise hors ligne par précaution après des signalements d'« abus non autorisé » des secrets d'application de ses clients. L'entreprise traite l'affaire en priorité et enquête sur une activité inhabituelle.",
+      "pourquoi": "Si vous utilisez Click, vérifiez et renouvelez les secrets d'application connectés à vos services.",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "date": "2026-12-22T02:26:28+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Sompo Japan Insurance : jusqu'à 27,57 millions d'enregistrements clients potentiellement exposés",
+      "resume": "Sompo Japan Insurance indique qu'un incident de cybersécurité révélé plus tôt en décembre peut avoir exposé jusqu'à 27,57 millions d'enregistrements de données clients.",
+      "pourquoi": "Une des plus grosses fuites du mois, à suivre si vous êtes client de l'assureur.",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "date": "2026-12-22T22:32:06+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Apple corrige une faille zero-day MobileBackup exploitée dans des attaques ciblées",
+      "resume": "Apple a publié des mises à jour de sécurité qui corrigent une faille zero-day de gravité élevée dans MobileBackup, exploitée dans des attaques « extrêmement sophistiquées » contre des appareils iOS.",
+      "pourquoi": "À installer sans attendre sur iPhone et iPad.",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "date": "2026-12-22T10:05:05+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "Ars Technica",
+      "titre": "Deux pirates présumés de ShinyHunters inculpés aux États-Unis",
+      "resume": "La justice américaine a rendu publique une mise en accusation visant deux pirates présumés de ShinyHunters, qui encourent des décennies de prison en cas de condamnation. Selon The Hacker News, l'acte concerne des piratages présumés de plus de 60 entreprises.",
+      "pourquoi": "Un coup porté à un groupe à l'origine de nombreuses fuites de données d'entreprises.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+      "date": "2026-12-22T19:55:05+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "HN (Claude)",
+      "titre": "Claude Opus 5.6 : 30 jours de rétention des données par défaut pour les clients self-serve de la Claude Platform",
+      "resume": "Anthropic précise que les données des clients self-serve de la Claude Platform utilisant Opus 5.6 sont conservées 30 jours par Anthropic ou le fournisseur cloud, sauf cas limités. Les offres grand public (y compris Claude Code) ne changent pas. Les entreprises peuvent obtenir la rétention zéro, ou adopter Enterprise Frontier Safeguards, où elles chiffrent et stockent elles-mêmes leurs données.",
+      "pourquoi": "À vérifier si vous branchez Opus 5.6 sur des données sensibles via l'API.",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "date": "2026-12-22T17:21:32+00:00",
+      "suite": true,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51009951",
+        "points": 644,
+        "comments": 273
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hacker News",
+      "titre": "Mistral lance Discovery, une équipe de recherche IA pour la science, avec Mistral 5 Flash et Nano",
+      "resume": "Mistral Discovery est une équipe et un partenariat dédiés à la découverte scientifique, avec le CNRS, l'Inria, le CERN, ASML et Samsung. Mistral affirme que Mistral 5 Flash (422 milliards de paramètres) a obtenu 42/42 à l'Olympiade internationale de mathématiques 2026 pour moins de 1 $. Flash et Nano ont chacun résolu 11 problèmes sur 12 au Putnam. Mistral publie méthodes, jeux de données et traces de raisonnement, et décrit des modèles ouverts assez légers pour un ordinateur portable.",
+      "pourquoi": "Des modèles ouverts et reproductibles à suivre pour les usages en local.",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "date": "2026-12-22T15:58:09+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51008586",
+        "points": 1440,
+        "comments": 290
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Anthropic : les agents IA assurent environ la moitié de son travail de recherche",
+      "resume": "Selon des données internes d'Anthropic rapportées par The Decoder, les agents IA traitent à peu près la moitié du travail de recherche, et la production de code par personne a été multipliée par 150. D'après le Financial Times, le laboratoire attend une auto-amélioration récursive dès l'été prochain et ralentit son prochain grand entraînement.",
+      "pourquoi": "Un indicateur concret de ce que les agents de code changent dans le travail d'ingénierie.",
+      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "date": "2026-12-22T19:28:55+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Google DeepMind",
+      "titre": "Google DeepMind : un agent de supervision de sécurité divise par près de 3 les injections de prompt sur Gemini",
+      "resume": "Google DeepMind a conçu un agent de supervision de sécurité qui réduit les injections de prompt d'environ un facteur trois sur Gemini.",
+      "pourquoi": "Piste utile si vous construisez des agents exposés à du contenu non fiable.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "date": "2026-12-22T14:30:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Kimi K3.2 Flash égale le modèle Pro en benchmark, mais consomme bien plus de tokens",
+      "resume": "Le Kimi K3.2 Flash de Moonshot obtient 43 points à l'Intelligence Index, comme le modèle Pro. Moonshot prévoit 0,30 $ par million de tokens en entrée, mais Flash génère en moyenne 277 000 tokens en sortie par tâche, ce qui réduit l'avantage de prix.",
+      "pourquoi": "Comparez le coût par tâche, pas seulement le prix au token.",
+      "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+      "date": "2026-12-22T14:12:59+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Developpez.com",
+      "titre": "Meta déploie Muse Network : les agents Muse peuvent collaborer entre eux",
+      "resume": "Meta lance Muse Network, qui permet à l'agent Muse d'un utilisateur de collaborer avec ceux de personnes de confiance pour comparer des agendas, transmettre des informations et assurer le suivi de tâches. Les utilisateurs choisissent avec qui se connecter.",
+      "pourquoi": "Un exemple de communication agent à agent grand public.",
+      "url": "https://intelligence-artificielle.developpez.com/actu/390376/Meta-deploie-Muse-Network-qui-permet-aux-assistants-IA-personnels-de-communiquer-directement-entre-eux-pour-coordonner-des-projets-collaborer-et-assurer-le-suivi-des-taches/",
+      "date": "2026-12-22T13:15:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Visual Studio Code 1.151 : environnements GitHub disponibles, automatisations d'agents IA en arrière-plan, Apple Container",
+      "resume": "Microsoft publie VS Code 1.151. La nouveauté principale est la disponibilité générale des environnements GitHub, qui permettent de partager ses machines de développement et de reprendre ses sessions d'agent IA depuis un autre appareil. La version ajoute des automatisations en arrière-plan pour les agents et la prise en charge d'Apple Container.",
+      "pourquoi": "Utile pour reprendre une session d'agent d'une machine à l'autre.",
+      "url": "https://visualstudio.developpez.com/actu/390387/Microsoft-annonce-Visual-Studio-Code-1-151-avec-la-disponibilite-generale-des-environnements-GitHub-des-automatisations-en-arriere-plan-pour-les-agents-IA-et-la-prise-en-charge-d-Apple-Container/",
+      "date": "2026-12-22T13:17:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Phoronix",
+      "titre": "Microsoft publie LiteBox 0.2, sa bibliothèque système en Rust pour le sandboxing",
+      "resume": "Microsoft sort une nouvelle version de LiteBox, bibliothèque système open source en Rust dédiée au sandboxing. Elle permet d'exécuter des programmes Linux non modifiés sous Windows et prend en charge le confidential computing, par exemple avec AMD SEV-SNP.",
+      "pourquoi": "À regarder pour isoler l'exécution de code non fiable.",
+      "url": "https://www.phoronix.com/news/Microsoft-LiteBox-0.2",
+      "date": "2026-12-22T22:53:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Ars Technica",
+      "titre": "Dirty Wrap : une faille du noyau Linux vieille de huit ans donne les droits root",
+      "resume": "Ars Technica rapporte une faille d'élévation de privilèges du noyau Linux baptisée Dirty Wrap, présente depuis décembre 2018 et qui permet à un attaquant d'obtenir les droits root. Elle s'ajoute à une série de vulnérabilités récentes du noyau.",
+      "pourquoi": "À corriger via les mises à jour du noyau de vos serveurs et conteneurs hôtes.",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "date": "2026-12-22T20:30:45+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Linux 7.3 désigné noyau LTS 2026, supporté jusqu'en octobre 2028",
+      "resume": "Linux 7.3 est officiellement désigné noyau à support long terme de l'année 2026. Le support est actuellement prévu jusqu'en octobre 2028.",
+      "pourquoi": "Le noyau de référence à viser pour des serveurs stables.",
+      "url": "https://linuxiac.com/linux-7-3-officially-confirmed-as-the-2026-lts-kernel/",
+      "date": "2026-12-22T19:38:39+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "The Verge",
+      "titre": "Google reconnaît que la recherche IA réduit le trafic vers les sites",
+      "resume": "Dans un billet de blog Google Cloud publié le 15 décembre puis supprimé, deux représentants de Google disaient que « bien moins de gens » cliquent vers les sources utilisées par les résumés IA. Le billet a été repéré par Search Engine Roundtable.",
+      "pourquoi": "Impacte directement la stratégie de visibilité de tout site web.",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "date": "2026-12-22T17:33:24+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "The Verge",
+      "titre": "Le navigateur Arc cesse officiellement ses services cette semaine",
+      "resume": "Arc, navigateur de The Browser Company développé pendant plus de cinq ans, s'arrête officiellement cette semaine. The Verge explique qu'il avait un public fidèle et que son héritage se retrouve dans d'autres navigateurs.",
+      "pourquoi": "Utile si vous utilisez encore Arc : il faut prévoir une alternative.",
+      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "date": "2026-12-22T02:38:09+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Numerama",
+      "titre": "The Legend of Zelda : le film en prises de vues réelles dévoile sa première bande-annonce",
+      "resume": "Nintendo a diffusé la première bande-annonce du film The Legend of Zelda en prises de vues réelles, couverte par de nombreux médias.",
+      "pourquoi": "Pour les fans de la série : premier aperçu du film.",
+      "url": "https://www.numerama.com/pop-culture/2406427-the-legend-of-zelda-les-6-choses-a-retenir-de-la-premiere-bande-annonce.html",
+      "date": "2026-12-22T15:17:55+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Mortal Shell 2 atteint le million de ventes",
+      "resume": "Mortal Shell 2 revendique un million de ventes. Gamekult souligne que le jeu corrige de nombreux défauts de son aîné.",
+      "pourquoi": "Un signal de succès pour les action-RPG exigeants.",
+      "url": "https://www.gamekult.com/actualite/c-est-le-million-de-ventes-pour-mortal-shell-2-3050873622.html",
+      "date": "2026-12-23T06:32:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gematsu",
+      "titre": "Hollow Knight: Silksong aura une extension gratuite, « Steelslayer », en 2027",
+      "resume": "Team Cherry annonce Steelslayer, une extension gratuite pour Hollow Knight: Silksong, qui sortira en 2027.",
+      "pourquoi": "Du contenu gratuit à prévoir pour les joueurs de Silksong.",
+      "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+      "date": "2026-12-23T05:19:19+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Epic Games retire Palworld de son store et annule la collaboration avec Fortnite",
+      "resume": "Trois jours après son arrivée sur l'Epic Games Store, Palworld en a été retiré, quelques heures avant une collaboration prévue avec Fortnite, qui a été annulée sans explication selon Gamekult.",
+      "pourquoi": "Un revirement inexpliqué à suivre.",
+      "url": "https://www.gamekult.com/actualite/nous-avons-fait-une-erreur-epic-games-retire-palworld-de-son-store-et-annule-la-collab-fortnite-sans-explication-3050873617.html",
+      "date": "2026-12-22T09:02:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Vimm's Lair piraté : les téléchargements remplacés par un faux « Installer-setup.exe »",
+      "resume": "Le site de ROMs Vimm's Lair a été piraté : tous ses téléchargements ont été remplacés par un faux fichier « Installer-setup.exe ». Il est recommandé de jeter tout téléchargement de ROM livré sous forme d'exécutable.",
+      "pourquoi": "Si vous avez téléchargé récemment, ne lancez aucun exécutable.",
+      "url": "https://www.timeextension.com/news/2026/12/popular-rom-sharing-website-vimms-lair-has-been-hacked",
+      "date": "2026-12-22T11:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Une cache de fichiers Nintendo PlayStation « historiquement importants » découverte sur un disque de Digital Pictures",
+      "resume": "Josh Fairhurst, ancien patron de Limited Run Games, annonce qu'une cache de fichiers liés à la Nintendo PlayStation a été trouvée sur un disque dur ayant appartenu à Digital Pictures (Night Trap, Sewer Shark). La trouvaille revient à Tyler Hogle de Screaming Villains. Selon l'article, elle fera avancer l'émulation et la recherche sur cette plateforme.",
+      "pourquoi": "Une pièce majeure pour la préservation de la console.",
+      "url": "https://www.timeextension.com/news/2026/12/a-cache-of-historically-significant-nintendo-playstation-files-has-been-discovered",
+      "date": "2026-12-22T10:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Sciences et Avenir",
+      "titre": "Le mystère de la pyramide du pharaon Sahourê résolu : la chambre funéraire retrouvée",
+      "resume": "La pyramide de Sahourê, deuxième roi de la Ve dynastie, est explorée depuis 2019 pour retrouver la chambre funéraire et la momie royale. Sciences et Avenir indique que la chambre funéraire a enfin été retrouvée.",
+      "pourquoi": "Une avancée archéologique après sept ans de recherches.",
+      "url": "https://www.sciencesetavenir.fr/archeo-paleo/la-chambre-funeraire-du-pharaon-sahoure-a-enfin-ete-retrouvee_197060?xtor=RSS-4",
+      "date": "2026-12-22T15:52:32+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Numerama",
+      "titre": "ISS : une boucle de refroidissement externe en panne, une sortie dans l'espace envisagée",
+      "resume": "L'une des deux boucles de refroidissement externes de l'ISS est tombée en panne le 21 décembre 2026. Les astronautes ne sont pas en danger et poursuivent leurs opérations, mais la réparation est impossible pour l'instant et nécessitera sans doute une sortie dans l'espace, selon la Nasa.",
+      "pourquoi": "Un incident technique à suivre sur la station.",
+      "url": "https://www.numerama.com/sciences/2406215-alerte-dans-liss-un-systeme-de-refroidissement-est-en-panne-et-on-ne-peut-pas-le-reparer-pour-linstant.html",
+      "date": "2026-12-22T13:35:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Bloquer une seule enzyme fait vivre des souris 17 % plus longtemps",
+      "resume": "Une enzyme hyperactive accélère le vieillissement : des souris dont elle est bloquée ont vécu 17 % plus longtemps, soit quatre mois de plus, et en meilleure forme, d'après Futura.",
+      "pourquoi": "Une piste de recherche, pour l'instant limitée à la souris.",
+      "url": "https://www.futura-sciences.com/sante/actualites/vieillissement-vieillissement-ciblant-seule-enzyme-ces-souris-agees-ont-vecu-4-mois-plus-meilleure-forme-k8p9-140411/#xtor%3DRSS-8",
+      "date": "2026-12-22T17:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Paraph : édition collaborative de Markdown auto-hébergée, façon Google Docs",
+      "resume": "Paraph est un projet open source présenté sur Show HN qui propose une collaboration de type Google Docs sur des documents Markdown, auto-hébergeable.",
+      "pourquoi": "Alternative à tester pour documenter en équipe sans service tiers.",
+      "url": "https://github.com/mr-karan/paraph",
+      "date": "2026-12-22T17:33:23+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Hacker News",
+      "titre": "UTM 5 apporte snapshots et VM jetables avec la virtualisation d'Apple",
+      "resume": "UTM 5 ajoute les snapshots et les machines virtuelles jetables via la virtualisation d'Apple. Une version 5.0.8 est publiée.",
+      "pourquoi": "Pratique pour tester des environnements sur Mac.",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "date": "2026-12-23T04:44:21+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51018472",
+        "points": 103,
+        "comments": 2
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Simon Willison",
+      "titre": "Datasette : utiliser les traces OpenTelemetry pour corriger une requête SQL lente",
+      "resume": "Dans la vidéo du jour du Datasette Advent, Alex Garcia utilise le support OpenTelemetry de Datasette pour repérer une requête SQL lente dans un tableau de bord sur 7 millions de vols, puis la corrige avec des index. Il présente les plugins datasette-otel-viewer, datasette-otel-otlp-exporter et datasette-otel-file-exporter.",
+      "pourquoi": "Une démo concrète d'observabilité appliquée à SQL.",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "date": "2026-12-22T23:58:27+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
