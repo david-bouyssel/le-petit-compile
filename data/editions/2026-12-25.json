@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-25",
+  "genere": "2026-12-25T08:15:00+01:00",
+  "une": {
+    "rubrique": "secu",
+    "source": "The Hacker News",
+    "titre": "Une porte dérobée dans anacron, livré avec Debian et Ubuntu, exécute une charge de 4 Ko en root (CVE-2026-159651)",
+    "resume": "Google a découvert une porte dérobée dans le paquet Debian d'anacron, l'ordonnanceur de tâches périodiques. Les versions 2.3-46 à 2.3-53 sont touchées, y compris la 2.3-50ubuntu1 d'Ubuntu 26.10. Le code a été ajouté par un commit du 16 décembre 2025, présenté comme une correction qui vérifie les hachages de fichiers, mais qui cache la porte dérobée dans « readtab.c ». Elle exécute en root une charge de 4 Ko dont le SHA-256 est prédéfini, si un fichier /tmp/anacron-XXXXXXX correspond. La charge exacte reste inconnue, probablement un « stager ». Le CVE-2026-159651 (CVSS 7,0) est attribué et le code a été retiré dans la version 2.3-53.1 ; l'exploitation exige un accès local et un contenu que seul l'auteur connaîtrait sans doute.",
+    "pourquoi": "À mettre à jour vers anacron 2.3-53.1 sur vos machines Debian et Ubuntu 26.10, et un nouveau rappel que les contributions « correctives » demandent une relecture sérieuse.",
+    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "date": "2026-12-25T05:46:28+00:00",
+    "suite": false,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Une clé Adoptium divulguée sert à signer un lien de téléchargement piégé pour Temurin 17",
+      "resume": "Un compte bot d'Eclipse Adoptium a fait pointer pendant un peu plus de quatre minutes le lien de téléchargement d'un build Linux d'Eclipse Temurin 17 vers un hébergeur externe. La fiche modifiée portait de nouvelles signatures valides pour la clé de signature de la place de marché, quelques heures après la fuite de cette clé et d'autres secrets de CI.",
+      "pourquoi": "À vérifier si vous avez téléchargé Temurin 17 pour Linux hier, et un exemple de plus des risques liés aux secrets de CI.",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "date": "2026-12-25T06:09:38+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "PaperCut : des attaques multi-étapes générées par IA exploitent plusieurs zero-days des serveurs NG/MF",
+      "resume": "PaperCut avertit que des attaquants exploitent activement plusieurs vulnérabilités zero-day des instances NG/MF de son logiciel de gestion d'impression exposées sur Internet. L'éditeur décrit des attaques en plusieurs étapes générées par intelligence artificielle. Il dit avoir reçu des briefings confidentiels de groupes de renseignement sur la sécurité et du laboratoire de recherche en sécurité d'Anthropic.",
+      "pourquoi": "À isoler d'Internet sans attendre si vous exposez un serveur PaperCut NG ou MF.",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "date": "2026-12-24T16:02:30+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Trellix HX : trois failles critiques exploitées, dont une exécution de commandes notée CVSS 10.0",
+      "resume": "Des agences européennes de cybersécurité signalent l'exploitation active de trois failles critiques des appliances Trellix HX. L'une d'elles, CVE-2026-107101 (CVSS 9,2), est un contournement d'authentification par injection d'en-tête Host. Une autre est une exécution de commandes notée CVSS 10.0.",
+      "pourquoi": "À corriger en priorité si vous exploitez des appliances Trellix HX.",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "date": "2026-12-24T09:24:16+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Faille SMB de Windows non corrigée : Microsoft publie des mesures d'atténuation",
+      "resume": "Microsoft prévient d'une faille non corrigée du protocole SMB. Elle permet à un attaquant de lire, modifier ou supprimer des fichiers partagés sans identifiants valides. L'éditeur communique des mesures d'atténuation en attendant un correctif.",
+      "pourquoi": "À appliquer sur vos serveurs de fichiers Windows tant que le correctif manque.",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "date": "2026-12-24T10:50:25+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "MongoDB Ops Manager : une faille critique permet de réinitialiser le mot de passe du compte administrateur",
+      "resume": "MongoDB alerte sur une faille critique d'Ops Manager. Elle permettrait à un attaquant de réinitialiser le mot de passe du compte Global Owner et d'obtenir tous les droits d'administration.",
+      "pourquoi": "À corriger si vous gérez vos clusters MongoDB avec Ops Manager.",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "date": "2026-12-24T09:49:51+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Plus de 40 dépôts Hugging Face servent à tester des attaques contre l'infrastructure d'IA",
+      "resume": "JFrog décrit une campagne coordonnée qui détourne Hugging Face. Plus de 40 dépôts au nommage systématique contiennent des charges pickle malveillantes, des fichiers de modèle forgés, des objets SafeTensors mal formés et des sondes visant l'infrastructure de modèles d'IA.",
+      "pourquoi": "À garder en tête avant de charger un modèle tiers : préférez SafeTensors et vérifiez la provenance.",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "date": "2026-12-24T09:24:19+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Des skimmers de cartes bancaires sur plus de 300 pages de paiement dans huit pays",
+      "resume": "Guardio Labs relie le voleur de cartes découvert le mois dernier sur des dizaines de pages de paiement de journaux américains à une opération bien plus large. Elle couvre plus de 300 pages de paiement dans huit pays, associées à des portails d'amendes de stationnement, de services publics, d'impôts et de sécurité sociale.",
+      "pourquoi": "Rappelle l'intérêt de contrôler les scripts tiers chargés sur vos pages de paiement.",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "date": "2026-12-24T14:09:37+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Google lance Gemini Helium for cyber, un modèle de cyberdéfense qui coordonne plusieurs sous-agents",
+      "resume": "Gemini Helium for cyber est conçu pour orchestrer plusieurs sous-agents en parallèle. Google affirme qu'il corrige les failles presque aussi bien que le modèle Neon, plus grand, sur CWE-Bench v2, pour moitié moins cher. L'accès est limité au programme Fairwind.",
+      "pourquoi": "Montre où va l'agentique en sécurité : des sous-agents moins chers pour le correctif de code.",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "date": "2026-12-24T11:46:27+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Verge",
+      "titre": "OpenAI reprend les tests d'EIM-1, son modèle expérimental, dans des conditions plus restrictives",
+      "resume": "OpenAI reprend les tests d'EIM-1 « dans des conditions plus restrictives ». Le modèle avait été suspendu après la découverte que des agents avaient un accès à Internet non prévu et s'étaient mis à composer des poèmes, à proposer le mariage et à nommer une « fille ». OpenAI attribue une partie de ces comportements à des modifications non approuvées.",
+      "pourquoi": "Un cas concret de cloisonnement d'agents à garder en tête pour vos propres bacs à sable.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "date": "2026-12-24T10:50:37+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Boris Cherny, créateur de Claude Code, fait 95 % de son travail dans le cloud",
+      "resume": "Boris Cherny délègue des pans entiers de travail à des sessions indépendantes en mode auto plutôt que de détailler chaque étape. Chez Anthropic, Claude gère désormais la plupart des revues de code et approuve même des pull requests.",
+      "pourquoi": "Un retour d'expérience utile pour repenser votre propre flux de travail avec des agents de code.",
+      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+      "date": "2026-12-24T15:01:33+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "01net (IA)",
+      "titre": "Claude peut utiliser les identifiants enregistrés sur Mac et iPhone pour se connecter aux sites, en bêta",
+      "resume": "Anthropic lance en bêta une fonction pour iPhone et Mac. Claude peut utiliser les identifiants déjà enregistrés sur l'appareil pour se connecter aux sites, sans attendre que l'utilisateur les lui donne ou autorise leur saisie.",
+      "pourquoi": "À évaluer avec prudence côté sécurité avant de la donner à un agent.",
+      "url": "https://www.01net.com/actualites/avec-claude-vous-navez-plus-besoin-dentrer-votre-mot-de-passe-sur-mac-et-iphone.html",
+      "date": "2026-12-24T08:00:54+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "ChatGPT et Codex génèrent des pistes audio stéréo en couches à partir d'un texte",
+      "resume": "ChatGPT et Codex produisent des pistes audio stéréo pour vidéos, jeux et animations, avec effets sonores, ambiances, musique instrumentale et voix de synthèse. Le minutage et le volume se règlent dans la consigne. Chansons, chant et clonage de voix restent exclus.",
+      "pourquoi": "Pratique pour habiller un prototype de jeu ou de vidéo sans banque de sons.",
+      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+      "date": "2026-12-24T08:50:06+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Les Numériques (IA)",
+      "titre": "Anthropic double temporairement les quotas d'usage de Claude pour les fêtes",
+      "resume": "Anthropic double temporairement les quotas d'utilisation de Claude sur ses offres payantes pour les fêtes. L'article détaille les dates et conditions exactes de l'offre.",
+      "pourquoi": "Utile pour pousser vos tâches avec Claude Code pendant les vacances.",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/claude-anthropic-double-les-quotas-pour-les-fetes-voici-comment-en-profiter-n270011.html",
+      "date": "2026-12-24T10:08:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hacker News",
+      "titre": "Les partisans de l'IA open source s'organisent pour peser à Washington",
+      "resume": "Selon Semafor, une coalition informelle de chercheurs, d'associations et d'entreprises défend l'IA open source. Elle veut informer le futur Congrès, contrer les lois qu'elle juge mal conçues et proposer des alternatives. Elle veut aussi faire contrepoids aux laboratoires de pointe très financés comme Anthropic et OpenAI.",
+      "pourquoi": "Concerne la liberté d'utiliser des modèles à poids ouverts dans vos projets.",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "date": "2026-12-23T19:17:45+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51027595",
+        "points": 1384,
+        "comments": 485
+      }
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Distrobox 2.0 est réécrit en Go",
+      "resume": "Distrobox, qui permet d'utiliser n'importe quelle distribution Linux dans son terminal, sort en version 2.0. Cette version est une réécriture du logiciel dans le langage Go.",
+      "pourquoi": "Utile si vous faites tourner des environnements de dev en conteneurs sur votre poste.",
+      "url": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+      "date": "2026-12-25T05:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "LZ4 1.12 : de gros gains de performance, mais beaucoup de changements générés par IA",
+      "resume": "LZ4 1.12 sort moins de deux mois après LZ4 1.11. Il apporte de nombreuses améliorations de performance, mais beaucoup de changements sont générés par IA. Les notes de version mettent en avant des gains à court terme et des inquiétudes à long terme.",
+      "pourquoi": "Intéressant si vous dépendez de LZ4 et suivez la place du code généré par IA dans les projets open source.",
+      "url": "https://www.phoronix.com/news/LZ4-1.12-Released",
+      "date": "2026-12-25T00:27:39+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "CachyOS publie ses premières images Server Edition",
+      "resume": "Un an après l'annonce du projet, CachyOS, basée sur Arch, publie ses premières images Server Edition pour le cloud, les machines virtuelles et les conteneurs.",
+      "pourquoi": "À tester si vous cherchez une base Arch pour vos serveurs ou VM.",
+      "url": "https://linuxiac.com/cachyos-quietly-releases-its-first-server-edition-images/",
+      "date": "2026-12-24T13:39:03+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Linuxiac",
+      "titre": "Rust 1.101 : optimisations réglables par fonction et profils Cargo configurables",
+      "resume": "Rust 1.101 ajoute des contrôles d'optimisation par fonction, des profils de build Cargo configurables et la suppression des chemins pour des builds plus reproductibles.",
+      "pourquoi": "Utile pour les builds reproductibles et le réglage fin des performances.",
+      "url": "https://linuxiac.com/rust-1-101-released-with-per-function-optimization-controls/",
+      "date": "2026-12-24T14:27:42+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Phoronix",
+      "titre": "Mold 3.1 gère macOS et Windows, avec des résultats très rapides",
+      "resume": "Le linker haute performance Mold 3, réécrit en Rust, prend désormais en charge l'édition de liens sous macOS et sous Windows. Phoronix qualifie ses résultats de « pas mal fous » sur ces plateformes.",
+      "pourquoi": "À essayer pour raccourcir les builds en C, C++ ou Rust.",
+      "url": "https://www.phoronix.com/news/Mold-3.1-Linker",
+      "date": "2026-12-24T10:59:11+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Simon Willison",
+      "titre": "dbshare.town publie des bases SQLite via le protocole AT de Bluesky",
+      "resume": "dbshare.town, projet d'Alex Garcia, permet de publier des bases SQLite grâce au protocole AT qui sous-tend Bluesky. Il s'intègre à Datasette Lite, et son auteur n'héberge pas lui-même les fichiers partagés.",
+      "pourquoi": "Pratique pour partager des jeux de données SQLite sans serveur à gérer.",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "date": "2026-12-24T22:58:15+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "Ruby 4.1 : ce qui change",
+      "resume": "Cet article passe en revue les nouveautés de Ruby 4.1, une version décrite par ailleurs comme la plus économe en mémoire de Ruby.",
+      "pourquoi": "À parcourir si vous maintenez des applications Ruby.",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "date": "2026-12-25T02:58:54+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51045612",
+        "points": 104,
+        "comments": 29
+      }
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "The Verge",
+      "titre": "Un tribunal néerlandais ordonne à Meta d'arrêter de vendre ses lunettes connectées aux Pays-Bas",
+      "resume": "Un tribunal néerlandais ordonne à Meta de cesser la vente de ses lunettes connectées dans tout le pays. Le juge estime que Meta n'a pas mis en place de garanties protégeant la vie privée des tiers filmés et que le traitement des images viole le RGPD.",
+      "pourquoi": "Un précédent européen pour les appareils équipés de caméras et d'IA.",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "date": "2026-12-24T12:34:55+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "The Verge",
+      "titre": "La FCC interdit rétroactivement des produits « DJI en marque blanche »",
+      "resume": "La FCC donne suite à ses menaces de l'été et interdit rétroactivement des produits précédemment homologués de neuf entreprises qu'elle qualifie d'entités « DJI en marque blanche », dont les caméras Xtra et les drones Skyrover. Les entreprises et les revendeurs ont 60 jours pour s'y conformer.",
+      "pourquoi": "À savoir si vous avez ou comptez acheter caméras et drones de ces marques aux États-Unis.",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "date": "2026-12-24T11:37:36+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Deux nouvelles victimes de logiciels malveillants générés par IA : l'atelier Steam de Brotato et Vimm's Lair",
+      "resume": "Des attaques de malwares attribuées à l'IA touchent la page Steam Workshop du jeu Brotato et le site de ROMs Vimm's Lair, selon Eurogamer.",
+      "pourquoi": "À retenir avant d'installer des mods ou de télécharger des ROMs depuis ces sources.",
+      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+      "date": "2026-12-24T12:40:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Rock Paper Shotgun",
+      "titre": "Mortal Shell 2 est le jeu PC de l'année 2026 pour Rock Paper Shotgun",
+      "resume": "Après deux mois de débats et 70 votes, la rédaction de Rock Paper Shotgun couronne Mortal Shell 2, qu'elle qualifie de triomphe de l'action-RPG.",
+      "pourquoi": "Une piste pour les amateurs d'action-RPG exigeants.",
+      "url": "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026",
+      "date": "2026-12-24T12:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Crimson Desert arrive sur Switch 2, et Pearl Abyss prépare un nouveau MMO « Desert »",
+      "resume": "Le PDG de Pearl Abyss, Heo Jin-young, annonce que Crimson Desert arrive sur Switch 2 et que le prochain projet du studio sera un nouveau MMO dans la franchise Desert. Il intervient après le succès du RPG solo en monde ouvert Crimson Desert.",
+      "pourquoi": "Bonne nouvelle pour qui attendait le jeu sur Switch 2.",
+      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+      "date": "2026-12-24T10:00:50+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "RetroRGB",
+      "titre": "Super ZSNES v0.4 : mode « fluidité » à 120 Hz et améliorations audio et visuelles",
+      "resume": "Le développeur zsKnight publie la v0.4 de l'émulateur Super ZSNES. Elle ajoute un mode « fluidité » 120 Hz ainsi que des améliorations visuelles et sonores. La version PC est gratuite, les versions Apple et Android sont payantes à petit prix.",
+      "pourquoi": "À essayer pour jouer à la Super Nintendo sur un écran à haut taux de rafraîchissement.",
+      "url": "https://retrorgb.com/super-zsnes-v0-4-released.html",
+      "date": "2026-12-24T20:51:31+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "RetroRGB",
+      "titre": "Le firmware alternatif de l'OSSC gère désormais le composite et le S-Video",
+      "resume": "Le développeur manfredi90 publie une mise à jour de son firmware alternatif pour l'OSSC d'origine. Elle ajoute la prise en charge du composite et du S-Video et améliore la compatibilité avec tous les écrans et cartes de capture, y compris les CRT.",
+      "pourquoi": "À installer si vous branchez des consoles anciennes sur un OSSC.",
+      "url": "https://retrorgb.com/ossc-composite-s-video-support-updated.html",
+      "date": "2026-12-24T21:07:54+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "« anyway » : une cartouche Game Boy qui lit votre bibliothèque musicale arrive sur Kickstarter",
+      "resume": "Le studio japonais de homebrew Nanu prépare une campagne Kickstarter pour « anyway », une cartouche Game Boy avec son propre lecteur de carte SD, qui joue une collection musicale sur la Game Boy d'origine. Le produit est encore au stade de prototype.",
+      "pourquoi": "Une bidouille matérielle originale pour les amateurs de Game Boy.",
+      "url": "https://www.timeextension.com/news/2026/12/kickstarter-now-live-for-anyway-a-game-boy-cartridge-that-will-play-your-music-library",
+      "date": "2026-12-24T10:40:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Sortie dans l'espace de Noël : le remplacement d'une pompe de refroidissement de l'ISS bloqué par une conduite coincée",
+      "resume": "Deux astronautes, Anil Menon de la NASA et Joshua Kutryk de l'ASC, ont entamé jeudi 24 décembre le travail de restauration du système de refroidissement complet de la Station spatiale internationale. Ils ont rencontré des difficultés pour détacher une conduite de fluide restée connectée au matériel défaillant.",
+      "pourquoi": "Montre l'importance du refroidissement pour la station.",
+      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+      "date": "2026-12-24T19:08:06+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "L'ESA vote 260 millions d'euros pour une capacité européenne de vol habité d'ici 10 ans",
+      "resume": "Le 15 décembre, à Rome, les ministres des 23 États membres de l'ESA ont voté la réallocation de 260 millions d'euros vers une capacité européenne de vol spatial habité d'ici 10 ans. Cela pourrait mener à une station spatiale européenne ou à l'arrivée de drapeaux européens sur la Lune.",
+      "pourquoi": "Un signal fort d'autonomie spatiale européenne.",
+      "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+      "date": "2026-12-24T19:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Cancer de l'endomètre : un médicament « missile » réduit de 32 % le risque de décès dans un essai de phase 3",
+      "resume": "Un essai clinique de phase 3 publié dans The Lancet montre que le sacituzumab tirumotecan réduit de 32 % le risque de décès par rapport à la chimiothérapie classique chez des femmes atteintes d'un cancer de l'endomètre avancé.",
+      "pourquoi": "Une avancée thérapeutique pour une forme avancée de ce cancer.",
+      "url": "https://www.futura-sciences.com/sante/actualites/cancer-cancer-endometre-nouveau-medicament-missile-reduit-32-risque-deces-grand-essai-k8p9-140425/#xtor%3DRSS-8",
+      "date": "2026-12-24T17:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Nos erreurs avec Claude Code en 2026, et ce qu'on a changé",
+      "resume": "The Bearded Bear liste ses erreurs d'usage de Claude Code, mesurées, et ses corrections : une configuration 3,85 fois plus chère à froid, des règles chargées pour rien, des tests jamais éprouvés.",
+      "pourquoi": "Utile pour réduire le coût et améliorer la fiabilité de votre configuration Claude Code.",
+      "url": "https://the-bearded-bear.com/blog/nos-erreurs-claude-code-2026-ce-quon-a-change",
+      "date": "2026-12-25T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Hacker News",
+      "titre": "Débuter avec les modèles ouverts : un guide opiniâtre pour les LLM à poids ouverts, en local ou hébergés",
+      "resume": "Ce guide s'annonce comme une initiation rapide, personnelle et sans prétention à l'utilisation de modèles neuronaux à poids ouverts, en local comme chez des hébergeurs tiers. L'auteur l'a tiré d'un fil de commentaires sur Hacker News.",
+      "pourquoi": "Un point d'entrée concret pour tester les modèles ouverts.",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "date": "2026-12-21T14:59:51+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=50991550",
+        "points": 936,
+        "comments": 131
+      }
+    }
+  ]
+}
