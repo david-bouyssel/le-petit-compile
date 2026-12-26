@@ -1,0 +1,359 @@
+{
+  "date": "2026-12-26",
+  "genere": "2026-12-26T08:03:41+01:00",
+  "une": {
+    "rubrique": "ia",
+    "source": "Developpez.com",
+    "titre": "Claude Opus 5.6 et Sonnet 5.6 : des garde-fous si stricts que des mathématiciens ne peuvent plus travailler",
+    "resume": "Anthropic a lancé Claude Opus 5.6 et Sonnet 5.6 avec des mesures de sécurité qu'elle qualifie elle-même de strictes, notamment pour empêcher les modèles de casser le chiffrement moderne (RSA, courbes elliptiques). Des chercheurs rapportent des refus sur des problèmes sans lien avec la cryptographie : Ryan Williams (MIT) dit que rien de ce qui touche à son travail ne passe, et Jasper Dekoninck (ETH Zurich) a mesuré que le modèle rejette d'emblée la moitié des questions du benchmark MathArena. Anthropic reconnaît que ces garde-fous peuvent empêcher un travail précieux, dit avoir préféré commencer trop strict et assouplir au fil de la correction des faux positifs, et laisse Opus 5.5 et Sonnet 5.5 disponibles avec leurs anciens classificateurs. Sholto Douglas, d'Anthropic, écrit de son côté que Opus 5.6 est « le plus intelligent » mais trop paranoïaque sur les règles, les lois et les garde-fous, ce qui freine la productivité interne ; le problème n'est pas encore résolu, et il conseille de nettoyer régulièrement les règles que le modèle se fixe lui-même.",
+    "pourquoi": "À savoir avant de migrer vos agents ou vos pipelines vers Opus 5.6 : prévoir de garder 5.5 sous la main et de purger les règles accumulées par le modèle.",
+    "url": "https://intelligence-artificielle.developpez.com/actu/390517/L-IA-Claude-refuse-desormais-de-nombreux-calculs-Des-mathematiciens-rapportent-que-les-nouveaux-garde-fous-d-Anthropic-rendent-Opus-5-6-et-Sonnet-5-6-inutilisables-pour-certaines-recherches-legitimes/",
+    "date": "2026-12-25T12:31:00+00:00",
+    "suite": true,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Adminer 6.3.4 corrige une exécution de code à distance sans authentification, mais l'image Docker officielle reste vulnérable",
+      "resume": "Adminer 6.3.4 corrige une faille critique (9,8 sur 10) permettant à un visiteur sans compte d'exécuter du code sur le serveur via la page de connexion, par le code de connexion PostgreSQL (PDO). Toutes les versions jusqu'à la 6.3.3 sont concernées ; l'avis de sécurité publie une preuve de concept. Le jour de la publication, le tag latest de l'image Docker officielle pointait encore vers la 6.3.2, vulnérable.",
+      "pourquoi": "À mettre à jour sans attendre si vous exposez Adminer ; en Docker, ne comptez pas sur le tag latest tant que l'image n'est pas reconstruite.",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "date": "2026-12-25T15:53:47+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "wolfSSL : trois contournements de l'authentification par certificat client, corrigés sans CVE",
+      "resume": "Le chercheur Abhinav Agarwal décrit trois façons de franchir l'authentification par certificat client (mTLS) dans wolfSSL, testées avec nginx 1.28.1. Deux failles sont corrigées dans wolfSSL 5.9.4 et la troisième dans la 5.9.6. Aucun identifiant CVE n'a été attribué aux trois failles.",
+      "pourquoi": "Si vous utilisez wolfSSL en mTLS, passez en 5.9.6 : le suivi par CVE ne vous alertera pas.",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "date": "2026-12-25T09:15:38+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Une campagne WordPress a scanné plus de 351 000 sites depuis le pare-feu d'une université indonésienne",
+      "resume": "Selon Censys, un attaquant a utilisé un pare-feu OPNsense d'un réseau universitaire indonésien comme infrastructure d'attaque contre WordPress. Plus de 351 000 sites ont été scannés pour le plugin Drag and Drop Multiple File Upload for Contact Form 7, puis 54 029 pour Forminator et 24 995 pour File Manager. L'attaque exploite des failles d'envoi de fichiers pour installer le web shell Alfa Team ; il a été posé sur six sites.",
+      "pourquoi": "Rappel utile : mettre à jour les plugins d'envoi de fichiers WordPress, ou les retirer s'ils ne servent plus.",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "date": "2026-12-25T18:28:52+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Coinbase : un bug de traitement des dépôts exploité le jour de Noël pour voler des fonds de l'entreprise",
+      "resume": "Coinbase indique qu'un bug de traitement des dépôts a été exploité pour prendre « une petite somme » de sa trésorerie. Le bug est corrigé, il n'y a pas eu d'accès à ses systèmes ou comptes, et les fonds des clients ne sont pas touchés. Des traqueurs on-chain évoquent environ 85,6 millions de dollars retirés ; Coinbase n'a confirmé aucun lien ni chiffre.",
+      "pourquoi": "Un exemple de logique métier qui coûte cher sans aucune intrusion : à garder en tête pour tester les flux de paiement.",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "date": "2026-12-25T17:19:21+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "iOS : un défaut de certificat permettait d'envoyer un fichier par AirDrop sans validation (CVE-2026-114015)",
+      "resume": "Calif a montré qu'un attaquant proche pouvait se faire passer pour le propriétaire d'un iPhone via AirDrop et lui envoyer un fichier ouvert sans toucher, même en mode « Contacts uniquement ». Le défaut, dans la version Apple de BoringSSL, laissait passer un certificat illisible ; Apple l'a corrigé dans iOS 27.3.1. La bibliothèque BoringSSL en amont n'est pas concernée.",
+      "pourquoi": "À installer : iOS 27.3.1 si l'iPhone n'est pas déjà à jour.",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "date": "2026-12-25T06:53:34+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "FlashCUA : une alternative ouverte à Skydive d'OpenAI pour piloter un ordinateur par IA",
+      "resume": "Des chercheurs de Carnegie Mellon publient FlashCUA, un outil open source qui permet à des modèles ouverts de piloter un ordinateur en temps réel. Qwen4-35B-A3B répond en environ 100 ms par étape sur un GPU B300, soit environ deux fois plus vite que Skydive, et réussit 75,8 % des tâches OSWorld-50 contre 87,6 % pour Skydive. Le code est sous licence Apache 2.0, mais les auteurs déconseillent un usage en production sans entraînement spécialisé.",
+      "pourquoi": "À essayer pour expérimenter des agents « computer use » avec des modèles ouverts.",
+      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "date": "2026-12-25T19:35:47+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "MultiVerse de Google DeepMind : les meilleurs agents IA échouent encore sur près d'un tiers des tâches du quotidien",
+      "resume": "Le nouveau benchmark MultiVerse teste 12 modèles sur des tâches courantes dans des répliques de Gmail, Slack et 33 autres services. GPT-6 Astra arrive en tête avec environ 70 % de réussite. Près de 30 % des échecs viennent d'agents qui ne demandent pas à l'utilisateur les informations manquantes.",
+      "pourquoi": "Pensez à faire demander les infos manquantes à vos agents plutôt que les laisser deviner.",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "date": "2026-12-25T08:00:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Omni-CoWork : les agents IA peinent à transformer une vidéo de réunion en modifications de fichiers",
+      "resume": "Des chercheurs d'Alibaba ont testé si des agents pouvaient regarder une réunion puis appliquer les changements discutés aux fichiers. Même les meilleurs modèles échouent presque à chaque fois, alors que les humains réussissent la plupart des tâches. Les auteurs jugent les agents encore loin d'être fiables pour le travail de bureau courant.",
+      "pourquoi": "Un garde-fou face aux promesses d'automatisation de bout en bout.",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "date": "2026-12-25T10:15:53+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Developpez.com",
+      "titre": "Nvidia veut devenir un acteur majeur des modèles d'IA de pointe, avec une approche ouverte",
+      "resume": "Jensen Huang a annoncé que Nvidia deviendrait un acteur majeur du développement de modèles d'IA de pointe, tout en étendant son influence à la robotique et à la biologie. Face aux inquiétudes de sécurité nationale, l'entreprise adoptera un suivi de ses technologies et renforce sa gouvernance interne.",
+      "pourquoi": "Nvidia passe de fournisseur de puces à concurrent des labos de modèles, ce qui peut peser sur l'offre de modèles ouverts.",
+      "url": "https://intelligence-artificielle.developpez.com/actu/390525/Jensen-Huang-affirme-que-Nvidia-va-desormais-devenir-une-entreprise-pionniere-dans-le-domaine-des-modeles-d-IA-et-mise-sur-une-approche-ouverte-Nvidia-renforce-aussi-sa-gouvernance-interne/",
+      "date": "2026-12-25T15:36:00+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Freenet 1.0 : un réseau décentralisé pour des applications sans serveur",
+      "resume": "Freenet sort en version 1.0 après un an de fonctionnement du réseau. Il permet de publier des applications sans serveur, hébergées par les nœuds des utilisateurs, accessibles par navigateur ou par applications natives. Plus de 180 applications sont listées, dont un chat de groupe, des forums et un microblog. La 1.0 s'engage sur la compatibilité ascendante des applications ; les auteurs disent que le projet reste expérimental à bien des égards.",
+      "pourquoi": "Intéressant à tester pour qui veut bidouiller des applications sans hébergement centralisé.",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "date": "2026-12-26T04:30:05+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51052051",
+        "points": 953,
+        "comments": 325
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Linuxiac",
+      "titre": "Blood : un nouveau langage système open source des auteurs d'OpenCode",
+      "resume": "Blood débute publiquement avec un compilateur auto-hébergé, des outils de vérification intégrés et une compilation vers du code natif et WebAssembly, sous licence MIT. Il garantit la sûreté mémoire par propriété et emprunts à la compilation, sans ramasse-miettes. Les développeurs reconnaissent que le vérificateur accepte encore certains programmes dangereux ; les comparaisons de performance viennent de leurs propres benchmarks.",
+      "pourquoi": "Un langage à surveiller, mais encore trop jeune pour de la production.",
+      "url": "https://linuxiac.com/opencode-developers-unveil-blood-a-new-systems-programming-language/",
+      "date": "2026-12-25T12:41:27+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Windows 11 : Microsoft va intégrer un pilote NVMe natif",
+      "resume": "Microsoft prévoit d'introduire un pilote NVMe natif dans Windows 11, pour remplacer l'ancienne émulation SCSI par une prise en charge directe des SSD. La nouveauté promet de meilleures performances et une moindre utilisation du processeur.",
+      "pourquoi": "Bonne nouvelle pour les SSD sous Windows, notamment en développement et en builds lourds.",
+      "url": "https://windows.developpez.com/actu/390531/Microsoft-va-integrer-un-pilote-NVMe-natif-a-Windows-11-ce-qui-ameliorera-nettement-les-performances-des-SSD-et-reduira-l-utilisation-du-processeur-l-entreprise-daigne-enfin-repondre-a-un-vrai-besoin/",
+      "date": "2026-12-25T23:13:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "PowerToys 0.103 : fiabilité, menu de la palette de commandes et « Coller au format JPG »",
+      "resume": "Microsoft publie PowerToys 0.103, qui vise à rendre l'ensemble plus rapide et à corriger plantages et blocages, avec une grande partie de l'infrastructure mise à jour. Le démarrage effectue moins d'opérations. La version ajoute un menu dans la barre d'état pour la palette de commandes et la fonction « Coller au format JPG ».",
+      "pourquoi": "Une mise à jour à prendre si vous utilisez PowerToys au quotidien sous Windows.",
+      "url": "https://windows.developpez.com/actu/390509/Microsoft-annonce-l-ensemble-d-utilitaires-systeme-PowerToys-0-103-apportant-une-amelioration-de-la-fiabilite-un-menu-de-la-barre-d-etat-de-la-palette-de-commandes-et-la-fonction-Coller-au-format-JPG/",
+      "date": "2026-12-25T01:40:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Mesa 27.0 retire GFXSTREAM, au profit de Venus pour la virtualisation Vulkan",
+      "resume": "Une fusion du jour de Noël retire GFXSTREAM de Mesa 27.0. Ce pilote de virtualisation Vulkan, développé par Google et intégré à Mesa il y a deux ans, relaie les appels graphiques d'un invité vers l'hôte. Il est retiré faute de maintenance, Venus restant l'alternative.",
+      "pourquoi": "À vérifier si vos machines virtuelles utilisent GFXSTREAM pour le Vulkan.",
+      "url": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
+      "date": "2026-12-25T20:45:15+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Linux 7.5 : le sous-système son continue de recevoir beaucoup de code produit avec l'IA",
+      "resume": "Les changements du sous-système son ont été fusionnés cette semaine pour Linux 7.5. Comme dans les versions récentes, le sous-système voit beaucoup de remaniements liés à l'activité IA et LLM de 2026.",
+      "pourquoi": "Un indicateur de l'effet des assistants IA sur le développement du noyau.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Sound",
+      "date": "2026-12-26T01:38:36+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Numerama",
+      "titre": "Alpine demande l'arrêt immédiat de ses A390 pour un risque d'incendie",
+      "resume": "Par précaution, Alpine a demandé aux propriétaires d'A390 d'arrêter de rouler, à cause d'un défaut possible de l'onduleur arrière qui présente un risque d'incendie.",
+      "pourquoi": "À vérifier tout de suite si vous possédez une A390.",
+      "url": "https://www.numerama.com/vroom/2408357-en-plein-noel-alpine-demande-larret-immediat-de-ses-a390-pour-un-risque-dincendie.html",
+      "date": "2026-12-26T05:12:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Futura",
+      "titre": "L'Enisa alerte : après les frigos de supermarchés, l'électroménager connecté pourrait être visé",
+      "resume": "Le rapport annuel de l'agence européenne de cybersécurité, publié en novembre 2026, signale des réfrigérateurs de supermarchés piratés dans 12 pays européens et des banques de sang paralysées. Il avertit que des appareils comme un four connecté ou un thermostat intelligent pourraient suivre.",
+      "pourquoi": "Un rappel de mettre à jour et d'isoler les objets connectés de la maison.",
+      "url": "https://www.futura-sciences.com/tech/actualites/cybersecurite-apres-frigos-supermarches-agence-europeenne-cybersecurite-previent-electromenager-pourrait-suivre-k8p9-140440/#xtor%3DRSS-8",
+      "date": "2026-12-25T09:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Aion : NCsoft coupera les serveurs nord-américains le 19 janvier 2027",
+      "resume": "Lancé en Corée fin 2008 puis en Occident en septembre 2009, Aion : The Tower of Eternity vit ses dernières semaines en Amérique du Nord. NCsoft coupera tous les serveurs le 19 janvier 2027, trois mois après l'arrivée d'Aion 2 dans la même région.",
+      "pourquoi": "Dernière occasion de jouer à Aion en Amérique du Nord.",
+      "url": "https://www.gamekult.com/actualite/fin-de-course-pour-le-mmo-rain-en-amerique-du-nord-apres-17-ans-d-activite-3050873659.html",
+      "date": "2026-12-25T12:17:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gematsu",
+      "titre": "Melty Blood: Type Lumina dépasse 800 000 exemplaires",
+      "resume": "Les expéditions et ventes numériques de Melty Blood: Type Lumina ont dépassé 800 000 unités dans le monde.",
+      "pourquoi": "Un succès solide pour ce jeu de combat.",
+      "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
+      "date": "2026-12-26T04:29:04+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Destiny 2 : Bungie veut « bien traiter les joueurs tout en préparant son avenir »",
+      "resume": "Alors que le retour des contenus supprimés de Destiny 2 fait débat, le responsable de la communication de Bungie, Dylan Gafner, est intervenu pour préciser la position du studio et refuser l'idée de ressusciter d'anciennes campagnes pour sauver les meubles.",
+      "pourquoi": "Utile pour suivre l'avenir de Destiny 2.",
+      "url": "https://www.gamekult.com/actualite/avec-destiny-2-bungie-veut-bien-traiter-les-joueurs-tout-en-preparant-son-avenir-3050873655.html",
+      "date": "2026-12-25T08:01:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Cygames assure que l'IA ne servira pas à des fins créatives",
+      "resume": "En janvier, Cygames avait annoncé une filiale dédiée à l'IA, Cygames AI Studio, ce qui avait déplu à une partie des fans. Un actionnaire ayant demandé où en était la politique de l'entreprise, Cygames a cherché à rassurer sa communauté.",
+      "pourquoi": "Un nouvel exemple de studio qui doit rassurer ses joueurs sur l'IA générative.",
+      "url": "https://www.gamekult.com/actualite/apres-son-studio-dedie-a-l-ia-cygames-granblue-fantasy-assure-qu-elle-ne-servira-pas-a-des-fins-creatives-3050873660.html",
+      "date": "2026-12-25T14:10:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Hacker News",
+      "titre": "Dolphin 2612 : émulation CPU plus fluide, son GBA séparé et raccourcis sur Android",
+      "resume": "Le rapport de la version 2612 de Dolphin détaille des optimisations de l'émulation CPU (JIT) pour réduire les saccades, la correction d'un bug de couleur avec les pilotes Adreno officiels, et une nouvelle option pour envoyer l'audio GBA vers des sorties secondaires, utile pour Four Swords Adventures. Les raccourcis clavier arrivent sur Android. L'équipe signale aussi une fuite chez son hébergeur web, sans indice de compromission de données utilisateur.",
+      "pourquoi": "À installer si vous émulez GameCube ou Wii, surtout sur Android.",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "date": "2026-12-26T00:37:41+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51055724",
+        "points": 93,
+        "comments": 20
+      }
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Un squelette de 6 500 ans, oublié 85 ans dans une caisse de musée, enfin identifié",
+      "resume": "Exhumé en Irak dans les années 1930, un squelette vieux de 6 500 ans a dormi près de 85 ans dans une caisse sans étiquette au fond des réserves d'un musée américain. Il a été identifié grâce à de vieilles archives.",
+      "pourquoi": "Une belle histoire d'archives numérisées.",
+      "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-pendant-85-ans-cette-caisse-restee-sous-sol-musee-americain-aucune-etiquette-elle-contenait-squelette-6-500-ans-exhume-ur-prf21-140101/#xtor%3DRSS-8",
+      "date": "2026-12-26T06:06:58+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Figure AI fait travailler 400 robots humanoïdes en parallèle avec « The Loop »",
+      "resume": "Figure AI présente The Loop, un système qui multiplie les expériences dans le monde réel pour accélérer l'apprentissage de ses robots humanoïdes, qui apprennent les uns des autres.",
+      "pourquoi": "Un signe que l'apprentissage robotique passe à l'échelle de la flotte.",
+      "url": "https://www.futura-sciences.com/tech/actualites/robot-humanoide-figure-ai-fait-travailler-400-robots-humanoides-parallele-nouvelle-etape-vers-intelligence-collective-machines-140515/#xtor%3DRSS-8",
+      "date": "2026-12-25T18:01:38+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Cinq ans de James Webb : cinq cadeaux cosmiques",
+      "resume": "Le télescope spatial James Webb, d'un coût de 10 milliards de dollars, a été lancé le jour de Noël 2021. Space.com revient sur cinq images marquantes de ses cinq ans d'observation.",
+      "pourquoi": "Pour revoir les plus belles images de Webb.",
+      "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
+      "date": "2026-12-25T13:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Rogue : modifier un modèle de langage ouvert sans passer par un vecteur de refus",
+      "resume": "Rogue est un projet GitHub montré sur Show HN pour modifier des modèles de langage à poids ouverts sans utiliser de vecteur de refus.",
+      "pourquoi": "À regarder pour bidouiller des modèles ouverts.",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "date": "2026-12-25T17:48:18+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Rejigged : de nouveaux modèles pour vos sets LEGO Technic, générés avec Opus 5.6",
+      "resume": "Un développeur a utilisé Opus 5.6 pour générer de nouvelles constructions à partir de sets Technic qu'il possédait. Il explique avoir mis environ deux jours de prompts pour obtenir des designs vérifiés et fonctionnels, à partir du set du chargeur frontal jaune.",
+      "pourquoi": "Un cas concret de génération guidée par vérification.",
+      "url": "https://rejigged.app/",
+      "date": "2026-12-25T16:49:28+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Pixel Art Studio : un banc d'essai open source pour créer des jeux en pixel art avec l'IA",
+      "resume": "Ce projet Show HN propose des recettes visuelles, un moteur de jeu rapide en Rust, la logique en Lua, la publication en un clic et un magasin de plugins, gratuit et sans licence. L'IA doit étiqueter le jeu et détecter les clones, qui sont masqués de la page de la communauté.",
+      "pourquoi": "Un terrain de jeu pour créer de petits jeux assistés par IA.",
+      "url": "https://pixelart.studio/",
+      "date": "2026-12-25T11:34:31+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "HN (MCP)",
+      "titre": "Microsprite : un éditeur de pixel art avec export Godot/Phaser et MCP",
+      "resume": "Microsprite est un éditeur de pixel art qui exporte vers Godot et Phaser et prend en charge MCP, présenté sur Show HN.",
+      "pourquoi": "Utile pour piloter la création de sprites depuis un agent.",
+      "url": "https://microsprite.com/",
+      "date": "2026-12-25T17:03:56+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51051388",
+        "points": 49,
+        "comments": 13
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Kiri : un éditeur de texte macOS avec SSH, gros fichiers et aperçu Markdown en direct",
+      "resume": "Kiri est un éditeur de texte macOS léger, montré sur Show HN, qui gère SSH, des fichiers de plusieurs Go et un aperçu Markdown en direct, pour de petites modifications.",
+      "pourquoi": "Pratique pour éditer rapidement des fichiers distants.",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "date": "2026-12-25T17:15:56+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
