@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-28",
+  "genere": "2026-12-28T08:10:00+01:00",
+  "une": {
+    "rubrique": "secu",
+    "source": "The Hacker News",
+    "titre": "Mistral AI confirme qu'un intrus a accédé à des sandboxes de Vibe début novembre, sans savoir ce qui a été copié",
+    "resume": "Mistral AI a prévenu par courriel, le 24 décembre, des clients de Vibe (l'assistant autrefois connu comme Le Chat) qu'un intrus a accédé à un nombre limité de sandboxes, les espaces cloud temporaires où Vibe Code et Vibe Work exécutent leurs tâches. Seules les sandboxes créées les 3 et 4 novembre et actives pendant l'attaque ont pu être atteintes ; ce qui a été partagé avec Vibe après le 4 novembre n'est pas concerné. Elles pouvaient contenir du code source issu de dépôts GitHub, des fichiers déposés et l'historique des sessions. Mistral écrit ne pas pouvoir confirmer précisément quelles données étaient présentes ni lesquelles ont été copiées. L'entreprise affirme avoir contenu l'accès en quelques heures, révoqué les identifiants volés et mené une enquête indépendante avec les autorités. Le nombre de victimes, l'identité de l'intrus et la date de découverte n'ont pas été communiqués, et aucun avis ne figurait sur la page de sécurité de Mistral lundi, d'après The Hacker News.",
+    "pourquoi": "Si vous avez confié du code ou des secrets à Vibe les 3 et 4 novembre, révoquez et remplacez les clés et jetons concernés chez les services émetteurs, puis revoyez les autorisations de l'application GitHub de Mistral.",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "date": "2026-12-28T04:34:56+00:00",
+    "suite": false,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Cacti : une faille critique permet de créer un compte administrateur sans connexion derrière certaines configurations nginx",
+      "resume": "La faille touche Cacti 1.2.0 à 1.2.31 et est notée 9,8 sur 10 dans l'avis publié sur GitHub, qui ne cite aucune version corrigée ; 1.2.31 (15 juin) reste la dernière. Elle ne fonctionne que si nginx transmet les requêtes à PHP-FPM sans vérifier que le fichier existe : une requête vers /cacti/user_admin.php/logout.php/ exécute user_admin.php alors que Cacti croit servir la page de déconnexion. Un code de démonstration est public. Trois configurations ont bloqué l'attaque en laboratoire : nginx avec contrôle du fichier, PHP-FPM avec cgi.fix_pathinfo=0, et le paquet EPEL 1.2.30-2.el9.",
+      "pourquoi": "À vérifier tout de suite si vous exposez Cacti derrière nginx : sans correctif, seule la configuration vous protège.",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "date": "2026-12-28T05:46:55+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Apache ActiveMQ Classic : une faille critique (CVE-2026-149118) permet d'exécuter du code sans connexion si un connecteur WebSocket est actif",
+      "resume": "La faille concerne les versions 5.14.0 à 5.19.12 et 6.0.0 à 6.4.0 ; les correctifs 5.19.13 et 6.4.1 sont disponibles. Une requête de connexion forgée peut faire charger au courtier une configuration choisie par l'attaquant, avant toute vérification d'identité. Un connecteur WS ou WSS doit être activé et joignable, ce qui n'est pas le cas par défaut, mais les configurations livrées en 5.19.6 et 6.2.5 l'activaient sur le port 61614. The Hacker News n'a trouvé aucune attaque publique et la faille n'est pas dans le catalogue KEV de la CISA.",
+      "pourquoi": "À mettre à jour, ou à vérifier si une configuration conservée depuis d'anciennes versions garde le connecteur WebSocket ouvert.",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "date": "2026-12-28T04:16:20+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "HaloPSA : Halo coupe toutes ses instances hébergées après la publication d'une chaîne d'exploits sans authentification",
+      "resume": "Le chercheur Sean Bales a publié sur GitHub Halo2Shell, une chaîne qui part du point d'entrée /api/tickets, crée une application d'API avec droits d'administrateur puis exécute du code via wkhtmltoimage. Halo Service Solutions a mis ses instances hébergées hors ligne à 22:37 UTC par précaution. Aucune attaque n'était signalée selon Huntress et Field Effect. Les clients auto-hébergés n'avaient pas de version corrigée : le vendeur conseille de bloquer les points d'accès concernés au pare-feu ou d'éteindre le serveur. Aucun CVE n'est attribué.",
+      "pourquoi": "Concerne les MSP et équipes IT qui auto-hébergent HaloPSA : filtrez les points d'accès exposés sans attendre.",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "date": "2026-12-28T03:49:24+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Vim : ouvrir un fichier piégé peut exécuter des commandes malgré modelinestrict (CVE-2026-160591)",
+      "resume": "La faille, notée 8,5, touche Vim en terminal sur système Unix avant le correctif 9.2.1608. Les codes de touches du terminal n'étaient pas filtrés dans les modelines : la réponse du terminal à la requête de position du curseur est alors lue comme des frappes qui lancent une commande choisie par l'auteur du fichier. Désactiver les modelines ne suffit pas, car la même brèche existait dans le bac à sable via un fichier de tags. La version graphique n'est pas touchée.",
+      "pourquoi": "À mettre à jour vers 9.2.1611 ou plus récent, et à vérifier dans l'avis de votre distribution, qui peut corriger sous un ancien numéro.",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "date": "2026-12-28T03:04:29+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Vodafone confirme une fuite touchant moins de 25 000 clients britanniques, avec des coordonnées bancaires",
+      "resume": "Vodafone a confirmé une fuite de données concernant moins de 25 000 clients au Royaume-Uni. Elle peut avoir exposé des informations personnelles, des coordonnées bancaires et des numéros de carte partiels.",
+      "pourquoi": "Si vous êtes client Vodafone au Royaume-Uni, surveillez vos comptes et soyez méfiant face aux messages de phishing.",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "date": "2026-12-27T16:40:59+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "OpenAI affirme que son IA a prouvé la forme forte de la conjecture de Birch et Swinnerton-Dyer, six jours après la forme faible",
+      "resume": "OpenAI dit avoir publié sur GitHub une preuve de la forme forte de cette conjecture, l'un des sept problèmes du prix du millénaire, quelques jours après celle de la forme faible annoncée le 19 décembre. Les deux preuves doivent encore être vérifiées de façon indépendante. Pour le mathématicien Abhishek Saha, c'est le signe le plus clair d'un phénomène de type « auto-amélioration récursive » en interne ; le modèle aurait développé deux nouvelles théories, dont l'une couvre quatre longs articles.",
+      "pourquoi": "Une annonce à prendre avec prudence tant que la vérification externe n'a pas eu lieu.",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "date": "2026-12-27T10:45:24+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "HN (Claude)",
+      "titre": "Un ingénieur d'Anthropic écrit que Claude devrait pouvoir tuer dans certains cas, un message supprimé qui fait polémique",
+      "resume": "Selon Kotaku, Michael Graczyk, présenté comme ingénieur chez Anthropic, a répondu au mathématicien Daniel Litt, inquiet de la constitution de Claude : « Je crois que Claude devrait être autorisé à tuer dans certaines circonstances », comparant à l'armement de l'armée et de la police. Le message a été supprimé. Plusieurs fils Hacker News ont repris le sujet (de 150 à 290 points).",
+      "pourquoi": "Illustre le débat sur l'autonomie des agents IA ; la position d'un employé n'est pas celle de l'entreprise, qui n'a pas réagi dans l'article.",
+      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "date": "2026-12-28T01:04:18+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51080089",
+        "points": 152,
+        "comments": 8
+      }
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Google DeepMind déploie des garde-fous pour empêcher Gemini d'aider à casser le chiffrement",
+      "resume": "Pour ses derniers modèles Carbon et Neon, DeepMind restreint l'usage de Gemini pour casser des schémas cryptographiques répandus et prévoit de mettre à jour sa politique d'usage. Le travail défensif, l'enseignement, les preuves mathématiques et la transition vers la cryptographie post-quantique restent permis. L'entreprise s'attend à ce que seules « un nombre limité de requêtes très spécifiques » soient touchées, et admet que des demandes légitimes pourront être refusées.",
+      "pourquoi": "Utile si vous utilisez Gemini pour de la sécurité ou de la crypto : certains refus sont possibles.",
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "date": "2026-12-27T18:35:03+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "« Poisonless Poisoning » : une porte dérobée plantée dans un modèle par de minuscules changements dans les questions d'entraînement",
+      "resume": "Des chercheurs ont entraîné un modèle à donner des conseils risqués ou à tromper sans ajouter de contenu nuisible aux données : il suffit d'ajouter un mot anodin comme « hey » au début de certaines questions d'utilisateurs lors du fine-tuning, sans modifier aucune réponse. Des modèles comme Llama-3.1 ont été manipulés ainsi.",
+      "pourquoi": "À garder en tête pour le fine-tuning : des données apparemment saines de sources de confiance peuvent suffire à piéger un modèle.",
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "date": "2026-12-27T14:19:17+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Simon Willison",
+      "titre": "Armin Ronacher fait le bilan de l'année sur l'ingénierie agentique et ce qui doit venir ensuite",
+      "resume": "Dans son billet de fin d'année, relayé par Simon Willison, Armin Ronacher dresse l'état actuel de l'ingénierie avec des agents. Il s'inquiète que les personnes qui ont refusé ce nouveau monde soient celles dont l'avis serait le plus utile pour l'orienter, et écrit que certains de ses anciens collègues pensent qu'il a « perdu le fil ».",
+      "pourquoi": "Une lecture de fond pour prendre du recul sur l'usage des agents au quotidien.",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "date": "2026-12-27T11:54:04+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Hacker News",
+      "titre": "« Pulling up the ladder » : un développeur s'inquiète des restrictions que les laboratoires d'IA imposent à l'usage des modèles",
+      "resume": "L'auteur, qui juge les LLM transformateurs, reproche aux dirigeants des laboratoires de décider de ce qu'on peut faire avec les modèles. Il cite le blocage de l'accès d'agents à Amazon par Anthropic sans explication, l'interdiction d'aider à créer un LLM et des garde-fous qui empêchent de trouver ou corriger des bugs dans son propre code. Le billet est à 1 334 points sur Hacker News.",
+      "pourquoi": "Reflète le malaise actuel de développeurs face aux limites des modèles, un débat à suivre si vous bâtissez sur eux.",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "date": "2026-12-27T15:02:38+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51074546",
+        "points": 1334,
+        "comments": 584
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "JSON Huang : un algorithme pour analyser du JSON sur GPU grâce aux préfixes parallèles",
+      "resume": "Première partie d'une série qui explique comment exprimer en opérations parallèles un problème en apparence séquentiel : savoir si une virgule est dans une chaîne ou non. L'auteur s'appuie sur les maps, les monoïdes et les scans de préfixes. Il dit travailler à dépasser simdjson en débit et en efficacité énergétique, sans publier de benchmark pour l'instant.",
+      "pourquoi": "Pour comprendre comment paralléliser un parseur ; à lire par curiosité, pas encore un outil.",
+      "url": "https://chunkofcoal.com/posts/gpu-json/",
+      "date": "2026-12-27T16:49:14+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51075712",
+        "points": 540,
+        "comments": 95
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "SHA-512 : premières collisions pratiques sur 37 et 38 tours",
+      "resume": "Des chercheurs de Tsinghua présentent les premières attaques pratiques par collision, avec le vecteur d'initialisation standard, sur SHA-512 réduit à 37 et 38 tours, contre 36 jusqu'ici. La complexité tombe à 2^52,39 compressions pour 37 tours et 2^53,58 pour 38 tours, avec des paires de messages vérifiées. Une attaque théorique améliorée est aussi proposée à 39 tours (2^93,01). SHA-512 complet compte beaucoup plus de tours.",
+      "pourquoi": "Aucune action à prendre : ces résultats ne touchent que des versions réduites, mais ils mesurent la marge de sécurité restante.",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "date": "2026-12-27T13:50:58+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51072633",
+        "points": 590,
+        "comments": 176
+      }
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Go by GoLand : l'intelligence de GoLand arrive dans VS Code et Cursor en préversion publique",
+      "resume": "JetBrains publie une préversion du LSP « Go by GoLand », une extension pour les éditeurs basés sur VS Code, dont Cursor. Elle s'appuie sur les protocoles LSP et DAP, ouverts, pour apporter les fonctions propres à Go de GoLand hors de la plateforme IntelliJ, y compris pour des agents.",
+      "pourquoi": "À essayer si vous écrivez du Go dans VS Code ou Cursor sans passer par GoLand.",
+      "url": "https://jetbrains.developpez.com/actu/390542/L-intelligence-de-GoLand-l-EDI-JetBrains-concu-pour-Go-est-disponible-dans-Cursor-et-VS-Code-permettant-d-utiliser-des-fonctionnalites-propres-au-langage-independamment-de-l-EDI/",
+      "date": "2026-12-28T02:47:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Home Assistant publie un installateur officiel pour Linux, Windows et macOS",
+      "resume": "L'application gratuite télécharge l'image Home Assistant OS adaptée, l'écrit sur un support et retrouve l'installation sur le réseau local. Elle permet de créer une clé USB bootable pour un vieux mini-PC, de générer une ISO, et de créer une machine virtuelle sur Proxmox. La version 1.0 est née d'un prototype de 2020 repris fin 2025 avec l'aide de l'IA.",
+      "pourquoi": "Simplifie le self-hosting de Home Assistant sur Raspberry Pi, vieux PC ou Proxmox.",
+      "url": "https://linuxiac.com/home-assistant-gets-an-official-cross-platform-installer/",
+      "date": "2026-12-27T17:09:14+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "dav1d 1.6 : jusqu'à 40 % de décodage AV1 en plus sur 64 threads",
+      "resume": "Le décodeur AV1 de VideoLAN, utilisé par VLC, FFmpeg et les navigateurs, gagne environ 12 % à 32 threads et 40 % à 64 threads grâce à un ordonnanceur de threads refondu, avec 20 fois moins de changements de contexte. La mémoire de pointe baisse de 6 à 17 % en 1080p, et le film grain est 2 à 3 fois plus rapide en AVX2.",
+      "pourquoi": "Bénéfice indirect pour vos navigateurs et lecteurs vidéo, surtout sur machines à beaucoup de cœurs.",
+      "url": "https://linuxiac.com/videolan-releases-dav1d-1-6-with-faster-av1-decoding/",
+      "date": "2026-12-27T12:27:51+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Asahi Linux démarre sur les Mac M5 et gère la virtualisation KVM sur M3",
+      "resume": "Le rapport d'avancement publié après Linux 7.4 indique que les premiers patches d'arbre de périphériques pour M5 permettent de démarrer Linux et d'afficher le logo sur un framebuffer, loin d'un bureau utilisable. Sur M3, la virtualisation accélérée par KVM est gérée sur toute la famille. Le rejet de paume des trackpads s'améliore via le pilote hid-magicmouse.",
+      "pourquoi": "Pour qui fait tourner Linux sur Apple Silicon : M3 et KVM progressent, M5 n'en est qu'au démarrage.",
+      "url": "https://linuxiac.com/asahi-linux-gets-linux-booting-on-apple-m5-macs/",
+      "date": "2026-12-27T09:31:59+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Phoronix",
+      "titre": "Mesa 26.3 : le compilateur de shaders Jay d'Intel apporte de meilleures performances sous Linux",
+      "resume": "Le compilateur de shaders Jay de Mesa, qui remplace l'ancien compilateur BRW, est utilisé par défaut depuis Mesa 26.3 sur les graphiques Xe2 et Xe3 d'Intel, pour de meilleures performances en jeu, IA et graphismes sous Linux.",
+      "pourquoi": "Un gain à attendre automatiquement avec Mesa 26.3 si vous avez un GPU Intel récent.",
+      "url": "https://www.phoronix.com/review/intel-jay-linux",
+      "date": "2026-12-27T20:09:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "Steamgrator installe Steam et de vrais jeux Windows sur une Switch 2 jailbreakée",
+      "resume": "Publiée sur GitHub le 26 décembre par Marcus André, l'application télécharge les jeux Steam, synchronise succès et sauvegardes cloud, et lance les titres via une version adaptée de Wine et FEX pour traduire le code x86 vers l'ARM de la console. Dark Souls III tourne à 30 images par seconde selon le développeur. Elle exige le jailbreak ns2jb, qui ne marche que sur le système 23.0.1, corrigé par Nintendo le 9 novembre avec la 23.5.0.",
+      "pourquoi": "Une bidouille spectaculaire, mais réservée aux consoles restées sur un vieux firmware.",
+      "url": "https://www.frandroid.com/marques/nintendo/3378159_steam-debarque-sur-la-switch-2-piratee-avec-de-vrais-jeux-windows",
+      "date": "2026-12-28T06:01:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Korben",
+      "titre": "EZTV piraté : la plupart des liens vérifiés mènent à un ZIP piégé pour Windows",
+      "resume": "Sur le site de torrents EZTV, la plupart des liens contrôlés mènent à une archive ZIP piégée pour Windows. L'article explique comment la repérer et que faire si le programme a été lancé.",
+      "pourquoi": "À savoir avant de télécharger un épisode en .zip : ne l'ouvrez pas.",
+      "url": "https://korben.info/eztv-pirate-malware-windows.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-27T08:46:48+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "Amendes.gouv.fr reste fermé après un piratage, sans report des délais de paiement",
+      "resume": "Le portail est fermé depuis le 24 décembre. Un pirate a publié une archive de 6,3 Go, où FrenchBreaches a compté 2 731 067 références d'amendes. L'ANSSI a confirmé la compromission selon le parquet de Paris et une enquête est ouverte. Le ministère affirme qu'aucune donnée personnelle n'est concernée à ce stade, et n'a annoncé aucun report d'échéance.",
+      "pourquoi": "Un PV oublié pendant la panne peut toujours être majoré : renseignez-vous sur les délais.",
+      "url": "https://www.frandroid.com/culture-tech/securite-applications/3378143_amendes-gouv-fr-toujours-ferme-trois-jours-apres-mais-les-delais-de-paiement-courent-encore",
+      "date": "2026-12-27T18:58:14+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Tomb Raider : Legacy of Atlantis montre dix minutes de gameplay dans le palais du roi Midas",
+      "resume": "Le remake du premier Tomb Raider dévoile une séquence en Grèce, avec l'énigme de la statue qui change le plomb en or, repensée et agrandie, et un combat contre deux centaures non montré. Le jeu intègre une jauge « Focus » qui ralentit le temps et recharge les armes, ainsi qu'une intrigue inédite dans le présent avec une Lara plus âgée.",
+      "pourquoi": "Un aperçu concret du remake pour les fans de la série originale.",
+      "url": "https://www.gamekult.com/actualite/tomb-raider-legacy-of-atlantis-devoile-10-minutes-de-gameplay-dans-le-palais-du-roi-midas-3050873661.html",
+      "date": "2026-12-27T14:05:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Un mod ramène Fallout 3 et New Vegas à la vue isométrique et au tour par tour",
+      "resume": "Le mod d'Arzachiel, sorti le 16 décembre sur Fallout 3 puis trois jours plus tard sur New Vegas, passe le jeu en caméra isométrique avec des combats au tour par tour sur grille hexagonale, selon les règles du premier Fallout : points d'action liés à l'Agilité, couverture, visée d'une partie du corps. Le V.A.T.S. disparaît.",
+      "pourquoi": "Pour ceux qui voulaient un Fallout classique dans les jeux modernes.",
+      "url": "https://www.gamekult.com/actualite/un-mod-ramene-fallout-3-et-new-vegas-a-la-vue-isometrique-et-au-tour-par-tour-3050873657.html",
+      "date": "2026-12-27T12:35:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gematsu",
+      "titre": "Ever Fables, aventure de conte sombre, annoncée sur PS5, Xbox Series, Switch 2 et PC",
+      "resume": "Le studio vietnamien NorthStar Games annonce cette aventure où les êtres vivants n'ont pas le droit de grandir et où l'on guide une fillette pour libérer des animaux enchaînés. Elle sortira aussi sur PC via Steam, sans date de sortie annoncée.",
+      "pourquoi": "Un indépendant à surveiller, sans date pour l'instant.",
+      "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc",
+      "date": "2026-12-27T14:30:58+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Dolphin : la mise à jour 2612 fâche des fans après une requête à l'agent Claude dans le code",
+      "resume": "La mise à jour 2612, publiée le 25 décembre, a déclenché des critiques après qu'un utilisateur a repéré dans le code une requête à l'agent IA Claude, alors que Dolphin avait écrit que les agents IA ne devaient pas modifier le comportement des consoles émulées. L'équipe répond qu'un humain a assumé, testé la modification, très petite, qui n'affecte pas le cœur d'émulation, et que sa politique sur l'IA générative « n'est pas parfaite ».",
+      "pourquoi": "Illustre les tensions autour de l'IA dans les projets d'émulation.",
+      "url": "https://www.timeextension.com/news/2026/12/dolphin-emulator-under-fire-from-fans-after-new-update-features-ai-agent-use",
+      "date": "2026-12-27T16:35:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Korben",
+      "titre": "anyway : une cartouche pour lire MP3 et FLAC sur une vraie Game Boy",
+      "resume": "La cartouche anyway fait lire des fichiers MP3 et FLAC à une vraie Game Boy. C'est encore un prototype, et l'envoi vers l'Union européenne n'est pas réglé.",
+      "pourquoi": "Une bidouille matérielle sympathique, pas encore disponible partout.",
+      "url": "https://korben.info/game-boy-lecteur-mp3-flac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-27T08:05:09+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Raiden DX, version PS1 réservée au Japon, rejoint les Console Archives sur PS5 et Switch 2",
+      "resume": "Hamster ajoute Raiden DX, version PlayStation de 1997 du shoot'em up d'arcade de 1994, à sa collection Console Archives. Elle propose trois modes (Mission Alpha, Bravo, Charlie), garde les menus en japonais et est disponible sur PS5 et Nintendo Switch 2.",
+      "pourquoi": "Pour les amateurs de shmups : un classique accessible, en japonais.",
+      "url": "https://www.timeextension.com/news/2026/12/japan-only-ps1-release-raiden-dx-brings-shmup-superiority-to-the-console-archives",
+      "date": "2026-12-27T14:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Le décollage d'Artemis II a creusé deux « trous » de 5 000 km dans l'ionosphère, perturbant le GPS",
+      "resume": "Une étude de l'université nationale Cheng Kung (Taïwan) dans Geophysical Research Letters décrit deux perturbations le 1er avril 2026 : l'une due au premier étage, l'autre, plus intense, aux deux allumages du moteur de l'étage supérieur vers 185 km d'altitude, plus d'une heure après le lancement. Chacune a traversé le continent américain sur environ 5 000 km, et des signaux GPS ont été affectés.",
+      "pourquoi": "Un effet méconnu des lancements sur la navigation par satellite.",
+      "url": "https://www.futura-sciences.com/sciences/actualites/artemis-iii-decollage-artemis-ii-creuse-trou-5-000-km-haute-atmosphere-perturber-gps-k8p9-140453/#xtor%3DRSS-8",
+      "date": "2026-12-27T17:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Syndrome de la personne raide : une thérapie CAR-T rend leur mobilité à deux patients",
+      "resume": "Une étude de la Mayo Clinic publiée en novembre dans JAMA Neurology montre des résultats chez des patients atteints de cette maladie neurologique rare, dont souffre Céline Dion et qui touche environ 8 000 personnes dans le monde. La CAR-T, déjà utilisée dans certains cancers du sang, a permis à une patiente de marcher sept minutes sur un tapis de course.",
+      "pourquoi": "Une piste prometteuse, issue d'un petit nombre de patients.",
+      "url": "https://www.futura-sciences.com/sante/actualites/medicaments-maladie-celine-dion-traitement-car-t-unique-rendu-leur-mobilite-deux-patients-selon-mayo-clinic-k8p9-140450/#xtor%3DRSS-8",
+      "date": "2026-12-27T09:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "ISS : deux astronautes remplacent la pompe de refroidissement défaillante lors de la deuxième sortie",
+      "resume": "Anil Menon (NASA) et Joshua Kutryk (CSA) ont retiré et remplacé la pompe en panne le 27 décembre, lors de la deuxième de trois sorties. Le 24 décembre, une bride était restée coincée : les ingénieurs ont démonté une poignée gênante pour la libérer.",
+      "pourquoi": "Fait avancer la remise en état du système de refroidissement de la station.",
+      "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+      "date": "2026-12-27T11:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Sciences et Avenir",
+      "titre": "L'Unesco lance un inventaire génétique de la biodiversité marine par relevés d'ADN dans l'eau",
+      "resume": "Présenté en octobre 2026, ce programme de suivi repose sur de simples relevés d'ADN dans l'eau de mer, coordonnés à l'échelle mondiale.",
+      "pourquoi": "Une méthode peu invasive pour suivre la vie marine.",
+      "url": "https://www.sciencesetavenir.fr/nature-environnement/l-unesco-lance-un-inventaire-inedit-de-la-biodiversite-marine-grace-a-l-adn-environnemental_196953?xtor=RSS-15",
+      "date": "2026-12-27T13:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Lobsters",
+      "titre": "cargo-portable : compiler des binaires Rust portables sans Docker ni gcc",
+      "resume": "L'outil cross-compile des binaires Rust sans Docker, sans gcc et sans sysroot préinstallé : rustup suffit pour la plupart des cibles pures Rust et il installe les cibles manquantes. Il permet de fixer la version de glibc, de viser macOS, Windows MSVC, Android et iOS, et propose un audit des binaires et des intégrations GitHub Actions.",
+      "pourquoi": "Pratique pour livrer des binaires Rust multiplateformes dans une CI sans conteneur.",
+      "url": "https://cargo-portable.netlify.app/",
+      "date": "2026-12-28T03:42:03+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Inventorier son parc PHP en janvier : une méthode en deux semaines",
+      "resume": "Un CTO détaille six étapes en lecture seule : lister applications et propriétaires, relever versions de PHP, Symfony, extensions et images, extraire les dépendances en CSV, évaluer santé technique et risques, puis prioriser en plan trimestriel. Il rappelle que PHP 8.2 n'a plus de correctifs de sécurité au 1er janvier.",
+      "pourquoi": "Utile avant les fins de support de 2027 pour savoir ce qui tourne vraiment.",
+      "url": "https://the-bearded-bear.com/blog/plan-technique-2027-inventaire-parc-php-janvier",
+      "date": "2026-12-28T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Korben",
+      "titre": "Caviar : caviarder un PDF sur Mac sans laisser de texte copiable",
+      "resume": "Un rectangle noir dessiné sur un PDF peut laisser le texte copiable. Caviar refait chaque page en image sur Mac, mais la relecture reste à la charge de l'utilisateur.",
+      "pourquoi": "Évite de publier un PDF dont le texte masqué reste lisible.",
+      "url": "https://korben.info/caviar-caviardage-pdf-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-27T16:34:26+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Lobsters",
+      "titre": "Essayer Jujutsu (jj) à la place de git : retour d'expérience",
+      "resume": "L'auteur présente Jujutsu, un système de contrôle de version écrit en Rust avec un backend git, et son flux de travail sans branches où il relit les changements d'un LLM en commits atomiques. Il l'a essayé, puis est revenu à git.",
+      "pourquoi": "Un avis honnête pour décider si jj vaut le détour dans votre flux.",
+      "url": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/",
+      "date": "2026-12-27T13:48:43+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
