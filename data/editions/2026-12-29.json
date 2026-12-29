@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-29",
+  "genere": "2026-12-29T08:10:00+01:00",
+  "une": {
+    "rubrique": "secu",
+    "source": "BleepingComputer",
+    "titre": "Anthropic retire de Claude Desktop un module de collecte de données baptisé Umber Finch",
+    "resume": "Anthropic a désactivé dans Claude Desktop pour Windows et macOS un mécanisme d'empreinte d'appareil appelé Umber Finch, découvert par un développeur qui a fait de la rétro-ingénierie de la version 20.3155.1. Le composant (resources/umber-finch.bin) a effectué 153 requêtes système et produit un rapport de 136 champs : identifiants de machine, clés publiques TPM, configuration réseau, logiciels de sécurité, compteurs d'activité clavier et souris. Le chercheur n'a pas trouvé de preuve d'enregistrement des frappes. Addy Osmani, d'Anthropic, a confirmé la présence du module sur certains comptes, dans un test visant à repérer les revendeurs d'accès à Claude, et a précisé qu'il ne lisait pas les conversations. Selon la page de support d'Anthropic, le test touchait moins de 10 % des comptes Free, Pro, Max et Ultra, et n'a pas tourné sur les offres Team et Enterprise. La version 20.3155.2 ne contient plus le module, et les applications mobiles recevront une mise à jour qui retire le code associé.",
+    "pourquoi": "Si vous utilisez Claude Desktop, passez à la version 20.3155.2 ou plus récente ; la présence du fichier Umber Finch seule ne prouve pas que des données ont été collectées.",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "date": "2026-12-28T15:23:54+00:00",
+    "suite": false,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Ansible Galaxy compromis : du code vise les jetons OAuth GitHub des utilisateurs",
+      "resume": "Des attaquants ont compromis Ansible Galaxy, le registre public de collections Ansible, et y ont publié des collections conçues pour voler des identifiants, selon StepSecurity. La dernière interroge la base de Galaxy pour récupérer les jetons OAuth GitHub des utilisateurs. L'équipe Ansible a mis Galaxy hors ligne samedi, renouvelé les identifiants et fermé toutes les sessions ; le site restait hors ligne. Rien ne prouve à ce stade qu'un jeton ait été volé ou utilisé.",
+      "pourquoi": "Si vous vous êtes déjà connecté à Galaxy avec GitHub, révoquez l'application « Ansible Galaxy » dans vos réglages GitHub et renouvelez vos jetons de publication.",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "date": "2026-12-29T03:17:05+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Citrix : un pirate a copié des données clients du cloud Endpoint Management",
+      "resume": "Un attaquant s'est introduit dans Citrix Endpoint Management, un service cloud de gestion d'appareils, et a copié des données de clients jeudi dernier, a indiqué Citrix lundi. Le service stocke notamment des mots de passe Active Directory et Entra ID, des mots de passe Wi-Fi et VPN, ainsi que des certificats et jetons de gestion Apple. Citrix demande à tous ses clients cloud de renouveler tous les identifiants configurés dans le service, même ceux qu'elle n'a pas contactés.",
+      "pourquoi": "À traiter sans attendre si votre organisation gère ses appareils avec ce service : rotation des secrets et vigilance face à l'hameçonnage.",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "date": "2026-12-29T03:48:40+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Neuf versions d'AdalFlow piégées sur PyPI avec un voleur d'identifiants",
+      "resume": "Le 24 décembre 2026, des attaquants ont publié en deux heures neuf versions malveillantes (1.1.5 à 1.1.13) de la bibliothèque Python AdalFlow, qui sert à optimiser des prompts de LLM. Le code vole clés d'API d'IA, identifiants cloud et clés SSH dès l'import. La dernière version saine est la 1.1.4 ; le paquet a été mis en quarantaine sur PyPI, ainsi que adalflow-runtime et adalflow-common.",
+      "pourquoi": "Vérifiez vos dépendances et rotez vos secrets si adalflow 1.1.5 à 1.1.13 a été importé quelque part.",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "date": "2026-12-28T16:09:24+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "CryRaster : trois paquets npm anodins répartissent l'installeur d'un cheval de Troie Windows",
+      "resume": "Selon SafeDep, la campagne CryRaster répartit un cheval de Troie d'accès à distance (RAT) Windows sur trois paquets npm d'apparence inoffensive, de sorte qu'aucun ne déclenche l'attaque seul. Un installeur Windows de 64 Mo est caché dans un logo SVG d'un des paquets. Les paquets ont été retirés de npm.",
+      "pourquoi": "Rappelle qu'un paquet npm isolé peut sembler sain : auditez les dépendances nouvelles et leurs fichiers inhabituels.",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "date": "2026-12-28T16:04:50+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Des attaques contre des passerelles LiteLLM et des interfaces MCP volent des identifiants",
+      "resume": "Broadcom décrit une campagne du 10 au 16 octobre 2026 : une seule adresse IP a envoyé 267 requêtes contre un honeypot imitant une passerelle IA, visant des proxys LiteLLM et des interfaces d'appel d'outils MCP. L'attaquant a tenté une SSRF contre le service de métadonnées AWS, une injection de code Python via les endpoints d'outils MCP et une injection SQL par l'en-tête Authorization. Il n'a pas atteint ses objectifs.",
+      "pourquoi": "Ne laissez pas une passerelle LiteLLM ou un serveur MCP exposé sur Internet avec des jetons par défaut.",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "date": "2026-12-28T16:27:40+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Senior SWE-bench : des consignes vagues pénalisent les agents de code",
+      "resume": "Le benchmark Senior SWE-bench donne aux agents des descriptions de tâches brèves, dont la médiane ne fait que 26 % de la longueur de celles de SWE-Bench Pro. En ajoutant des indications sur la conception et le diagnostic, la part de solutions fonctionnellement correctes grimpe de 24,6 points en moyenne, mais la qualité du code de seulement 2,3 points. Passer au réglage de raisonnement maximal apporte 11,6 points de justesse et laisse la qualité quasi inchangée. Les trois modèles Anthropic testés obtiennent leur meilleur score à un réglage intermédiaire.",
+      "pourquoi": "Précisez vos demandes aux agents de code, mais ne comptez pas sur plus de calcul pour améliorer la qualité du code.",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "date": "2026-12-28T18:41:12+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "DeepMind : l'IA peine à coordonner, ce qui protégerait l'emploi humain pour l'instant",
+      "resume": "Un modèle théorique de chercheurs de Google DeepMind suggère que l'IA, bonne sur des tâches individuelles, reste faible en coordination. Les équipes humaines gardent un avantage grâce à ce que les auteurs appellent l'« intelligence mosaïque ». Une fois l'IA assez douée pour coordonner, la taille des entreprises, l'emploi et les salaires pourraient changer brutalement.",
+      "pourquoi": "Éclaire les limites actuelles des systèmes multi-agents.",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "date": "2026-12-28T11:11:06+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Numerama",
+      "titre": "OpenAI remet à zéro les quotas de Codex pour la troisième fois en trois jours",
+      "resume": "OpenAI a rechargé les quotas d'utilisation de Codex pour la troisième fois en trois jours. Aucune date de fin n'a été donnée, et ses serveurs commencent à en ressentir les effets.",
+      "pourquoi": "Une fenêtre pour utiliser Codex plus largement, sans garantie de durée.",
+      "url": "https://www.numerama.com/tech/2408881-je-ne-vous-pensais-pas-si-occupes-openai-remet-encore-les-compteurs-de-codex-a-zero-et-ses-serveurs-commencent-a-le-sentir.html",
+      "date": "2026-12-28T14:02:29+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Microsoft rend payants les sept outils d'IA de Notepad et celui de Paint sous Windows 11",
+      "resume": "Selon les pages de support de Microsoft et les messages intégrés aux applications, il faut désormais des crédits d'IA, via un abonnement Microsoft 365, pour utiliser les sept outils d'écriture de Notepad et l'outil de création d'images de Paint sous Windows 11 (26H2). Les abonnements démarrent à 9,99 $ par mois. Microsoft n'a publié aucun communiqué officiel.",
+      "pourquoi": "Utile à savoir si vous administrez des postes Windows 11 où ces fonctions étaient gratuites.",
+      "url": "https://windows.developpez.com/actu/390603/Microsoft-rend-payants-les-sept-outils-d-IA-de-Notepad-et-celui-de-creation-d-images-de-Paint-sous-Windows-11-Les-abonnements-commencent-a-9-99-par-mois/",
+      "date": "2026-12-28T15:08:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Le code source original du ver Morris retrouvé après 38 ans",
+      "resume": "Un billet relayé sur Lobsters raconte la récupération du code source d'origine du ver Morris, 38 ans après.",
+      "pourquoi": "Un morceau d'histoire de la sécurité informatique.",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "date": "2026-12-29T02:54:04+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51095312",
+        "points": 183,
+        "comments": 39
+      }
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "OpenSSH 10.7 : clé ECDSA P-384 par défaut, signatures hybrides post-quantiques et nombreux correctifs",
+      "resume": "OpenSSH 10.7 fait passer le type de clé par défaut de ssh-keygen d'Ed25519 à ECDSA P-384 (Ed25519 reste disponible avec -t ed25519) et ajoute les signatures hybrides ML-DSA-87/ECDSA P-384. Il corrige une faille use-after-free exploitable à distance dans le client SSH en mode multiplexage, ainsi qu'une substitution de ticket Kerberos. Le serveur SFTP bloque désormais procfs par défaut (option -O allow-procfs pour le rétablir). Le projet prévoit des versions plus fréquentes face à l'afflux de rapports assistés par IA.",
+      "pourquoi": "À mettre à jour sur vos serveurs et clients, et à noter si vos scripts génèrent des clés sans préciser le type.",
+      "url": "https://linuxiac.com/openssh-10-7-released-with-an-unprecedented-number-of-bug-fixes/",
+      "date": "2026-12-28T13:54:12+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Rsync 3.5.3 corrige deux failles du démon et plusieurs bugs de perte de données",
+      "resume": "Rsync 3.5.3 corrige deux failles de gravité moyenne dans les règles d'accès du démon (CVE-2026-155834 et CVE-2026-155835), corrige des cas de perte de données avec --append et --sparse ou avec --inplace et --backup, et règle une régression de --link-dest. Il ajoute les sommes de contrôle SHA-256 et SHA-3 et l'option --fuzzy-tree.",
+      "pourquoi": "À mettre à jour si vous faites des sauvegardes incrémentales avec --link-dest ou exposez un démon rsync.",
+      "url": "https://linuxiac.com/rsync-3-5-3-released-with-security-fixes-sha-3-checksum-support/",
+      "date": "2026-12-28T22:17:21+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Gitea 29 : plus de 150 correctifs de sécurité, file de fusion et jetons OIDC",
+      "resume": "Gitea 29 corrige plus de 150 failles de sécurité, dont les détails sont retenus environ deux semaines. Il ajoute les files de fusion, les releases immuables, l'automatisation des tableaux de projet, les groupes de runners et les jetons OIDC de courte durée pour s'authentifier auprès d'AWS ou d'Azure. Il exige Git 2.43 ou plus récent, hors 2.43.1.",
+      "pourquoi": "Mise à jour prioritaire pour qui auto-héberge Gitea, avec un bonus côté CI.",
+      "url": "https://linuxiac.com/gitea-29-released-with-over-150-security-fixes-merge-queues/",
+      "date": "2026-12-28T19:47:59+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Numerama",
+      "titre": "Le code source de Windows 3.1 publié sur Internet Archive",
+      "resume": "Le code source de Windows 3.1 a été mis en ligne le jour de Noël sur Internet Archive, sans autorisation connue de Microsoft. Il provient d'un CD lié à un système d'exploitation d'IBM, et des passionnés ont déjà réussi à le faire fonctionner.",
+      "pourquoi": "Intéressera les amateurs d'histoire des systèmes ; le code reste protégé par le droit d'auteur.",
+      "url": "https://www.numerama.com/cyberguerre/2408941-deniche-sur-un-vieux-cd-lie-a-ibm-un-anonyme-a-publie-le-code-source-de-windows-3-1-34-ans-apres-sa-sortie.html",
+      "date": "2026-12-28T16:05:54+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "GeForce RTX 4080 : un outil libre réactive 256 cœurs CUDA sans flasher le VBIOS",
+      "resume": "L'outil libre nv-uefi-unlocker, lancé en octobre, a permis à un utilisateur de Reddit de faire passer une RTX 4080 de 9 728 à 9 984 cœurs CUDA sans modifier le VBIOS. La carte passe de 39,3 à 40,4 téraflops en FP32, soit un gain mesuré de 2,6 % en calcul. Le déblocage exige de désactiver le Secure Boot, et tous les exemplaires ne sont pas concernés.",
+      "pourquoi": "De la bidouille matérielle sans modification permanente, avec des limites à connaître.",
+      "url": "https://www.frandroid.com/marques/nvidia/3379351_nvidia-geforce-4080-des-modders-ajoutent-256-coeurs-cuda-sans-soudure-ni-flash",
+      "date": "2026-12-29T06:46:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Korben",
+      "titre": "Un réseau de neurones injecté dans la mémoire de Super Mario Bros. finit le monde 1-1",
+      "resume": "Will Echols a glissé un réseau de neurones dans la mémoire de Super Mario Bros. en passant par les ports manette. Mario termine le monde 1-1 tout seul, sur émulateur.",
+      "pourquoi": "Une bidouille IA et rétro amusante.",
+      "url": "https://korben.info/reseaux-neurones-super-mario-bros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-28T13:04:39+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Korben",
+      "titre": "Dope OS : un GIF renommé en .html démarre Linux et Doom dans le navigateur",
+      "resume": "Il suffit de renommer le GIF de Dope OS en .html pour qu'un Linux avec Doom démarre dans le navigateur. Korben explique aussi comment y mettre son propre programme.",
+      "pourquoi": "Un joli hack pour comprendre les fichiers polyglottes.",
+      "url": "https://korben.info/dope-os-linux-doom-gif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-28T07:44:27+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "Falcom prépare un nouveau Ys pour les 40 ans de la série",
+      "resume": "Dans un entretien à Weekly Famitsu, le président de Nihon Falcom, Toshihiro Kondo, évoque le prochain Ys, le Dragon Slayer Project, l'avenir de Kyoto Xanadu et un titre inédit développé en interne.",
+      "pourquoi": "Bonne nouvelle pour les fans d'action-RPG japonais.",
+      "url": "https://www.gamekult.com/actualite/falcom-un-nouveau-ys-est-en-developpement-pour-les-40-ans-de-la-serie-3050873672.html",
+      "date": "2026-12-28T13:54:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Kingdom Hearts 4 sortira en 2027, confirme son codirecteur",
+      "resume": "Le codirecteur Tai Yasue a confirmé que 2027 sera l'année de sortie de Kingdom Hearts 4.",
+      "pourquoi": "Fixe enfin une échéance pour un jeu très attendu.",
+      "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+      "date": "2026-12-28T10:59:30+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Pokémon Winds and Waves : le développement avance, sans date plus précise que 2027",
+      "resume": "Game Freak affirme que le développement de Pokémon Winds and Waves se poursuit bien, sans préciser la fenêtre de sortie de 2027 déjà annoncée. Des images de gameplay ont fuité.",
+      "pourquoi": "Pas de date ferme, mais le calendrier 2027 tient.",
+      "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+      "date": "2026-12-28T12:20:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "La VGHF reçoit des notes de conception inédites de GoldenEye 007",
+      "resume": "La Video Game History Foundation a reçu un dossier de documents et d'images sur le développement de GoldenEye 007 sur N64, créé par Rare. Il a été donné par une personne qui souhaitait rester anonyme.",
+      "pourquoi": "Un apport précieux pour la préservation de l'histoire du jeu vidéo.",
+      "url": "https://www.timeextension.com/news/2026/12/pay-attention-007-vghf-receives-rare-unseen-design-notes-from-n64-classic-goldeneye-007",
+      "date": "2026-12-28T17:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Mega Man II sur Game Boy reçoit une mise à jour de fans pour ses 35 ans",
+      "resume": "Rockman World 2 Improvement, un projet de fans, modifie les commandes et l'équilibrage du jeu et ajoute notamment une nouvelle bande-son, pour les 35 ans de Mega Man II sur Game Boy.",
+      "pourquoi": "Une bonne raison de rejouer à un épisode peu apprécié.",
+      "url": "https://www.timeextension.com/news/2026/12/game-boy-mega-man-ii-receives-unofficial-35th-anniversary-update-inc-fixes-tweaks-new-ost-and-more",
+      "date": "2026-12-28T14:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Retro Dodo",
+      "titre": "Un jeu de fans Pokémon TCG Advance arrive sur Game Boy Advance",
+      "resume": "Le développeur Adoomie propose un jeu de fans imaginant une suite du Pokémon Trading Card Game sur Game Boy Advance.",
+      "pourquoi": "Pour les nostalgiques du jeu de cartes sur Game Boy.",
+      "url": "https://retrododo.com/a-new-pokemon-tcg-advance-fan-game-is-here-for-your-gba/",
+      "date": "2026-12-28T16:56:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "Artemis III : le premier étage de la fusée SLS est arrivé sur le pas de tir 39B",
+      "resume": "Le « short stack » de la SLS d'Artemis III, composé de l'étage principal et des propulseurs, a quitté le bâtiment d'assemblage lundi 28 décembre vers 6 h EST et est arrivé sur le pas de tir 39B vers 16 h EST. Un test de remplissage pour détecter les fuites d'hydrogène est prévu le 6 janvier.",
+      "pourquoi": "Étape de préparation d'une mission en orbite terrestre avec les atterrisseurs lunaires de Blue Origin et SpaceX.",
+      "url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "date": "2026-12-28T11:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Sciences et Avenir",
+      "titre": "ISS : une troisième sortie dans l'espace sera nécessaire pour réparer le refroidissement",
+      "resume": "Privée de l'un de ses deux circuits de refroidissement, l'ISS a dû éteindre ses équipements non essentiels. Deux astronautes ont passé plus de six heures dans le vide pour remplacer la pompe en panne, mais il faudra ressortir.",
+      "pourquoi": "Suivi d'une panne qui bouscule la routine de la station.",
+      "url": "https://www.sciencesetavenir.fr/espace/panne-sur-l-iss-sortie-spatiale-de-deux-astronautes-pour-une-reparation_197228?xtor=RSS-9",
+      "date": "2026-12-28T12:07:23+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Numerama",
+      "titre": "Vega C place six satellites radar italiens en orbite, Ariane 6 reste clouée au sol",
+      "resume": "Une fusée Vega C a lancé six satellites radar italiens Nimbus SAR lundi 28 décembre depuis Kourou, avec cinq jours de retard. Ariane 6 reste bloquée au sol jusqu'en janvier.",
+      "pourquoi": "Un lancement européen réussi malgré le retard d'Ariane 6.",
+      "url": "https://www.numerama.com/sciences/2408879-la-petite-fusee-vega-c-a-profite-du-couac-dariane-6-pour-la-doubler-sur-le-pas-de-tir-de-kourou.html",
+      "date": "2026-12-28T16:43:43+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "HN (MCP)",
+      "titre": "FastAPI gère désormais MCP grâce à FastMCP",
+      "resume": "Le tutoriel officiel montre comment exposer une fonction comme outil MCP avec le décorateur @mcp.tool, ou réutiliser un même endpoint comme outil avec app.mcp. Attention : par défaut, toute personne qui atteint le serveur MCP peut appeler ses outils, et les dépendances FastAPI ne s'appliquent pas aux outils MCP. Il faut passer un fournisseur d'authentification FastMCP via app.mcp(auth=...).",
+      "pourquoi": "Pratique pour exposer une API Python à des agents IA, à condition de sécuriser l'accès.",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "date": "2026-12-28T12:43:26+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51086720",
+        "points": 206,
+        "comments": 45
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Empêcher Claude Code de contourner PHPStan avec un hook PreToolUse",
+      "resume": "Un ignore, une baseline ou un niveau abaissé suffisent à faire repasser PHPStan au vert sans rien corriger. L'article propose de bloquer ces gestes avec un hook PreToolUse, un cliquet en CI et CODEOWNERS.",
+      "pourquoi": "Utile pour garder le contrôle de la qualité quand un agent code à votre place.",
+      "url": "https://the-bearded-bear.com/blog/empecher-claude-code-contourner-phpstan-baseline-ignore",
+      "date": "2026-12-29T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
