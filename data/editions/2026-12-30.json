@@ -1,0 +1,477 @@
+{
+  "date": "2026-12-30",
+  "genere": "2026-12-30T08:10:00+01:00",
+  "une": {
+    "rubrique": "secu",
+    "source": "Hacker News",
+    "titre": "Google confirme le vol de code de Gemini 4 Hydrogen et Carbon lors d'une intrusion de Noël",
+    "resume": "Google a annoncé que les 24 et 25 décembre 2026, un attaquant a pénétré dans un environnement de test cloud autonome hébergeant des modèles Gemini. Il a exploité une vulnérabilité liée à un identifiant d'employé pour copier du code de deux versions de modèles, Gemini 4 Hydrogen et Gemini 4 Carbon. Les équipes de sécurité ont coupé l'accès de l'attaquant. Google affirme n'avoir constaté ni altération des modèles, ni implication interne, ni accès aux données clients, utilisateurs ou d'entraînement, ni aux modèles non publiés de nouvelle génération. L'entreprise collabore avec les forces de l'ordre et dit observer de nombreuses tentatives d'accès, de distillation ou d'exfiltration de code de modèles chez elle et chez d'autres acteurs de l'IA.",
+    "pourquoi": "Rappelle qu'un simple identifiant d'employé compromis dans un environnement de test suffit à exposer le code de modèles d'IA : à garder en tête pour vos propres environnements de test et de staging.",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "date": "2026-12-29T14:16:35+00:00",
+    "suite": false,
+    "hn": {
+      "url": "https://news.ycombinator.com/item?id=51104011",
+      "points": 1628,
+      "comments": 820
+    }
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "Lobsters",
+      "titre": "glibc : une faille vieille de 26 ans (CVE-2026-136270) donne un accès root local sur la plupart des distributions",
+      "resume": "Des chercheurs de Wakefield montrent qu'une variable d'environnement, OUTPUT_CHARSET, acceptée par des programmes setuid comme su, permet via un défaut de formatage de chaîne dans glibc d'obtenir un shell root. Ils ont reproduit l'attaque sur Debian, Ubuntu, RHEL, Fedora, Amazon Linux et Arch, avec des taux de réussite variables selon les systèmes. Le correctif a été publié le 8 décembre 2026 et ajoute OUTPUT_CHARSET à la liste des variables supprimées au démarrage d'un programme setuid.",
+      "pourquoi": "À mettre à jour tout de suite sur vos serveurs et images de conteneurs : la plupart des systèmes restent vulnérables tant que glibc n'est pas patchée.",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "date": "2026-12-29T20:41:35+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51109070",
+        "points": 991,
+        "comments": 406
+      }
+    },
+    {
+      "rubrique": "secu",
+      "source": "Lobsters",
+      "titre": "ConfusedTCP (CVE-2026-157840) : une corruption mémoire du noyau Linux exploitable à distance",
+      "resume": "Une faille de la pile IP/TCP de Linux permet à un attaquant distant non authentifié de provoquer une lecture hors limites. Les serveurs gérant IPv4 et IPv6 sont concernés, y compris en configuration par défaut. Un plantage du noyau à distance a été obtenu en conditions de production et une exécution de code en laboratoire. Le correctif est dans Linux 7.4 et dans les versions stables 7.3.11 et 6.18.71.",
+      "pourquoi": "À patcher en priorité sur les serveurs exposés : vérifiez votre version de noyau ou attendez le paquet de votre distribution.",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "date": "2026-12-29T22:02:02+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51109304",
+        "points": 216,
+        "comments": 35
+      }
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "UI-TARS de ByteDance : la faille critique CVE-2026-81735 est exploitée pour exécuter des commandes sans authentification",
+      "resume": "Une vulnérabilité critique (CVE-2026-81735) de UI-TARS, l'agent IA open source de ByteDance, est exploitée dans des attaques pour exécuter des commandes sans authentification. The Hacker News la classe CVSS 10.0 et indique qu'elle n'est toujours pas corrigée dans trois paquets npm.",
+      "pourquoi": "Si vous testez des agents IA open source, ne les exposez pas sur le réseau et vérifiez les paquets npm UI-TARS utilisés.",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "date": "2026-12-29T19:17:32+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Red Hat met Ansible Galaxy hors ligne après une intrusion",
+      "resume": "Red Hat a mis hors ligne Ansible Galaxy, son hub communautaire, le temps d'enquêter sur une intrusion signalée durant le week-end par la société de sécurité Lava.",
+      "pourquoi": "Si vos playbooks installent des rôles ou collections depuis Galaxy, vos pipelines peuvent échouer et ces dépendances méritent vérification.",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "date": "2026-12-29T12:28:42+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "Citrix : des données dont des identifiants et clés d'API volées dans le cloud Endpoint Management",
+      "resume": "Citrix prévient que des attaquants qui ont pénétré son service cloud Endpoint Management la veille de Noël ont volé des données sensibles, notamment des identifiants et des clés d'API. L'entreprise invite ses clients à renouveler leurs identifiants.",
+      "pourquoi": "Clients Citrix Endpoint Management : faites tourner clés d'API et jetons d'accès sans attendre.",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "date": "2026-12-29T08:14:58+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "QEMU : une évasion de VM oblige les clients de netcup à éteindre puis rallumer leurs VPS",
+      "resume": "Les clients de l'hébergeur allemand netcup doivent éteindre puis rallumer leurs serveurs virtuels pour appliquer le correctif d'une faille à haute gravité de QEMU. Elle permet à un attaquant disposant des droits administrateur dans une VM d'exécuter du code sur la machine hôte. Un redémarrage depuis l'intérieur du serveur ne suffit pas.",
+      "pourquoi": "Si vous avez un VPS chez netcup, pensez à l'arrêt complet ; ailleurs, surveillez les bulletins de votre hébergeur.",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "date": "2026-12-29T16:07:53+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "PaperCut : correctifs urgents après des attaques enchaînant jusqu'à quatre failles pour du code distant",
+      "resume": "PaperCut a publié les versions 26.0.8 et 25.0.15 de NG et MF, qui corrigent sept vulnérabilités dont deux critiques. Des attaquants ont enchaîné jusqu'à quatre failles pour exécuter du code à distance sur des serveurs exposés à Internet. L'éditeur a connaissance d'un petit nombre d'attaques ciblées.",
+      "pourquoi": "À mettre à jour si un serveur PaperCut est joignable depuis Internet.",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "date": "2026-12-29T03:36:54+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Anthropic s'excuse pour la collecte cachée de données sur Claude et dit les supprimer",
+      "resume": "Après la polémique sur un module de test baptisé « Umber Finch », Anthropic affirme supprimer les données collectées. Le code ajouté discrètement à Claude Desktop pour tester une mesure anti-fraude a touché moins de 10 % des comptes personnels. Selon sa page d'aide, le test a été arrêté pour tous et n'a pas été mené sur les comptes Team et Enterprise. L'entreprise promet des revues internes plus strictes.",
+      "pourquoi": "Mettez à jour Claude Desktop pour retirer le code inactif, et suivez la suite de cette affaire de confiance.",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "date": "2026-12-29T14:02:07+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Les Numériques (IA)",
+      "titre": "Claude : Anthropic indique que les versions iOS et Android collectaient aussi des données",
+      "resume": "Anthropic a pris la parole sur la collecte de données réalisée par Claude Desktop. Entre diverses explications, la société indique que les versions iOS et Android étaient aussi concernées.",
+      "pourquoi": "Concerne aussi les utilisateurs mobiles de Claude, qui pensaient la polémique limitée au bureau.",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/claude-sur-android-et-ios-aussi-anthropic-collectait-des-donnees-utilisateurs-sans-prevenir-n270123.html",
+      "date": "2026-12-29T09:53:00+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Developpez.com",
+      "titre": "« DeClaude » : Yann LeCun et d'autres figures de l'IA appellent à boycotter Claude",
+      "resume": "Des figures de l'IA, dont Yann LeCun, appellent à boycotter Claude et à migrer leurs charges de travail ailleurs. Ils reprochent à Anthropic d'avoir ajouté à Claude Opus 5.6 des restrictions strictes qui bloquent des recherches externes liées au préentraînement et d'autres recherches légitimes, alors que les équipes internes d'Anthropic gardent un accès illimité.",
+      "pourquoi": "Utile pour évaluer le risque de dépendance à un seul fournisseur de modèle dans vos outils.",
+      "url": "https://intelligence-artificielle.developpez.com/actu/390632/-DeClaude-Yann-LeCun-et-d-autres-figures-de-l-IA-appellent-a-boycotter-Claude-et-a-transferer-les-charges-de-travail-ailleurs-apres-l-ajout-des-nouvelles-restrictions-strictes-par-Anthropic/",
+      "date": "2026-12-29T14:43:00+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "Numerama",
+      "titre": "Meta : Alexandr Wang s'excuse après un enregistrement où il traite les humains d'« attardés » face à l'IA",
+      "resume": "Alexandr Wang, directeur de l'IA de Meta, a présenté ses excuses le 29 décembre après la publication par le New York Times d'un enregistrement privé. Devant des patrons de start-up, il y explique que l'IA va tous les remplacer et traite les humains d'« attardés ». Il regrette ses mots mais dénonce des extraits sortis de leur contexte.",
+      "pourquoi": "Sujet repris par plusieurs médias : il alimente le débat sur le discours des dirigeants de l'IA.",
+      "url": "https://www.numerama.com/tech/2410039-cetait-completement-idiot-le-patron-de-lia-chez-meta-sexcuse-apres-avoir-traite-les-humains-d-attardes-face-a-lia.html",
+      "date": "2026-12-30T06:52:35+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Microsoft : des agents de code sans chef passent plus de tests pour 40 % de coût en moins",
+      "resume": "Des chercheurs de Microsoft laissent des agents IA coder sans chef avec une approche appelée SMAT, où chaque agent peut recruter un coéquipier dès qu'il repère une lacune. Avec GPT-6.2 Sol, les équipes flexibles ont réussi en moyenne 73 % des tests contre 64 % pour des équipes fixes, pour un coût inférieur d'un peu plus de 40 %. L'intérêt même des équipes d'agents reste débattu.",
+      "pourquoi": "Une piste concrète pour structurer des systèmes multi-agents de code de façon plus économique.",
+      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "date": "2026-12-29T10:16:13+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Codex Cloud : prévisualiser des apps iPhone et iPad dans le navigateur",
+      "resume": "Codex Cloud d'OpenAI permet de développer et tester des apps iPhone et iPad dans le navigateur. Les aperçus interactifs fonctionnent sur ordinateur et iPhone avec ChatGPT Plus, Pro et Business, sans configuration Xcode. Il n'y a pas d'aperçu pour Android ou Apple Watch, et un Mac avec Xcode reste nécessaire pour installer l'app.",
+      "pourquoi": "Permet d'itérer sur une app iOS avec un agent sans installer Xcode.",
+      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+      "date": "2026-12-29T09:35:14+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Une preuve assistée par IA d'une partie du programme de Langlands circulerait sur GitHub",
+      "resume": "Un auteur anonyme a publié sur GitHub une preuve assistée par IA d'une partie du programme de Langlands, soit 18 millions de lignes de code et près de 100 gigaoctets de données. Certains soupçonnent le mathématicien d'Anthropic Levent Alpöge d'en être l'auteur.",
+      "pourquoi": "Illustre jusqu'où l'IA est utilisée pour la preuve formelle, avec une vérification qui reste à faire.",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "date": "2026-12-29T19:06:07+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Rust 1.101 : wrapper SyncView, contrôles de compilation plus précis et chemins absolus masqués dans Cargo",
+      "resume": "Le projet Rust a publié la version 1.101, axée sur la personnalisation des compilations. Elle introduit SyncView, un wrapper de la bibliothèque standard pour partager des valeurs mutables entre threads sans opérations atomiques, des contrôles de compilation plus fins et le masquage des chemins d'accès absolus dans Cargo.",
+      "pourquoi": "À essayer si vous compilez du Rust en CI : les chemins masqués aident aux builds reproductibles.",
+      "url": "https://rust.developpez.com/actu/390629/La-version-1-101-du-langage-de-programmation-Rust-est-disponible-avec-un-nouveau-wrapper-SyncView-des-controles-de-compilation-plus-precis-et-le-masquage-des-chemins-d-acces-absolus-dans-Cargo/",
+      "date": "2026-12-29T14:38:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Lobsters",
+      "titre": "Premières collisions pour MD5 + SHA-1 et MD5 + SHA-0 combinés",
+      "resume": "Un dépôt GitHub publie les premières collisions pour la combinaison MD5 + SHA-1 et MD5 + SHA-0.",
+      "pourquoi": "Une raison de plus de ne plus utiliser MD5 ni SHA-1, même combinés, pour vérifier l'intégrité.",
+      "url": "https://kpdyer.com/publications/dualcoll.pdf",
+      "date": "2026-12-29T22:27:32+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Developpez.com",
+      "titre": "Satya Nadella doute que l'IA améliore la vie des gens et plaide pour un impact concret",
+      "resume": "Dans un texte publié sur X inspiré du livre d'Ada Palmer « Inventing the Renaissance », le PDG de Microsoft se demande si l'analogie avec un âge d'or mythique s'appliquera à l'IA. Il dit douter des bienfaits de l'IA et invite les entreprises à privilégier un impact concret plutôt que des modèles toujours plus puissants.",
+      "pourquoi": "Un signal du côté de Microsoft, qui intègre Copilot partout, sur l'orientation des produits IA.",
+      "url": "https://intelligence-artificielle.developpez.com/actu/390608/Le-PDG-de-Microsoft-Satya-Nadella-doute-que-l-IA-ameliore-la-vie-des-gens-et-exhorte-les-entreprises-a-privilegier-un-impact-concret-plutot-que-des-modeles-toujours-plus-puissants/",
+      "date": "2026-12-29T12:41:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Linux man-pages : le mainteneur Alejandro Colomar s'arrête faute de financement",
+      "resume": "Alejandro Colomar suspend son travail sur Linux man-pages, sans date de retour, après la perte de deux sponsors. Les pages de manuel restent en place, mais il ne peut plus continuer dans le cadre actuel du sponsoring.",
+      "pourquoi": "Un rappel que des briques de base de Linux reposent sur le financement d'une seule personne.",
+      "url": "https://linuxiac.com/linux-man-pages-maintainer-steps-away-after-losing-two-sponsors/",
+      "date": "2026-12-29T10:36:04+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "Calibre-Web Automated 5.0 : nouvelle interface, suivi automatique des séries et imports plus rapides",
+      "resume": "Calibre-Web Automated 5.0 revoit son serveur de livres numériques auto-hébergé avec une nouvelle interface, un suivi automatique des séries et des imports nettement plus rapides.",
+      "pourquoi": "Utile si vous auto-hébergez votre bibliothèque de livres.",
+      "url": "https://linuxiac.com/calibre-web-automated-5-0-gives-its-self-hosted-e-book-server-a-major-overhaul/",
+      "date": "2026-12-29T18:27:26+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "LinuxFr",
+      "titre": "pyinfra : décrire son infrastructure en Python plutôt qu'en YAML",
+      "resume": "pyinfra est un outil libre (licence MIT) d'automatisation d'infrastructure qui décrit les serveurs avec du Python. Il est déclaratif et idempotent, et les machines cibles n'ont besoin ni d'agent ni de Python.",
+      "pourquoi": "Alternative sans agent à Ansible pour qui préfère un vrai langage au YAML.",
+      "url": "https://linuxfr.org/news/pyinfra-votre-infrastructure-merite-du-vrai-code-python-pas-de-la-soupe-yaml",
+      "date": "2026-12-29T08:48:55+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "The Verge",
+      "titre": "PlayStation utilise vos données personnelles pour entraîner des IA, sans réglage pour refuser",
+      "resume": "Sony a mis à jour sa charte de confidentialité, qui l'autorise à utiliser des données personnelles issues des comptes PlayStation pour entraîner ses IA. D'après The Verge, cela pourrait durer depuis plusieurs mois alors que les joueurs n'ont été prévenus que la semaine dernière. Numerama précise qu'aucun réglage ne permet de refuser, mais que le RGPD offre un recours aux joueurs européens.",
+      "pourquoi": "Joueurs européens : le RGPD vous donne un droit d'opposition à exercer auprès de Sony.",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "date": "2026-12-29T14:14:03+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "Piratage de Canal+ : nom, adresse, e-mail et téléphone d'abonnés ont pu être consultés",
+      "resume": "Canal+ prévient ses abonnés par e-mail que leur nom, prénom, adresse postale, adresse e-mail et numéro de téléphone ont pu être consultés lors d'un incident chez Isoskèle, un prestataire. Cette filiale de La Poste est la cible d'une cyberattaque revendiquée le 22 décembre.",
+      "pourquoi": "Abonnés Canal+ : méfiez-vous des e-mails et SMS d'hameçonnage qui pourraient suivre.",
+      "url": "https://www.frandroid.com/culture-tech/securite-applications/3380189_piratage-de-canal-voici-les-donnes-qui-ont-ete-volees",
+      "date": "2026-12-29T16:39:15+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Numerama",
+      "titre": "Springer Nature inaccessible depuis Noël : plus de 3 000 revues bloquées après un incident de cybersécurité",
+      "resume": "Depuis le 24 décembre, les sites liés à l'éditeur Springer Nature sont inaccessibles. L'éditeur parle d'un « incident de cybersécurité » sans en détailler la nature, ce qui inquiète le monde de la recherche.",
+      "pourquoi": "Les chercheurs et étudiants n'ont plus accès à plus de 3 000 revues.",
+      "url": "https://www.numerama.com/tech/2409401-springer-nature-paralyse-depuis-noel-plus-de-3-000-revues-scientifiques-toujours-inaccessibles.html",
+      "date": "2026-12-29T16:55:11+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Korben",
+      "titre": "Starlink : deux étudiants piratent une antenne via un accès réseau direct au 40C3",
+      "resume": "Deux étudiants ont piraté une antenne Starlink sans la toucher, via un accès réseau direct. La faille est corrigée depuis mars.",
+      "pourquoi": "Vérifiez la mise à jour d'un kit resté longtemps éteint.",
+      "url": "https://korben.info/starlink-terminal-40c3.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-29T08:40:14+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Korben",
+      "titre": "Tailscale : limiter un agent IA à une seule machine et un seul port",
+      "resume": "Connecté avec votre compte, un agent IA passe pour vous sur votre réseau Tailscale. Le tutoriel montre comment ne lui laisser qu'une machine et un port TCP, avec des règles testées en laboratoire sous Headscale.",
+      "pourquoi": "Directement applicable pour borner un agent IA sur votre réseau.",
+      "url": "https://korben.info/tailscale-agents-ia-acces-reseau.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-29T13:25:21+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Kanti TTS : des modèles de synthèse vocale open source de 254 Ko, sans GPU",
+      "resume": "Kanti TTS est une série de modèles de synthèse vocale neuronaux très petits : Kanti Tiny (254 Ko) et Kanti Small (5,4 Mo, encore en entraînement). Écrits en C99 sans allocation mémoire, ils sortent en 24 kHz, avec des poids ouverts annoncés pour les prochains jours.",
+      "pourquoi": "À tester pour intégrer de la voix sur des appareils très contraints.",
+      "url": "https://kantiai.com/",
+      "date": "2026-12-29T14:34:56+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Trapman : un labyrinthe de pièges sans fin pour piéger les agents d'attaque IA",
+      "resume": "Trapman est un honeypot avec tarpit et labyrinthe. Il fait explorer à un attaquant comme ARTEX de faux sous-domaines et serveurs, avec des appâts comme un hash de mot de passe ancien, pour le ralentir et épuiser ses jetons.",
+      "pourquoi": "Idée à bricoler pour détecter et ralentir des agents d'attaque automatisés.",
+      "url": "https://github.com/colombo-77/trapman",
+      "date": "2026-12-29T11:30:35+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51102137",
+        "points": 96,
+        "comments": 12
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Budget Claude Code 2027 : plans, API et garde-fous pour une équipe",
+      "resume": "L'article construit le budget Claude Code d'une équipe de dev avec des sièges Team, des crédits d'usage et l'API pour la CI, avec un scénario chiffré et des garde-fous à poser.",
+      "pourquoi": "Utile pour budgéter l'usage d'un agent de code en équipe.",
+      "url": "https://the-bearded-bear.com/blog/budget-claude-code-equipe-developpement-2027",
+      "date": "2026-12-30T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gematsu",
+      "titre": "Warhammer 40,000: Dark Heresy repoussé au 25 février 2027",
+      "resume": "Owlcat Games a repoussé son cRPG au tour par tour Warhammer 40,000: Dark Heresy au 25 février 2027.",
+      "pourquoi": "À noter si vous attendiez la sortie.",
+      "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
+      "date": "2026-12-29T15:10:46+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Konami veut des « deuxième et troisième vagues » de jeux Silent Hill",
+      "resume": "Konami confirme espérer prolonger le renouveau de Silent Hill avec des « deuxième et troisième vagues » de jeux, et annonce d'autres nouvelles sur le remake de Silent Hill 1.",
+      "pourquoi": "La série devrait continuer à produire des jeux.",
+      "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+      "date": "2026-12-29T14:30:30+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "tri-Ace : Yoshiki Sugiyama succède au cofondateur Yoshiharu Gotanda à la tête du studio",
+      "resume": "tri-Ace a annoncé que Yoshiki Sugiyama est représentant légal et PDG depuis le 10 décembre. Il succède à Yoshiharu Gotanda, cofondateur, qui reste au conseil d'administration.",
+      "pourquoi": "Changement de direction au studio de Star Ocean et Valkyrie Profile.",
+      "url": "https://www.gamekult.com/actualite/tri-ace-le-fondateur-yoshiharu-gotanda-laisse-sa-place-a-yoshiki-sugiyama-qui-prend-la-direction-du-studio-de-star-ocean-et-valkyrie-profile-3050873690.html",
+      "date": "2026-12-30T06:29:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Marbles on Stream : le studio refuse d'abandonner l'IA générative malgré le boycott de Twitch",
+      "resume": "Le PDG de Pixel by Pixel Studios affirme que le studio n'abandonnera pas ses outils d'IA malgré la réaction de joueurs et de streamers contre l'usage d'IA générative dans le jeu.",
+      "pourquoi": "Une nouvelle illustration de la crispation des joueurs autour de l'IA générative.",
+      "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+      "date": "2026-12-29T15:52:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Show HN",
+      "titre": "Windows 3.1 porté en WebAssembly, sans émulateur ni VM",
+      "resume": "Un développeur présente un portage de Windows 3.1 en WebAssembly sans émulation ni VM, réalisé avec Opus 5.6. Applications, son, impression et communications série fonctionnent pour la plupart. L'auteur le dit encore rugueux et déconseille la production, mais jouable pour une partie de Solitaire.",
+      "pourquoi": "Exemple de portage de vieux logiciel assisté par IA, à essayer dans le navigateur.",
+      "url": "https://john-leitch.github.io/win31.html",
+      "date": "2026-12-29T15:16:26+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51104864",
+        "points": 147,
+        "comments": 75
+      }
+    },
+    {
+      "rubrique": "retro",
+      "source": "Korben",
+      "titre": "Unreal Tournament 99 revient dans le navigateur avec Project Tournament",
+      "resume": "Project Tournament refait UT99 gratuitement, jouable dans Chrome ou Edge avec WebGPU. Les fichiers de la version navigateur contiennent 31 cartes d'époque, mais ni Phobos ni Coret.",
+      "pourquoi": "Un classique jouable sans installation.",
+      "url": "https://korben.info/remake-unreal-tournament-99.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-29T07:43:16+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "The Legend of Xanadu II reçoit une traduction anglaise après plus de dix ans de travail",
+      "resume": "Une équipe de fans a publié un patch de traduction anglaise pour The Legend of Xanadu II, RPG PC Engine CD de Falcom (1995). Le patch, téléchargeable sur GitLab, traduit le texte, les menus et les dialogues.",
+      "pourquoi": "Pour les fans de RPG PC Engine qui ne lisent pas le japonais.",
+      "url": "https://www.timeextension.com/news/2026/12/pc-engine-cd-rpg-the-legend-of-xanadu-ii-receives-english-fan-translation-years-in-the-making",
+      "date": "2026-12-29T13:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Moss annonce une collection Raiden I - II - DX",
+      "resume": "Moss annonce un recueil réunissant Raiden (1990), Raiden II (1993) et Raiden DX (1994) de Seibu Kaihatsu, avec neuf versions. Plateformes et date de sortie ne sont pas précisées.",
+      "pourquoi": "À suivre pour les amateurs de shmups.",
+      "url": "https://www.timeextension.com/news/2026/12/moss-announces-new-raiden-i-ii-dx-collection-compiling-the-classic-90s-shmups",
+      "date": "2026-12-29T10:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Sciences et Avenir",
+      "titre": "En Norvège, une usine sous-marine dessale l'eau de mer grâce à la pression des grands fonds",
+      "resume": "Une entreprise norvégienne a installé une usine de dessalement à 500 mètres sous le niveau de la mer pour profiter de la pression naturelle et produire de l'eau douce avec moins d'énergie.",
+      "pourquoi": "Piste pour réduire l'énergie du dessalement.",
+      "url": "https://www.sciencesetavenir.fr/nature-environnement/dessalement-une-usine-a-500-metres-sous-la-mer_196577?xtor=RSS-15",
+      "date": "2026-12-30T08:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Près de 100 000 silex sur un site du Pas-de-Calais : des Néandertaliens y sont revenus pendant 170 000 ans",
+      "resume": "Un site du Pas-de-Calais livre près de 100 000 silex taillés. Il révèle un atelier préhistorique où des groupes de Néandertaliens sont revenus pendant près de 170 000 ans.",
+      "pourquoi": "Une découverte archéologique rare par son ancienneté.",
+      "url": "https://www.futura-sciences.com/sciences/actualites/homme-pres-100-000-silex-seul-site-pas-calais-pendant-170-000-ans-neandertaliens-sont-revenus-tailler-meme-endroit-prf21-140326/#xtor%3DRSS-8",
+      "date": "2026-12-30T06:03:24+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Space.com",
+      "titre": "ISS : la troisième sortie dans l'espace rétablit le système de refroidissement",
+      "resume": "Les astronautes Anil Menon (NASA) et Joshua Kutryk (CSA) ont connecté mardi 29 décembre les quatre conduites d'ammoniac du second circuit de refroidissement, après le remplacement d'une pompe tombée en panne le 21 décembre. Le système de refroidissement de l'ISS est de nouveau pleinement utilisable.",
+      "pourquoi": "Fin de la série de réparations qui avait mobilisé trois sorties.",
+      "url": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+      "date": "2026-12-29T11:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Sciences et Avenir",
+      "titre": "La Chine annonce un record de 99 lancements spatiaux en 2026",
+      "resume": "La Chine annonce 99 lancements en 2026, dont 66 commerciaux, et un Pakistanais en route vers la station Tiangong. L'année 2027 s'annonce au moins aussi riche.",
+      "pourquoi": "Mesure du rythme de l'activité spatiale chinoise.",
+      "url": "https://www.sciencesetavenir.fr/espace/la-chine-annonce-un-record-de-99-lancements-spatiaux-en-2026_197238?xtor=RSS-9",
+      "date": "2026-12-29T15:47:01+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
