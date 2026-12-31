@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-31",
+  "genere": "2026-12-31T08:10:00+01:00",
+  "une": {
+    "rubrique": "secu",
+    "source": "BleepingComputer",
+    "titre": "NSA, CISA et NIST : les courbes P-256 et Ed25519 jugées à risque après des découvertes d'IA, migration accélérée",
+    "resume": "Les États-Unis (NSA, CISA, NIST, ODNI et ONCD) estiment que des découvertes mathématiques de laboratoires d'IA menacent une partie de la cryptographie à clé publique. Trois familles sont à traiter « immédiatement » : DSA, les groupes Diffie-Hellman dépréciés et la cryptographie sur courbes elliptiques à base de pairings. Les courbes de moins de 384 bits, dont P-256 et Ed25519, sont dépréciées et seront interdites pour les nouvelles signatures et établissements de clés après le 31 décembre 2027, soit huit ans plus tôt que prévu. Anthropic et OpenAI ont confirmé avoir découvert indépendamment des faiblesses en testant des modèles non publiés, sans que le communiqué décrive d'attaque réelle ni mentionne RSA. Les agences renvoient vers les standards post-quantiques ML-KEM, ML-DSA et SLH-DSA, et Google bloquera dans Chrome, à partir du 15 mars 2027, les certificats dont une AC de la chaîne utilise une clé ECDSA P-256.",
+    "pourquoi": "À inventorier dès maintenant : TLS, clés SSH et signatures de paquets reposant sur P-256 ou Ed25519 devront migrer vers des algorithmes post-quantiques.",
+    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "date": "2026-12-30T22:47:28+00:00",
+    "suite": false,
+    "hn": null
+  },
+  "items": [
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "L'Apache Software Foundation victime d'une intrusion via une démo publique d'Apache Syncope",
+      "resume": "Un intrus a accédé à des systèmes internes, des sauvegardes et des identifiants de l'ASF, via une démo publique de son logiciel Apache Syncope. La faille, CVE-2026-149407, permet à un administrateur d'exécuter des commandes sur le serveur. L'ASF dit ne pas croire que le code source ou les versions de ses projets soient touchés, et a remplacé les identifiants potentiellement exposés. Le correctif est dans Syncope 4.1.5 ou 4.2.0, avec retrait du connecteur ConnId CMD à vérifier même après la mise à jour.",
+      "pourquoi": "À mettre à jour si vous exploitez Syncope : une montée de version ne suffit pas, il faut aussi retirer le JAR du connecteur CMD.",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "date": "2026-12-30T02:38:42+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "HaloPSA : des pirates assistés par IA ont exploité l'API 24 jours avant la divulgation de Halo2Shell",
+      "resume": "Un agent IA nommé Numa, probablement utilisé par un opérateur russophone, a abusé de la création anonyme de tickets de HaloPSA dès le 3 décembre. La faille Halo2Shell (CVE-2026-160777, CVSS v4 9,3), divulguée le 28 décembre, donne un accès administrateur puis l'exécution de commandes sur le serveur Windows. Halo a aussi identifié une faille d'autorisation manquante sur l'endpoint de vote (CVE-2026-160778, CVSS v4 9,2). Lupovis a récupéré les fichiers de travail de l'attaquant.",
+      "pourquoi": "Utile pour mesurer la vitesse des attaques assistées par IA : une API exposée peut être sondée bien avant toute divulgation publique.",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "date": "2026-12-31T01:14:13+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Citrix NetScaler : 94 sessions volées en 8 secondes via la faille CVE-2026-19490",
+      "resume": "Le 24 décembre 2026, un opérateur a scanné 9 337 endpoints NetScaler dans 69 pays pour CVE-2026-19490 (CVSS 9,3), un contournement d'authentification corrigé en août. Selon SOCRadar, 98 cibles étaient vulnérables et 94 ont renvoyé un cookie de session valide en huit secondes. Le répertoire de l'opérateur, exposé publiquement, contenait résultats de scan, scripts d'exploitation et rapport en russe. Previdian a recensé 67 tentatives d'exploitation depuis 19 adresses IP.",
+      "pourquoi": "À corriger sans délai si vous exposez des passerelles NetScaler non mises à jour depuis août.",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "date": "2026-12-30T15:18:58+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "BleepingComputer",
+      "titre": "BunkerBuster : une faille du noyau Linux permet de contourner les pare-feu IPv6",
+      "resume": "Une faille vieille de 12 ans dans le noyau Linux permet à des attaquants distants de contourner des règles de pare-feu IPv6 locales et d'atteindre des services bloqués, comme SSH. Ikotas Labs l'a reproduite sur Ubuntu et Arch Linux. L'exploitation exige que des paquets IPv6 fragmentés atteignent un hôte non corrigé. Des correctifs existent dans Linux 6.6.166, 6.12.123, 6.18.69, 7.3.10 et 7.4, et désactiver IPv6 sert de contournement temporaire.",
+      "pourquoi": "À vérifier sur vos serveurs exposés en IPv6 : mettez à jour le noyau dès que votre distribution publie le correctif.",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "date": "2026-12-30T08:14:11+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Le voleur P7 infecte des milliers d'iPhone et cache ses serveurs C2 dans des logos",
+      "resume": "Une campagne active utilise des images volées de logos connus pour dissimuler les adresses des serveurs de commande et contrôle d'un voleur de données baptisé P7. Il a infecté des milliers d'iPhone dans plus de 90 pays et territoires fin décembre 2026. Il vole notamment mots de passe et données de portefeuilles de cryptomonnaies.",
+      "pourquoi": "Montre que le blocage par réputation de domaine ne suffit pas quand le C2 se cache dans des images légitimes.",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "date": "2026-12-30T07:57:59+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "secu",
+      "source": "The Hacker News",
+      "titre": "Zoho confirme un vol de données clients après le piratage de deux comptes d'employés",
+      "resume": "Des attaquants ont pris le contrôle des comptes de deux employés de Zoho par ingénierie sociale. L'un d'eux a servi à copier des informations du système qui contient les fiches clients. Zoho affirme qu'aucun identifiant de connexion (mots de passe, jetons) ni numéro de carte ou de compte bancaire n'a été touché.",
+      "pourquoi": "Rappelle l'intérêt de l'authentification résistante au phishing pour les comptes internes.",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "date": "2026-12-31T01:18:44+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Anthropic impose 30 jours de conservation des données sur Claude Opus 5.6, même avec un accord Zero Data Retention",
+      "resume": "Anthropic conserve désormais prompts et réponses de Claude Opus 5.6 pendant 30 jours par défaut, y compris pour les entreprises sous accord ZDR. La règle vaut par l'API, Claude Code, Bedrock, Google Cloud et Microsoft Foundry, mais pas pour les apps grand public. Anthropic invoque la détection de jailbreaks, d'espionnage étatique et d'extorsion, et dit ne pas utiliser ces données pour l'entraînement. Les organisations peuvent demander une exception, passer à Opus 5.5 ou tester la bêta Enterprise Frontier Safeguards.",
+      "pourquoi": "À vérifier si votre conformité repose sur le ZDR : Opus 5.6 n'est plus utilisable sans exception.",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "date": "2026-12-30T11:21:33+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "SpaceXSI aurait entraîné Grok sur les réponses de Claude pendant plus d'un an",
+      "resume": "Selon le New York Times, des équipes de SpaceX ont comparé pendant plus d'un an les réponses de Grok à celles des modèles d'Anthropic, et parfois utilisé celles de Claude comme données d'entraînement, ce que les conditions d'Anthropic interdisent. Après le blocage d'accès, des ingénieurs sont passés par des comptes personnels et des fournisseurs tiers. Après la plainte d'Anthropic, SpaceX a coupé l'accès et arrêté des projets impliquant des centaines de personnes. Anthropic peut désormais auditer l'usage de ses modèles par SpaceX.",
+      "pourquoi": "Illustre la distillation entre concurrents et les garde-fous que les éditeurs de modèles mettent en place contre l'extraction.",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "date": "2026-12-30T17:35:15+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "La Corée du Sud autorise ses fonctionnaires à raccrocher au nez des agents IA",
+      "resume": "Le pays a publié des consignes d'urgence qui laissent aux agents publics la liberté de raccrocher face à des agents IA qui les appellent. En moins de deux mois, le nombre d'utilisateurs hebdomadaires d'une de ces applications a été multiplié par environ 50, à quelque 1,17 million.",
+      "pourquoi": "Signal précoce de la régulation des agents autonomes qui interagissent avec des humains.",
+      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "date": "2026-12-30T16:38:56+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "NEJM AI rend les contrôles par IA standards dans sa revue par les pairs",
+      "resume": "À partir de 2027, NEJM AI ne demandera plus qu'un relecteur externe au lieu de deux et intégrera des vérifications éditoriales assistées par IA. L'IA signale erreurs statistiques ou facteurs de confusion oubliés, mais ne peut pas faire de recommandation. Seuls des outils d'entreprise sous licence, interdits de stocker les manuscrits, sont autorisés, et l'éditeur doit évaluer le texte avant de consulter plus d'une IA.",
+      "pourquoi": "Exemple concret d'encadrement de l'IA dans un processus à enjeu : humain d'abord, IA en contrôle.",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "date": "2026-12-30T18:17:47+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "ia",
+      "source": "The Decoder",
+      "titre": "Alibaba lance Qwen-Image-3.5, qui conserve les détails d'une image sur des centaines de retouches",
+      "resume": "Alibaba ATH a publié Qwen-Image-3.5, un modèle de génération et d'édition d'images. Selon l'entreprise, il préserve les détails sur des centaines de modifications successives, combine jusqu'à 10 images de référence et produit des fichiers à fond transparent nativement.",
+      "pourquoi": "À tester si vous intégrez de l'édition d'images dans un pipeline génératif.",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "date": "2026-12-30T13:26:54+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "dev",
+      "source": "Hacker News",
+      "titre": "Ladybird disponible en alpha sur Windows",
+      "resume": "L'alpha de Ladybird est disponible sur Windows à partir de la version 2026.53.0. C'est un build natif avec le même moteur que sur macOS et Linux : rendu Direct3D, décodage vidéo GPU et contenu web sandboxé. Les mises à jour peuvent s'installer automatiquement. Seuls les PC x64 sont gérés pour l'instant et l'équipe ne promet rien sur la sécurité de l'alpha.",
+      "pourquoi": "Un nouveau moteur de navigateur indépendant devient testable sur Windows, utile pour vérifier la compatibilité de vos sites.",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "date": "2026-12-30T16:50:14+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51120999",
+        "points": 1065,
+        "comments": 492
+      }
+    },
+    {
+      "rubrique": "linux",
+      "source": "OMG! Ubuntu",
+      "titre": "Flathub dépasse le milliard de mises à jour d'applications en 2026",
+      "resume": "Flathub a distribué plus d'un milliard de mises à jour en 2026, contre 728 millions l'année précédente, soit +45 %. Les téléchargements d'applications dépassent 520 millions, en hausse de 19 %. OMG! Ubuntu y voit une année riche en mises à jour, probablement à cause de l'IA, à la fois pour le code écrit par LLM et pour les failles de sécurité.",
+      "pourquoi": "Mesure de l'adoption de Flatpak comme canal de distribution d'applications sur Linux.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/flathub-1-billion-app-updates-2026",
+      "date": "2026-12-31T01:52:54+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "linux",
+      "source": "Linuxiac",
+      "titre": "tmux 3.8b corrige quatre plantages",
+      "resume": "tmux 3.8b corrige quatre plantages du multiplexeur de terminal, améliore la sélection à la souris en mode copie et impose des limites de taille aux images SIXEL.",
+      "pourquoi": "À installer si vous utilisez tmux au quotidien, pour éviter les crashs.",
+      "url": "https://linuxiac.com/tmux-3-8b-fixes-four-crashes-in-the-terminal-multiplexer/",
+      "date": "2026-12-30T12:49:28+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Frandroid",
+      "titre": "Le pirate présumé du cadastre et de l'Assemblée nationale se moque de la sécurité de l'État",
+      "resume": "Dans un entretien publié le 30 décembre, le pirate présumé du cadastre et de l'Assemblée nationale affirme être entré dans les systèmes de l'État en une dizaine de minutes. Le site de l'Assemblée avait été défiguré, ce qui interroge sur un lien avec le piratage du cadastre selon Zataz. Le Premier ministre a défendu les coupures de plusieurs sites publics et promis d'accélérer la sécurisation de l'État.",
+      "pourquoi": "Contexte français utile pour les équipes qui gèrent des services publics ou soumis à la loi Résilience.",
+      "url": "https://www.frandroid.com/culture-tech/3381183_meme-un-developpeur-de-12-ans-ferait-mieux-le-pirate-de-lassemblee-nationale-se-moque-de-la-securite-de-letat",
+      "date": "2026-12-30T14:33:27+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Numerama",
+      "titre": "SpaceX demande l'autorisation de déployer Lunarlink, une constellation de 605 satellites pour la Lune",
+      "resume": "SpaceX a déposé auprès du régulateur américain une demande pour Lunarlink, une constellation de 605 satellites couvrant la Lune et la route qui y mène. Le programme européen Moonlight a aussi un projet, mais bien plus modeste.",
+      "pourquoi": "Annonce une infrastructure réseau lunaire possible pour les futures missions.",
+      "url": "https://www.numerama.com/tech/2410199-605-satellites-pour-connecter-la-lune-spacex-devoile-lunarlink-un-starlink-lunaire-qui-ecrase-le-projet-europeen-et-ses-5-satellites.html",
+      "date": "2026-12-30T10:21:48+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "decouvertes",
+      "source": "Korben",
+      "titre": "Neo98 : exécuter des programmes Windows 98 dans les fenêtres d'un Mac, sans émuler un PC",
+      "resume": "Neo98 ouvre les programmes de Windows 98 au milieu des fenêtres macOS sans émulation de PC. Korben signale que la version 0.2.43 refuse les CD français.",
+      "pourquoi": "Bidouille intéressante pour faire tourner de vieux logiciels sur Apple Silicon.",
+      "url": "https://korben.info/windows-98-mac-apple-silicon-neo98.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date": "2026-12-30T08:29:42+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gematsu",
+      "titre": "PlayStation Plus : les jeux mensuels de janvier 2027 annoncés",
+      "resume": "Sony a annoncé la sélection de janvier 2027 de PlayStation Plus Essential. Elle comprend Ghost of Yotei Legends (PS5), en version autonome sans le jeu de base, Kena: Bridge of Spirits (PS5, PS4) et Party Animals (PS5).",
+      "pourquoi": "Utile pour savoir quoi récupérer en début d'année si vous êtes abonné.",
+      "url": "https://www.gematsu.com/2026/12/playstation-plus-monthly-games-lineup-for-january-2027-announced",
+      "date": "2026-12-30T16:42:10+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Eurogamer",
+      "titre": "Steam : les jeux les plus joués de 2026 étaient surtout des jeux anciens",
+      "resume": "La liste « Best of 2026 » de Valve montre que les joueurs Steam ont passé une grande partie de l'année à retourner vers des jeux plus anciens.",
+      "pourquoi": "Rappelle le poids du catalogue ancien face aux nouveautés sur PC.",
+      "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+      "date": "2026-12-30T15:01:40+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gamekult",
+      "titre": "DragonSword : Awakening dépasse les 500 000 ventes",
+      "resume": "Hound13 indique sur Steam que son action-RPG en monde ouvert s'est vendu à plus de 500 000 exemplaires. Le PDG Park Jungsic promet des versions PS5 et Switch 2 et confirme l'arrivée du doublage japonais annoncé plus tôt.",
+      "pourquoi": "Bon signal pour un studio indépendant coréen, avec des versions consoles annoncées.",
+      "url": "https://www.gamekult.com/actualite/mine-de-rien-l-action-rpg-dragonsword-awakening-depasse-les-500-000-ventes-3050873692.html",
+      "date": "2026-12-30T10:03:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "jeux",
+      "source": "Gematsu",
+      "titre": "Meccha Chameleon dépasse 22 millions de ventes",
+      "resume": "Le développeur LEMORION annonce que les ventes totales de Meccha Chameleon dépassent 22 092 627 exemplaires.",
+      "pourquoi": "Chiffre de ventes marquant pour un titre de fin d'année.",
+      "url": "https://www.gematsu.com/2026/12/meccha-chameleon-sales-top-22-09-million",
+      "date": "2026-12-30T07:15:24+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "PS3 : des joueurs signalent que des jeux d'avant 2010 refusent de se lancer",
+      "resume": "Plusieurs médias, dont Tom's Hardware et Digital Foundry, relaient des signalements non confirmés selon lesquels des PS3 ne chargent plus des jeux « Black Label » sortis avant 2010. Un utilisateur dit avoir reçu l'erreur 80010514 en lançant Motorstorm: Pacific Rift.",
+      "pourquoi": "À surveiller si vous gardez une collection de disques PS3 : préservation et sauvegarde à envisager.",
+      "url": "https://www.timeextension.com/news/2026/12/ps3-users-are-suggesting-some-pre-2010-games-are-failing-to-load-on-original-hardware",
+      "date": "2026-12-30T16:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "Sega 32X : Romance of the Three Kingdoms IV enfin traduit en anglais par des fans",
+      "resume": "Le portage 32X de Sangokushi IV (Romance of the Three Kingdoms IV: Wall of Fire), sorti en 1994, reçoit une traduction fan. C'était la seule édition du jeu sans localisation, alors que les versions Saturn, PlayStation, 3DO ou Super Nintendo en proposaient.",
+      "pourquoi": "Rend jouable en anglais un RPG de stratégie resté japonais sur 32X.",
+      "url": "https://www.timeextension.com/news/2026/12/sega-32x-sangokushi-romance-of-the-three-kingdoms-iv-is-finally-in-english-thanks-to-new-fan-translation",
+      "date": "2026-12-30T14:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "retro",
+      "source": "Time Extension",
+      "titre": "PasocomMini PC-8801mkIISR : troisième report, nouvelle information attendue en janvier",
+      "resume": "La réplique au quart de l'ordinateur NEC PC-8801mkIISR de Dempa Shimbun, annoncée en mai 2024, est repoussée une troisième fois. Une mise à jour est attendue en janvier.",
+      "pourquoi": "Utile si vous attendiez ce mini-ordinateur des années 80.",
+      "url": "https://www.timeextension.com/news/2026/12/the-delayed-pasocommini-pc-8801-is-still-in-development-update-coming-in-january",
+      "date": "2026-12-30T09:00:00+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Il y a 1,9 milliard d'années, des réacteurs nucléaires naturels existaient sur Terre",
+      "resume": "Des gisements d'uranium découverts au Gabon en 1956 ont mené, en 1972, à une découverte du CEA : une anomalie dans la composition des isotopes de l'uranium.",
+      "pourquoi": "Un cas célèbre de géologie, à l'origine de la notion de réacteur naturel.",
+      "url": "https://www.futura-sciences.com/planete/actualites/geologie-il-y-19-milliard-annees-reacteurs-nucleaires-existaient-terre-preuve-arrivee-civilisation-extraterrestre-140593/#xtor%3DRSS-8",
+      "date": "2026-12-30T20:13:35+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "science",
+      "source": "Futura",
+      "titre": "Hubble détecte une jeune étoile qui semble siphonner l'atmosphère de son exoplanète",
+      "resume": "À 140 années-lumière de la Terre, Hubble a observé un phénomène inédit : une jeune étoile semble aspirer l'atmosphère de son exoplanète grâce à son champ magnétique.",
+      "pourquoi": "Pourrait éclairer l'évolution des mondes extrasolaires.",
+      "url": "https://www.futura-sciences.com/sciences/actualites/exoplanetes-140-annees-lumiere-hubble-detecte-signes-phenomene-inedit-etoile-train-siphonner-atmosphere-planete-140556/#xtor%3DRSS-8",
+      "date": "2026-12-30T13:03:29+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Stéphane Robert",
+      "titre": "Ansible Galaxy rouvre en lecture seule : jetons à recréer",
+      "resume": "Ansible Galaxy est de nouveau en ligne depuis le 30 décembre 2026, en fonctionnement limité : téléchargement possible, envoi impossible. L'équipe Ansible dit n'avoir trouvé aucune trace de modification dans les fichiers du site et a annulé tous les jetons Galaxy. L'enquête n'est pas terminée.",
+      "pourquoi": "À faire si vous publiez des collections : recréer un jeton, et envisager un dépôt Git comme source.",
+      "url": "https://www.stephane-robert.info/post/ansible-galaxy-de-retour/",
+      "date": "2026-12-31T00:00:00+00:00",
+      "suite": true,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "HN (LLM)",
+      "titre": "Comment fonctionnent les LLM : un guide visuel et intuitif",
+      "resume": "Jonathan Huang explique pas à pas comment un LLM prédit le mot suivant, en partant d'un modèle bigramme à table de probabilités avant d'aborder les poids entraînés. Le guide est interactif et visuel et a recueilli 920 points sur Hacker News.",
+      "pourquoi": "Bonne base pour comprendre les LLM que vous déployez ou intégrez.",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "date": "2026-12-30T16:38:29+00:00",
+      "suite": false,
+      "hn": {
+        "url": "https://news.ycombinator.com/item?id=51120884",
+        "points": 920,
+        "comments": 194
+      }
+    },
+    {
+      "rubrique": "tutos",
+      "source": "Show HN",
+      "titre": "Strict : partage d'écran pair à pair entre Macs via Tailscale",
+      "resume": "Strict ajoute le partage d'écran à son outil de CI locale sur Tailscale, pour piloter des Mac mini sans interface (notarisation, invites de trousseau). Il utilise ScreenCaptureKit et VideoToolbox, nécessite deux Mac Apple Silicon sous macOS 26 et fonctionne sans compte ni serveur. Un visualiseur navigateur et une app iOS en cours de validation App Store sont aussi prévus.",
+      "pourquoi": "Utile pour administrer à distance des Mac de build sans VNC.",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "date": "2026-12-30T19:16:35+00:00",
+      "suite": false,
+      "hn": null
+    },
+    {
+      "rubrique": "tutos",
+      "source": "The Bearded Bear",
+      "titre": "Checklist qualité Symfony : remettre un projet d'aplomb en 5 jours",
+      "resume": "The Bearded Bear propose cinq jours pour remettre un projet Symfony en état en janvier : versions, PHPStan, Rector, tests et CI, formateur et hooks, avec un livrable vérifiable par jour.",
+      "pourquoi": "Plan d'action concret pour dépoussiérer un projet PHP en début d'année.",
+      "url": "https://the-bearded-bear.com/blog/checklist-qualite-symfony-remettre-projet-aplomb-5-jours",
+      "date": "2026-12-31T00:00:00+00:00",
+      "suite": false,
+      "hn": null
+    }
+  ]
+}
